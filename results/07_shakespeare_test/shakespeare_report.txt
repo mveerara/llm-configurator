@@ -1,0 +1,84 @@
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8%, 26.7%->30.0% (2 repeat(s)); gained 32, lost 23, p = 0.2806; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210, 180; noise seeds 4115805604, 3435681042
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+--- FAMILY B (shk_s4321 + ta_s4321)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 65.10 | Tamil parent 86.03 | child 43.77
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.172 | Tamil parent 3.139 | child 3.495
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 4/120, after upbringing 1/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 1, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 25.8%->31.7%, 25.8%->31.7% (2 repeat(s)); gained 28, lost 14, p = 0.0436; Wikipedia child after 33.3% -> PASS
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.035, Wikipedia child 0.045
+     kept step 190, 220; noise seeds 1044209186, 2814606313
+FAMILY B: NOT SHOWN (P1 pass, P2 fail, P3 pass)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest

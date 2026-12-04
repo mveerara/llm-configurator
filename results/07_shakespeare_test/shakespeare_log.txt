@@ -1,0 +1,1552 @@
+=== [1] Shakespeare parent seed 1234 
+Building parent_shk on cpu (14 threads), seed 1234, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub\datasets--arunx--ProjectMadurai. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Generating train split:   0%|          | 0/4368 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 4368/4368 [00:00<00:00, 75509.19 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub\datasets--karpathy--tiny_shakespeare. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+dataset load failed, using the original file: Dataset scripts are no longer supported, but found tiny_shakespeare.py
+Shakespeare train tokens 270360; budget 804864 tokens = 3.0 passes
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 297.89it/s]Loading weights:  24%|██▍       | 69/290 [00:00<00:00, 248.72it/s]Loading weights:  38%|███▊      | 109/290 [00:00<00:00, 295.94it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 301.59it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 309.07it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 313.76it/s]Loading weights:  87%|████████▋ | 251/290 [00:00<00:00, 308.21it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 317.47it/s]
+  parent_shk step 1/393 loss 3.871 (30s, about 3.3 h left)
+  parent_shk step 11/393 loss 3.839 (391s, about 3.8 h left)
+  parent_shk step 21/393 loss 3.743 (784s, about 3.9 h left)
+  parent_shk step 31/393 loss 3.769 (1174s, about 3.8 h left)
+  parent_shk step 41/393 loss 3.591 (1562s, about 3.7 h left)
+  parent_shk step 51/393 loss 3.726 (1955s, about 3.6 h left)
+  parent_shk step 61/393 loss 3.638 (2355s, about 3.6 h left)
+  parent_shk step 71/393 loss 3.474 (2749s, about 3.5 h left)
+  parent_shk step 81/393 loss 3.608 (3149s, about 3.4 h left)
+  parent_shk step 91/393 loss 3.624 (3544s, about 3.3 h left)
+  parent_shk step 101/393 loss 3.543 (3937s, about 3.2 h left)
+  parent_shk step 111/393 loss 3.558 (4336s, about 3.1 h left)
+  parent_shk step 121/393 loss 3.765 (4740s, about 3.0 h left)
+  parent_shk step 131/393 loss 3.249 (5134s, about 2.9 h left)
+  parent_shk step 141/393 loss 2.758 (5534s, about 2.7 h left)
+  parent_shk step 151/393 loss 2.711 (5936s, about 2.6 h left)
+  parent_shk step 161/393 loss 2.815 (6333s, about 2.5 h left)
+  parent_shk step 171/393 loss 2.604 (6731s, about 2.4 h left)
+  parent_shk step 181/393 loss 2.338 (7133s, about 2.3 h left)
+  parent_shk step 191/393 loss 2.709 (7529s, about 2.2 h left)
+  parent_shk step 201/393 loss 2.648 (7932s, about 2.1 h left)
+  parent_shk step 211/393 loss 2.629 (8329s, about 2.0 h left)
+  parent_shk step 221/393 loss 2.732 (22215s, about 4.8 h left)
+  parent_shk step 231/393 loss 2.593 (44506s, about 8.7 h left)
+  parent_shk step 241/393 loss 2.500 (44840s, about 7.9 h left)
+  parent_shk step 251/393 loss 2.516 (45200s, about 7.1 h left)
+  parent_shk step 261/393 loss 2.692 (45559s, about 6.4 h left)
+  parent_shk step 271/393 loss 1.759 (45929s, about 5.7 h left)
+  parent_shk step 281/393 loss 1.653 (46295s, about 5.1 h left)
+  parent_shk step 291/393 loss 1.637 (46665s, about 4.5 h left)
+  parent_shk step 301/393 loss 1.653 (47039s, about 4.0 h left)
+  parent_shk step 311/393 loss 1.551 (47411s, about 3.5 h left)
+^C=== [1] Shakespeare parent seed 1234 
+Building parent_shk on cpu (14 threads), seed 1234, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+dataset load failed, using the original file: Dataset scripts are no longer supported, but found tiny_shakespeare.py
+Shakespeare train tokens 270360; budget 804864 tokens = 3.0 passes
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 33/290 [00:00<00:00, 302.81it/s]Loading weights:  27%|██▋       | 77/290 [00:00<00:00, 378.01it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 363.52it/s]Loading weights:  54%|█████▍    | 157/290 [00:00<00:00, 367.24it/s]Loading weights:  68%|██████▊   | 197/290 [00:00<00:00, 366.80it/s]Loading weights:  82%|████████▏ | 239/290 [00:00<00:00, 371.31it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 385.76it/s]
+  parent_shk step 1/393 loss 3.871 (31s, about 3.4 h left)
+  parent_shk step 11/393 loss 3.839 (437s, about 4.2 h left)
+  parent_shk step 21/393 loss 3.743 (811s, about 4.0 h left)
+  parent_shk step 31/393 loss 3.769 (1191s, about 3.9 h left)
+  parent_shk step 41/393 loss 3.591 (1563s, about 3.7 h left)
+  parent_shk step 51/393 loss 3.726 (1941s, about 3.6 h left)
+  parent_shk step 61/393 loss 3.638 (2315s, about 3.5 h left)
+  parent_shk step 71/393 loss 3.474 (2706s, about 3.4 h left)
+  parent_shk step 81/393 loss 3.608 (3087s, about 3.3 h left)
+  parent_shk step 91/393 loss 3.624 (3457s, about 3.2 h left)
+  parent_shk step 101/393 loss 3.543 (3842s, about 3.1 h left)
+  parent_shk step 111/393 loss 3.558 (4221s, about 3.0 h left)
+  parent_shk step 121/393 loss 3.765 (4596s, about 2.9 h left)
+  parent_shk step 131/393 loss 3.249 (4992s, about 2.8 h left)
+  parent_shk step 141/393 loss 2.758 (5452s, about 2.7 h left)
+  parent_shk step 151/393 loss 2.711 (5868s, about 2.6 h left)
+  parent_shk step 161/393 loss 2.815 (6257s, about 2.5 h left)
+  parent_shk step 171/393 loss 2.604 (6638s, about 2.4 h left)
+  parent_shk step 181/393 loss 2.338 (7022s, about 2.3 h left)
+  parent_shk step 191/393 loss 2.709 (7412s, about 2.2 h left)
+  parent_shk step 201/393 loss 2.648 (7796s, about 2.1 h left)
+  parent_shk step 211/393 loss 2.629 (8172s, about 2.0 h left)
+  parent_shk step 221/393 loss 2.732 (8559s, about 1.9 h left)
+  parent_shk step 231/393 loss 2.593 (8944s, about 1.7 h left)
+  parent_shk step 241/393 loss 2.500 (9331s, about 1.6 h left)
+  parent_shk step 251/393 loss 2.516 (9708s, about 1.5 h left)
+  parent_shk step 261/393 loss 2.692 (10095s, about 1.4 h left)
+  parent_shk step 271/393 loss 1.759 (10480s, about 1.3 h left)
+  parent_shk step 281/393 loss 1.653 (10867s, about 1.2 h left)
+  parent_shk step 291/393 loss 1.637 (11254s, about 1.1 h left)
+  parent_shk step 301/393 loss 1.653 (11635s, about 1.0 h left)
+  parent_shk step 311/393 loss 1.551 (12018s, about 0.9 h left)
+  parent_shk step 321/393 loss 1.865 (12407s, about 0.8 h left)
+  parent_shk step 331/393 loss 1.526 (12791s, about 0.7 h left)
+  parent_shk step 341/393 loss 1.616 (13177s, about 0.6 h left)
+  parent_shk step 351/393 loss 1.792 (13563s, about 0.5 h left)
+  parent_shk step 361/393 loss 1.590 (13948s, about 0.3 h left)
+  parent_shk step 371/393 loss 1.557 (14333s, about 0.2 h left)
+  parent_shk step 381/393 loss 1.596 (14718s, about 0.1 h left)
+  parent_shk step 391/393 loss 1.621 (15108s, about 0.0 h left)
+  parent_shk step 393/393 loss 1.636 (15178s, about 0.0 h left)
+Saved C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_layers.safetensors (288 tensors) in 15179s; final loss 1.612
+=== [2] family A repeat 1 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 45/290 [00:00<00:00, 366.23it/s]Loading weights:  32%|███▏      | 94/290 [00:00<00:00, 377.14it/s]Loading weights:  49%|████▊     | 141/290 [00:00<00:00, 414.16it/s]Loading weights:  63%|██████▎   | 183/290 [00:00<00:00, 379.56it/s]Loading weights:  78%|███████▊  | 225/290 [00:00<00:00, 371.85it/s]Loading weights:  94%|█████████▍| 274/290 [00:00<00:00, 384.45it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 402.74it/s]
+reference base: English skill 48.00, Tamil scripture 5.693 (219s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 45/290 [00:00<00:00, 410.63it/s]Loading weights:  30%|███       | 87/290 [00:00<00:00, 410.70it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 377.84it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 384.13it/s]Loading weights:  78%|███████▊  | 227/290 [00:00<00:00, 383.73it/s]Loading weights:  92%|█████████▏| 268/290 [00:00<00:00, 391.30it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 402.62it/s]
+reference parent_en: English skill 64.16, Tamil scripture 8.373 (231s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 347.85it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 347.42it/s]Loading weights:  37%|███▋      | 108/290 [00:00<00:00, 354.07it/s]Loading weights:  50%|████▉     | 144/290 [00:00<00:00, 238.33it/s]Loading weights:  59%|█████▉    | 172/290 [00:00<00:00, 243.43it/s]Loading weights:  72%|███████▏  | 208/290 [00:00<00:00, 274.15it/s]Loading weights:  84%|████████▍ | 243/290 [00:00<00:00, 293.86it/s]Loading weights:  96%|█████████▌| 279/290 [00:00<00:00, 310.15it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 304.52it/s]
+reference parent_ta: English skill 86.92, Tamil scripture 3.145 (258s)
+
+=== child_avg@10%#r1
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   4%|▍         | 13/290 [00:00<00:02, 128.81it/s]Loading weights:  10%|█         | 29/290 [00:00<00:01, 146.35it/s]Loading weights:  21%|██        | 61/290 [00:00<00:01, 223.69it/s]Loading weights:  32%|███▏      | 93/290 [00:00<00:00, 249.61it/s]Loading weights:  43%|████▎     | 125/290 [00:00<00:00, 272.89it/s]Loading weights:  54%|█████▍    | 156/290 [00:00<00:00, 281.12it/s]Loading weights:  64%|██████▍   | 185/290 [00:00<00:00, 279.05it/s]Loading weights:  73%|███████▎  | 213/290 [00:00<00:00, 264.98it/s]Loading weights:  84%|████████▍ | 243/290 [00:00<00:00, 274.10it/s]Loading weights:  95%|█████████▍| 275/290 [00:01<00:00, 262.34it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 266.49it/s]
+  child_avg@10%#r1 step 10: EN 34.26 TA 4.939 bridge nan% (inherited skill rise -0.91%, lr 5.0e-06) 439s
+  child_avg@10%#r1 step 20: EN 33.66 TA 4.946 bridge nan% (inherited skill rise -0.77%, lr 5.0e-06) 819s
+  child_avg@10%#r1 step 30: EN 33.48 TA 4.953 bridge nan% (inherited skill rise -0.62%, lr 5.0e-06) 1212s
+  child_avg@10%#r1 step 40: EN 33.51 TA 4.972 bridge nan% (inherited skill rise -0.24%, lr 5.0e-06) 1593s
+  child_avg@10%#r1 step 50: EN 33.21 TA 4.974 bridge nan% (inherited skill rise -0.20%, lr 5.0e-06) 1968s
+  child_avg@10%#r1 step 60: EN 33.26 TA 4.979 bridge nan% (inherited skill rise -0.10%, lr 5.0e-06) 2345s
+  child_avg@10%#r1 step 70: EN 33.45 TA 4.977 bridge nan% (inherited skill rise -0.15%, lr 5.0e-06) 2725s
+  child_avg@10%#r1 step 80: EN 34.12 TA 5.028 bridge nan% (inherited skill rise +0.88%, lr 5.0e-06) 3103s
+  child_avg@10%#r1 step 90: EN 35.07 TA 5.092 bridge nan% (inherited skill rise +2.16%, lr 5.0e-06) 3487s
+  child_avg@10%#r1 step 100: EN 35.24 TA 5.139 bridge nan% (inherited skill rise +3.10%, lr 5.0e-06) 3872s
+  child_avg@10%#r1 step 110: EN 35.64 TA 5.170 bridge nan% (inherited skill rise +3.73%, lr 5.0e-06) 4254s
+  child_avg@10%#r1 step 120: EN 35.79 TA 5.167 bridge nan% (inherited skill rise +3.66%, lr 5.0e-06) 4641s
+  child_avg@10%#r1 step 130: EN 36.15 TA 5.169 bridge nan% (inherited skill rise +3.72%, lr 5.0e-06) 5022s
+  child_avg@10%#r1 step 140: EN 36.23 TA 5.183 bridge nan% (inherited skill rise +4.00%, lr 5.0e-06) 5408s
+  child_avg@10%#r1 step 150: EN 36.53 TA 5.224 bridge nan% (inherited skill rise +4.81%, lr 5.0e-06) 5790s
+  child_avg@10%#r1 step 160: EN 39.43 TA 5.448 bridge nan% (inherited skill rise +10.69%, lr 5.0e-06) 6178s
+  child_avg@10%#r1: left the band; back to step 150, gentler (lr 2.5e-06)
+  child_avg@10%#r1 step 170: EN 38.10 TA 5.368 bridge nan% (inherited skill rise +7.71%, lr 2.5e-06) 6567s
+  child_avg@10%#r1 step 180: EN 38.76 TA 5.404 bridge nan% (inherited skill rise +8.83%, lr 2.5e-06) 6950s
+  child_avg@10%#r1 step 190: EN 39.35 TA 5.439 bridge nan% (inherited skill rise +10.48%, lr 2.5e-06) 7340s
+  child_avg@10%#r1: left the band; back to step 180, gentler (lr 1.3e-06)
+  child_avg@10%#r1 step 200: EN 38.95 TA 5.420 bridge nan% (inherited skill rise +9.37%, lr 1.3e-06) 7725s
+  child_avg@10%#r1 step 210: EN 39.10 TA 5.426 bridge nan% (inherited skill rise +9.76%, lr 1.3e-06) 8112s
+  child_avg@10%#r1 step 220: EN 39.42 TA 5.454 bridge nan% (inherited skill rise +10.69%, lr 1.3e-06) 8509s
+  child_avg@10%#r1: left the band; back to step 210, gentler (lr 6.3e-07)
+  child_avg@10%#r1 step 230: EN 39.51 TA 5.459 bridge nan% (inherited skill rise +10.94%, lr 6.3e-07) 8891s
+  child_avg@10%#r1: left the band; back to step 210, gentler (lr 3.1e-07)
+  child_avg@10%#r1 step 240: EN 39.33 TA 5.452 bridge nan% (inherited skill rise +10.42%, lr 3.1e-07) 9430s
+  child_avg@10%#r1: still leaves the band at the smallest step; keeping step 210
+  child_avg@10%#r1: kept step 210, modern Tamil 5.44 -> 5.93, 12213 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 27% -> 31%
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                30.8%      16    11          0.442
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [3] control: Wikipedia child repeat 1 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 276.86it/s]Loading weights:  23%|██▎       | 66/290 [00:00<00:00, 290.79it/s]Loading weights:  33%|███▎      | 96/290 [00:00<00:00, 291.04it/s]Loading weights:  45%|████▍     | 130/290 [00:00<00:00, 301.58it/s]Loading weights:  56%|█████▌    | 161/290 [00:00<00:00, 291.00it/s]Loading weights:  66%|██████▌   | 191/290 [00:00<00:00, 277.97it/s]Loading weights:  77%|███████▋  | 222/290 [00:00<00:00, 286.32it/s]Loading weights:  87%|████████▋ | 251/290 [00:00<00:00, 282.28it/s]Loading weights:  97%|█████████▋| 280/290 [00:01<00:00, 223.04it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 270.53it/s]
+reference base: English skill 19.15, Tamil scripture 5.693 (286s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   2%|▏         | 7/290 [00:00<00:06, 43.67it/s]Loading weights:  20%|█▉        | 57/290 [00:00<00:00, 245.78it/s]Loading weights:  30%|███       | 87/290 [00:00<00:00, 261.84it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 250.63it/s]Loading weights:  50%|█████     | 146/290 [00:00<00:00, 256.34it/s]Loading weights:  60%|█████▉    | 173/290 [00:00<00:00, 232.18it/s]Loading weights:  68%|██████▊   | 198/290 [00:00<00:00, 219.97it/s]Loading weights:  76%|███████▌  | 221/290 [00:01<00:00, 207.02it/s]Loading weights:  84%|████████▍ | 243/290 [00:01<00:00, 201.68it/s]Loading weights:  91%|█████████ | 264/290 [00:01<00:00, 199.46it/s]Loading weights:  98%|█████████▊| 285/290 [00:01<00:00, 201.62it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 217.06it/s]
+reference parent_en: English skill 12.47, Tamil scripture 7.154 (359s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 285.71it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 312.05it/s]Loading weights:  36%|███▌      | 103/290 [00:00<00:00, 309.15it/s]Loading weights:  46%|████▌     | 134/290 [00:00<00:00, 240.02it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 245.89it/s]Loading weights:  67%|██████▋   | 193/290 [00:00<00:00, 239.43it/s]Loading weights:  75%|███████▌  | 218/290 [00:00<00:00, 233.13it/s]Loading weights:  83%|████████▎ | 242/290 [00:01<00:00, 212.44it/s]Loading weights:  93%|█████████▎| 269/290 [00:01<00:00, 225.13it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 248.18it/s]
+reference parent_ta: English skill 31.77, Tamil scripture 3.145 (414s)
+
+=== child_avg@10%#r1
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 23/290 [00:00<00:01, 177.29it/s]Loading weights:  16%|█▌        | 47/290 [00:00<00:01, 181.23it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:01, 192.53it/s]Loading weights:  32%|███▏      | 94/290 [00:00<00:00, 205.45it/s]Loading weights:  41%|████▏     | 120/290 [00:00<00:00, 209.56it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 192.18it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 234.76it/s]Loading weights:  70%|███████   | 204/290 [00:00<00:00, 237.38it/s]Loading weights:  79%|███████▉  | 229/290 [00:01<00:00, 237.40it/s]Loading weights:  88%|████████▊ | 254/290 [00:01<00:00, 238.40it/s]Loading weights:  96%|█████████▌| 279/290 [00:01<00:00, 241.01it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 229.85it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 348, in <module>
+    hist, info = bring_up(m, shuffled if kind == "child_avg_shuffled" else pool, run)
+                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 218, in bring_up
+    scaler.scale(loss).backward(); tot += loss.item()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 106962944 bytes.
+=== [4] first verdict 
+need shk_W_results.json and at least one of shk_A / shk_B
+=== [5] Tamil parent seed 4321 
+Building parent_ta_s4321 on cpu (14 threads), seed 4321, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 23/290 [00:00<00:01, 209.38it/s]Loading weights:  16%|█▌        | 47/290 [00:00<00:01, 219.42it/s]Loading weights:  25%|██▍       | 72/290 [00:00<00:00, 220.48it/s]Loading weights:  33%|███▎      | 95/290 [00:00<00:00, 199.92it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 197.00it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 201.64it/s]Loading weights:  57%|█████▋    | 165/290 [00:00<00:00, 199.89it/s]Loading weights:  67%|██████▋   | 194/290 [00:00<00:00, 223.74it/s]Loading weights:  78%|███████▊  | 227/290 [00:01<00:00, 232.24it/s]Loading weights:  88%|████████▊ | 255/290 [00:01<00:00, 243.53it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 233.43it/s]
+  parent_ta_s4321 step 1/393 loss 1.651 (44s, about 4.8 h left)
+  parent_ta_s4321 step 11/393 loss 1.663 (518s, about 5.0 h left)
+  parent_ta_s4321 step 21/393 loss 1.587 (993s, about 4.9 h left)
+  parent_ta_s4321 step 31/393 loss 1.549 (1466s, about 4.8 h left)
+  parent_ta_s4321 step 41/393 loss 1.475 (1935s, about 4.6 h left)
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\serialization.py", line 1004, in save
+    _save(
+    ~~~~~^
+        obj,
+        ^^^^
+    ...<3 lines>...
+        _disable_byteorder_record,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\serialization.py", line 1313, in _save
+    zip_file.write_record(name, storage, num_bytes)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ios_base::badbit set: iostream stream error
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\build_parent_any.py", line 139, in <module>
+    torch.save(dict(layers={k: v.detach().cpu() for k, v in model.state_dict().items() if ".layers." in k}, opt=opt.state_dict(),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    sched=sched.state_dict(), gen=g.get_state(), order=order, pos=pos, log=log, step=s + 1,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    optim=args.optim, seed=args.seed, steps=steps), CKPT + ".tmp")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\serialization.py", line 835, in __exit__
+    self.file_like.write_end_of_file()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: [enforce fail at inline_container.cc:671] . unexpected pos 519526848 vs 519526736
+[5] failed - trying the low-memory optimiser  
+Building parent_ta_s4321 on cpu (14 threads), seed 4321, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   9%|▉         | 26/290 [00:00<00:01, 246.75it/s]Loading weights:  20%|██        | 59/290 [00:00<00:00, 283.03it/s]Loading weights:  30%|███       | 88/290 [00:00<00:00, 263.98it/s]Loading weights:  40%|████      | 116/290 [00:00<00:00, 263.93it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 239.87it/s]Loading weights:  58%|█████▊    | 168/290 [00:00<00:00, 222.24it/s]Loading weights:  66%|██████▌   | 191/290 [00:00<00:00, 206.78it/s]Loading weights:  76%|███████▌  | 219/290 [00:00<00:00, 225.80it/s]Loading weights:  84%|████████▍ | 243/290 [00:01<00:00, 222.35it/s]Loading weights:  92%|█████████▏| 267/290 [00:01<00:00, 226.44it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 240.52it/s]
+  parent_ta_s4321 step 1/393 loss 1.651 (46s, about 5.0 h left)
+  parent_ta_s4321 step 11/393 loss 2.457 (538s, about 5.2 h left)
+  parent_ta_s4321 step 21/393 loss 2.689 (1027s, about 5.1 h left)
+  parent_ta_s4321 step 31/393 loss 2.144 (1516s, about 4.9 h left)
+  parent_ta_s4321 step 41/393 loss 1.751 (1977s, about 4.7 h left)
+^C=== [1] Shakespeare parent seed 1234 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_layers.safetensors
+=== [2] family A repeat 1 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                30.8%      16    11          0.442
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [3] control: Wikipedia child repeat 1 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 342.80it/s]Loading weights:  27%|██▋       | 77/290 [00:00<00:00, 383.59it/s]Loading weights:  41%|████      | 118/290 [00:00<00:00, 376.88it/s]Loading weights:  54%|█████▍    | 156/290 [00:00<00:00, 360.78it/s]Loading weights:  67%|██████▋   | 195/290 [00:00<00:00, 369.68it/s]Loading weights:  81%|████████  | 234/290 [00:00<00:00, 350.97it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 386.74it/s]
+reference base: English skill 19.15, Tamil scripture 5.693 (257s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 23/290 [00:00<00:01, 213.36it/s]Loading weights:  20%|██        | 58/290 [00:00<00:00, 282.06it/s]Loading weights:  30%|███       | 87/290 [00:00<00:00, 275.27it/s]Loading weights:  41%|████▏     | 120/290 [00:00<00:00, 275.05it/s]Loading weights:  52%|█████▏    | 152/290 [00:00<00:00, 284.07it/s]Loading weights:  64%|██████▍   | 185/290 [00:00<00:00, 297.59it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 285.43it/s]Loading weights:  84%|████████▍ | 244/290 [00:00<00:00, 274.72it/s]Loading weights:  94%|█████████▍| 274/290 [00:01<00:00, 257.80it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 283.45it/s]
+reference parent_en: English skill 12.47, Tamil scripture 7.154 (250s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 34/290 [00:00<00:00, 315.43it/s]Loading weights:  23%|██▎       | 66/290 [00:00<00:00, 300.74it/s]Loading weights:  33%|███▎      | 97/290 [00:00<00:00, 263.89it/s]Loading weights:  43%|████▎     | 124/290 [00:00<00:00, 253.88it/s]Loading weights:  53%|█████▎    | 155/290 [00:00<00:00, 251.94it/s]Loading weights:  62%|██████▏   | 181/290 [00:00<00:00, 250.26it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 260.69it/s]Loading weights:  86%|████████▌ | 249/290 [00:00<00:00, 254.60it/s]Loading weights:  95%|█████████▍| 275/290 [00:01<00:00, 254.27it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 272.04it/s]
+reference parent_ta: English skill 31.77, Tamil scripture 3.145 (228s)
+
+=== child_avg@10%#r1
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   7%|▋         | 21/290 [00:00<00:01, 195.43it/s]Loading weights:  20%|██        | 59/290 [00:00<00:00, 288.32it/s]Loading weights:  33%|███▎      | 95/290 [00:00<00:00, 300.35it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 300.74it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 277.30it/s]Loading weights:  76%|███████▌  | 221/290 [00:00<00:00, 351.52it/s]Loading weights:  89%|████████▉ | 258/290 [00:00<00:00, 349.86it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 330.00it/s]
+  child_avg@10%#r1 step 10: EN 17.78 TA 4.754 bridge nan% (inherited skill rise +0.64%, lr 5.0e-06) 402s
+  child_avg@10%#r1 step 20: EN 17.83 TA 4.779 bridge nan% (inherited skill rise +0.95%, lr 5.0e-06) 801s
+  child_avg@10%#r1 step 30: EN 17.88 TA 4.796 bridge nan% (inherited skill rise +1.22%, lr 5.0e-06) 1190s
+  child_avg@10%#r1 step 40: EN 17.95 TA 4.826 bridge nan% (inherited skill rise +1.65%, lr 5.0e-06) 1581s
+  child_avg@10%#r1 step 50: EN 18.00 TA 4.847 bridge nan% (inherited skill rise +2.11%, lr 5.0e-06) 1974s
+  child_avg@10%#r1 step 60: EN 18.03 TA 4.851 bridge nan% (inherited skill rise +2.19%, lr 5.0e-06) 2364s
+  child_avg@10%#r1 step 70: EN 18.09 TA 4.867 bridge nan% (inherited skill rise +2.51%, lr 5.0e-06) 2763s
+  child_avg@10%#r1 step 80: EN 18.11 TA 4.908 bridge nan% (inherited skill rise +3.37%, lr 5.0e-06) 3150s
+  child_avg@10%#r1 step 90: EN 18.14 TA 4.945 bridge nan% (inherited skill rise +4.15%, lr 5.0e-06) 3540s
+  child_avg@10%#r1 step 100: EN 18.20 TA 4.991 bridge nan% (inherited skill rise +5.14%, lr 5.0e-06) 3942s
+  child_avg@10%#r1 step 110: EN 18.23 TA 5.014 bridge nan% (inherited skill rise +5.61%, lr 5.0e-06) 4337s
+  child_avg@10%#r1 step 120: EN 18.28 TA 5.030 bridge nan% (inherited skill rise +5.96%, lr 5.0e-06) 4731s
+  child_avg@10%#r1 step 130: EN 18.27 TA 5.009 bridge nan% (inherited skill rise +5.52%, lr 5.0e-06) 5124s
+  child_avg@10%#r1 step 140: EN 18.32 TA 5.028 bridge nan% (inherited skill rise +5.90%, lr 5.0e-06) 5509s
+  child_avg@10%#r1 step 150: EN 18.36 TA 5.077 bridge nan% (inherited skill rise +6.95%, lr 5.0e-06) 5880s
+  child_avg@10%#r1 step 160: EN 18.47 TA 5.281 bridge nan% (inherited skill rise +11.23%, lr 5.0e-06) 6269s
+  child_avg@10%#r1: left the band; back to step 150, gentler (lr 2.5e-06)
+  child_avg@10%#r1 step 170: EN 18.44 TA 5.186 bridge nan% (inherited skill rise +9.24%, lr 2.5e-06) 6655s
+  child_avg@10%#r1 step 180: EN 18.48 TA 5.226 bridge nan% (inherited skill rise +10.09%, lr 2.5e-06) 7037s
+  child_avg@10%#r1: left the band; back to step 170, gentler (lr 1.3e-06)
+  child_avg@10%#r1 step 190: EN 18.45 TA 5.194 bridge nan% (inherited skill rise +9.41%, lr 1.3e-06) 7426s
+  child_avg@10%#r1 step 200: EN 18.43 TA 5.209 bridge nan% (inherited skill rise +9.73%, lr 1.3e-06) 7820s
+  child_avg@10%#r1 step 210: EN 18.45 TA 5.206 bridge nan% (inherited skill rise +9.67%, lr 1.3e-06) 8198s
+  child_avg@10%#r1 step 220: EN 18.46 TA 5.230 bridge nan% (inherited skill rise +10.17%, lr 1.3e-06) 8587s
+  child_avg@10%#r1: left the band; back to step 210, gentler (lr 6.3e-07)
+  child_avg@10%#r1 step 230: EN 18.46 TA 5.238 bridge nan% (inherited skill rise +10.33%, lr 6.3e-07) 8983s
+  child_avg@10%#r1: left the band; back to step 210, gentler (lr 3.1e-07)
+  child_avg@10%#r1 step 240: EN 18.46 TA 5.230 bridge nan% (inherited skill rise +10.17%, lr 3.1e-07) 9426s
+  child_avg@10%#r1: still leaves the band at the smallest step; keeping step 210
+  child_avg@10%#r1: kept step 210, modern Tamil 5.12 -> 5.49, 11762 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 25% -> 33%
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  12.98->13.48   3.469->3.683   10.02->10.26     5.12->5.49   25%->33%     11762
+
+Noise seeds (fresh per run): child_avg@10%#r1 1452782211
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் தன்னுடைய போது அற்ற வளர்ச்சி, ஆகாப்பவேண்டும். /  / செ
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலை அவர் சுற்றப் பொருளும்
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி விட்டுக் காமத்திற்குச் சொல
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாத கடல், வாழும் அகன்றவரையும் பெற்றானதாப் படி சொல்�
+   [அம்மா] ன நிலையும் பழகி தோறுவதற்கு செலப்படும். /  / சீரங்கள் விரும்பி
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும் எனத்
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றுப் பழகி வேண
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more damage this time
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                33.3%      17     7          0.064
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [4] first verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8% (1 repeat(s)); gained 16, lost 11, p = 0.4421; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210; noise seeds 4115805604
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+=== [5] Tamil parent seed 4321 
+Building parent_ta_s4321 on cpu (14 threads), seed 4321, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 37/290 [00:00<00:00, 361.75it/s]Loading weights:  28%|██▊       | 81/290 [00:00<00:00, 363.61it/s]Loading weights:  42%|████▏     | 122/290 [00:00<00:00, 381.95it/s]Loading weights:  57%|█████▋    | 164/290 [00:00<00:00, 383.94it/s]Loading weights:  70%|███████   | 203/290 [00:00<00:00, 380.28it/s]Loading weights:  83%|████████▎ | 242/290 [00:00<00:00, 374.21it/s]Loading weights:  97%|█████████▋| 282/290 [00:00<00:00, 382.19it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 388.97it/s]
+  parent_ta_s4321 step 1/393 loss 1.651 (36s, about 3.9 h left)
+  parent_ta_s4321 step 11/393 loss 1.663 (422s, about 4.1 h left)
+  parent_ta_s4321 step 21/393 loss 1.587 (812s, about 4.0 h left)
+  parent_ta_s4321 step 31/393 loss 1.549 (1200s, about 3.9 h left)
+  parent_ta_s4321 step 41/393 loss 1.475 (1582s, about 3.8 h left)
+  save point written at step 50 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 51/393 loss 1.394 (1976s, about 3.7 h left)
+  parent_ta_s4321 step 61/393 loss 1.463 (2369s, about 3.6 h left)
+  parent_ta_s4321 step 71/393 loss 1.423 (2755s, about 3.5 h left)
+  parent_ta_s4321 step 81/393 loss 1.412 (3146s, about 3.4 h left)
+  parent_ta_s4321 step 91/393 loss 1.274 (3532s, about 3.3 h left)
+  save point written at step 100 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 101/393 loss 1.400 (3917s, about 3.1 h left)
+  parent_ta_s4321 step 111/393 loss 1.395 (4305s, about 3.0 h left)
+  parent_ta_s4321 step 121/393 loss 1.363 (4691s, about 2.9 h left)
+  parent_ta_s4321 step 131/393 loss 1.321 (5069s, about 2.8 h left)
+  parent_ta_s4321 step 141/393 loss 1.257 (5454s, about 2.7 h left)
+  save point written at step 150 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 151/393 loss 1.195 (22310s, about 9.9 h left)
+  parent_ta_s4321 step 161/393 loss 1.327 (22673s, about 9.1 h left)
+  parent_ta_s4321 step 171/393 loss 1.289 (23052s, about 8.3 h left)
+  parent_ta_s4321 step 181/393 loss 1.177 (23451s, about 7.6 h left)
+  parent_ta_s4321 step 191/393 loss 1.120 (23857s, about 7.0 h left)
+  save point written at step 200 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 201/393 loss 1.052 (24267s, about 6.4 h left)
+  parent_ta_s4321 step 211/393 loss 1.073 (24677s, about 5.9 h left)
+  parent_ta_s4321 step 221/393 loss 1.134 (25087s, about 5.4 h left)
+  parent_ta_s4321 step 231/393 loss 1.167 (25509s, about 5.0 h left)
+  parent_ta_s4321 step 241/393 loss 1.051 (25941s, about 4.5 h left)
+  save point written at step 250 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 251/393 loss 1.049 (26384s, about 4.1 h left)
+  parent_ta_s4321 step 261/393 loss 1.105 (26829s, about 3.8 h left)
+  parent_ta_s4321 step 271/393 loss 1.056 (27258s, about 3.4 h left)
+  parent_ta_s4321 step 281/393 loss 1.016 (27690s, about 3.1 h left)
+  parent_ta_s4321 step 291/393 loss 0.868 (28124s, about 2.7 h left)
+  save point written at step 300 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 301/393 loss 0.998 (28559s, about 2.4 h left)
+  parent_ta_s4321 step 311/393 loss 1.122 (29003s, about 2.1 h left)
+  parent_ta_s4321 step 321/393 loss 0.997 (29437s, about 1.8 h left)
+  parent_ta_s4321 step 331/393 loss 0.975 (29869s, about 1.6 h left)
+  parent_ta_s4321 step 341/393 loss 0.906 (30321s, about 1.3 h left)
+  save point written at step 350 (D:\Independent Research\LLM Configurator run\savepoints/parent_ta_s4321_savepoint.pt)
+  parent_ta_s4321 step 351/393 loss 0.899 (30790s, about 1.0 h left)
+  parent_ta_s4321 step 361/393 loss 1.054 (31247s, about 0.8 h left)
+  parent_ta_s4321 step 371/393 loss 0.777 (31711s, about 0.5 h left)
+  parent_ta_s4321 step 381/393 loss 0.905 (32174s, about 0.3 h left)
+  parent_ta_s4321 step 391/393 loss 0.919 (32641s, about 0.0 h left)
+  parent_ta_s4321 step 393/393 loss 0.724 (32734s, about 0.0 h left)
+Saved C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_ta_s4321_layers.safetensors (288 tensors) in 32735s; final loss 0.939
+=== [6] Shakespeare parent seed 4321 
+Building parent_shk_s4321 on cpu (14 threads), seed 4321, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+dataset load failed, using the original file: Dataset scripts are no longer supported, but found tiny_shakespeare.py
+Shakespeare train tokens 270360; budget 804864 tokens = 3.0 passes
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 283.20it/s]Loading weights:  25%|██▍       | 72/290 [00:00<00:00, 303.06it/s]Loading weights:  36%|███▌      | 105/290 [00:00<00:00, 303.54it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:00, 298.13it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 279.92it/s]Loading weights:  70%|███████   | 203/290 [00:00<00:00, 303.10it/s]Loading weights:  81%|████████  | 234/290 [00:00<00:00, 291.05it/s]Loading weights:  91%|█████████ | 264/290 [00:00<00:00, 261.17it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 291.29it/s]
+  parent_shk_s4321 step 1/393 loss 4.010 (44s, about 4.8 h left)
+  parent_shk_s4321 step 11/393 loss 3.701 (501s, about 4.8 h left)
+  parent_shk_s4321 step 21/393 loss 3.463 (966s, about 4.8 h left)
+  parent_shk_s4321 step 31/393 loss 3.532 (1438s, about 4.7 h left)
+  parent_shk_s4321 step 41/393 loss 3.741 (1895s, about 4.5 h left)
+  save point written at step 50 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 51/393 loss 3.374 (2365s, about 4.4 h left)
+  parent_shk_s4321 step 61/393 loss 3.566 (2813s, about 4.3 h left)
+  parent_shk_s4321 step 71/393 loss 3.618 (3365s, about 4.2 h left)
+  parent_shk_s4321 step 81/393 loss 3.425 (3873s, about 4.1 h left)
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\build_parent_any.py", line 132, in <module>
+    loss = model(input_ids=xb, labels=xb).loss / accum
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\utils\generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\models\qwen2\modeling_qwen2.py", line 460, in forward
+    loss = self.loss_function(logits=logits, labels=labels, vocab_size=self.config.vocab_size, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\loss\loss_utils.py", line 72, in ForCausalLMLoss
+    loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\loss\loss_utils.py", line 42, in fixed_cross_entropy
+    loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\functional.py", line 3561, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        label_smoothing,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 311164928 bytes.
+=== [7] family B repeats 1-2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 287, in <module>
+    LF = {nm: safe_open(f"{args.layers_dir}/parent_{fn}_layers.safetensors", framework="pt") for nm, fn in (("en", args.en_name), ("ta", args.ta_name))}
+              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: No such file or directory: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_s4321_layers.safetensors
+=== [8] family A repeat 2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+
+=== child_avg@10%#r2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 331.81it/s]Loading weights:  24%|██▍       | 69/290 [00:00<00:00, 332.29it/s]Loading weights:  36%|███▌      | 103/290 [00:00<00:00, 325.67it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:00, 305.73it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 287.54it/s]Loading weights:  69%|██████▉   | 201/290 [00:00<00:00, 303.58it/s]Loading weights:  80%|████████  | 232/290 [00:00<00:00, 285.96it/s]Loading weights:  90%|█████████ | 261/290 [00:00<00:00, 275.11it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 305.35it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 348, in <module>
+    hist, info = bring_up(m, shuffled if kind == "child_avg_shuffled" else pool, run)
+                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 218, in bring_up
+    scaler.scale(loss).backward(); tot += loss.item()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 17432576 bytes.
+=== [9] final verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8% (1 repeat(s)); gained 16, lost 11, p = 0.4421; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210; noise seeds 4115805604
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+[exit code 0] 
+=== [1] Shakespeare parent seed 1234 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_layers.safetensors
+=== [2] family A repeat 1 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                30.8%      16    11          0.442
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [3] control: Wikipedia child repeat 1 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  12.98->13.48   3.469->3.683   10.02->10.26     5.12->5.49   25%->33%     11762
+
+Noise seeds (fresh per run): child_avg@10%#r1 1452782211
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் தன்னுடைய போது அற்ற வளர்ச்சி, ஆகாப்பவேண்டும். /  / செ
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலை அவர் சுற்றப் பொருளும்
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி விட்டுக் காமத்திற்குச் சொல
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாத கடல், வாழும் அகன்றவரையும் பெற்றானதாப் படி சொல்�
+   [அம்மா] ன நிலையும் பழகி தோறுவதற்கு செலப்படும். /  / சீரங்கள் விரும்பி
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும் எனத்
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றுப் பழகி வேண
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more damage this time
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                33.3%      17     7          0.064
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [4] first verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8% (1 repeat(s)); gained 16, lost 11, p = 0.4421; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210; noise seeds 4115805604
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+=== [5] Tamil parent seed 4321 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_ta_s4321_layers.safetensors
+=== [6] Shakespeare parent seed 4321 
+Building parent_shk_s4321 on cpu (14 threads), seed 4321, micro 2 x accum 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (401761 > 131072). Running this sequence through the model will result in indexing errors
+Tamil train tokens 401761 -> 393 steps (the first parents used 393)
+dataset load failed, using the original file: Dataset scripts are no longer supported, but found tiny_shakespeare.py
+Shakespeare train tokens 270360; budget 804864 tokens = 3.0 passes
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 341.35it/s]Loading weights:  24%|██▍       | 70/290 [00:00<00:01, 132.57it/s]Loading weights:  31%|███       | 90/290 [00:00<00:01, 141.46it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 202.46it/s]Loading weights:  59%|█████▉    | 172/290 [00:00<00:00, 252.87it/s]Loading weights:  71%|███████▏  | 207/290 [00:00<00:00, 278.65it/s]Loading weights:  83%|████████▎ | 240/290 [00:01<00:00, 291.08it/s]Loading weights:  95%|█████████▍| 275/290 [00:01<00:00, 304.09it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 253.72it/s]
+RESUMED from save point at step 50/393
+  parent_shk_s4321 step 51/393 loss 3.374 (39s, about 3.7 h left)
+  parent_shk_s4321 step 61/393 loss 3.566 (414s, about 3.5 h left)
+  parent_shk_s4321 step 71/393 loss 3.618 (781s, about 3.3 h left)
+  parent_shk_s4321 step 81/393 loss 3.425 (1147s, about 3.2 h left)
+  parent_shk_s4321 step 91/393 loss 3.667 (1587s, about 3.2 h left)
+  save point written at step 100 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 101/393 loss 3.217 (2011s, about 3.2 h left)
+  parent_shk_s4321 step 111/393 loss 3.626 (2393s, about 3.1 h left)
+  parent_shk_s4321 step 121/393 loss 3.407 (2767s, about 2.9 h left)
+  parent_shk_s4321 step 131/393 loss 3.681 (3141s, about 2.8 h left)
+  parent_shk_s4321 step 141/393 loss 2.478 (3534s, about 2.7 h left)
+  save point written at step 150 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 151/393 loss 2.761 (3940s, about 2.6 h left)
+  parent_shk_s4321 step 161/393 loss 2.827 (4317s, about 2.5 h left)
+  parent_shk_s4321 step 171/393 loss 2.545 (4700s, about 2.4 h left)
+  parent_shk_s4321 step 181/393 loss 2.719 (5084s, about 2.3 h left)
+  parent_shk_s4321 step 191/393 loss 2.696 (5466s, about 2.2 h left)
+  save point written at step 200 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 201/393 loss 2.750 (5885s, about 2.1 h left)
+  parent_shk_s4321 step 211/393 loss 2.464 (6252s, about 2.0 h left)
+  parent_shk_s4321 step 221/393 loss 2.574 (6621s, about 1.8 h left)
+  parent_shk_s4321 step 231/393 loss 2.742 (6984s, about 1.7 h left)
+  parent_shk_s4321 step 241/393 loss 2.511 (7353s, about 1.6 h left)
+  save point written at step 250 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 251/393 loss 2.628 (7729s, about 1.5 h left)
+  parent_shk_s4321 step 261/393 loss 2.635 (8090s, about 1.4 h left)
+  parent_shk_s4321 step 271/393 loss 1.722 (8460s, about 1.3 h left)
+  parent_shk_s4321 step 281/393 loss 1.703 (8823s, about 1.2 h left)
+  parent_shk_s4321 step 291/393 loss 1.540 (9190s, about 1.1 h left)
+  save point written at step 300 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 301/393 loss 1.692 (9564s, about 1.0 h left)
+  parent_shk_s4321 step 311/393 loss 1.568 (9933s, about 0.9 h left)
+  parent_shk_s4321 step 321/393 loss 1.518 (10299s, about 0.8 h left)
+  parent_shk_s4321 step 331/393 loss 1.485 (10669s, about 0.7 h left)
+  parent_shk_s4321 step 341/393 loss 1.666 (11033s, about 0.5 h left)
+  save point written at step 350 (D:\Independent Research\LLM Configurator run\savepoints/parent_shk_s4321_savepoint.pt)
+  parent_shk_s4321 step 351/393 loss 1.463 (11404s, about 0.4 h left)
+  parent_shk_s4321 step 361/393 loss 1.657 (11771s, about 0.3 h left)
+  parent_shk_s4321 step 371/393 loss 1.557 (12134s, about 0.2 h left)
+  parent_shk_s4321 step 381/393 loss 1.614 (12501s, about 0.1 h left)
+  parent_shk_s4321 step 391/393 loss 1.474 (12878s, about 0.0 h left)
+  parent_shk_s4321 step 393/393 loss 1.942 (12959s, about 0.0 h left)
+Saved C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_s4321_layers.safetensors (288 tensors) in 12960s; final loss 1.626
+=== [7] family B repeats 1-2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 40/290 [00:00<00:00, 391.61it/s]Loading weights:  28%|██▊       | 81/290 [00:00<00:00, 373.44it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 373.77it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 378.21it/s]Loading weights:  72%|███████▏  | 209/290 [00:00<00:00, 390.34it/s]Loading weights:  86%|████████▌ | 250/290 [00:00<00:00, 373.47it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 398.51it/s]
+reference base: English skill 48.00, Tamil scripture 5.693 (192s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 52/290 [00:00<00:00, 509.20it/s]Loading weights:  36%|███▌      | 103/290 [00:00<00:00, 492.16it/s]Loading weights:  53%|█████▎    | 153/290 [00:00<00:00, 460.67it/s]Loading weights:  69%|██████▉   | 200/290 [00:00<00:00, 445.33it/s]Loading weights:  84%|████████▍ | 245/290 [00:00<00:00, 421.41it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 448.84it/s]
+reference parent_en: English skill 65.10, Tamil scripture 8.172 (212s)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 298.19it/s]Loading weights:  29%|██▊       | 83/290 [00:00<00:00, 381.23it/s]Loading weights:  42%|████▏     | 122/290 [00:00<00:00, 320.21it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 393.35it/s]Loading weights:  78%|███████▊  | 227/290 [00:00<00:00, 403.68it/s]Loading weights:  95%|█████████▍| 275/290 [00:00<00:00, 410.69it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 405.48it/s]
+reference parent_ta: English skill 86.03, Tamil scripture 3.139 (214s)
+
+=== child_avg@10%#r1
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 45/290 [00:00<00:00, 446.45it/s]Loading weights:  31%|███       | 90/290 [00:00<00:00, 429.69it/s]Loading weights:  46%|████▌     | 134/290 [00:00<00:00, 339.67it/s]Loading weights:  59%|█████▊    | 170/290 [00:00<00:00, 282.75it/s]Loading weights:  75%|███████▌  | 218/290 [00:00<00:00, 337.49it/s]Loading weights:  88%|████████▊ | 255/290 [00:00<00:00, 340.25it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 353.84it/s]
+  child_avg@10%#r1 step 10: EN 34.75 TA 4.826 bridge nan% (inherited skill rise -1.38%, lr 5.0e-06) 349s
+  child_avg@10%#r1 step 20: EN 34.02 TA 4.826 bridge nan% (inherited skill rise -1.36%, lr 5.0e-06) 712s
+  child_avg@10%#r1 step 30: EN 33.88 TA 4.825 bridge nan% (inherited skill rise -1.39%, lr 5.0e-06) 1062s
+  child_avg@10%#r1 step 40: EN 33.90 TA 4.841 bridge nan% (inherited skill rise -1.06%, lr 5.0e-06) 1412s
+  child_avg@10%#r1 step 50: EN 33.66 TA 4.861 bridge nan% (inherited skill rise -0.66%, lr 5.0e-06) 1757s
+  child_avg@10%#r1 step 60: EN 33.73 TA 4.867 bridge nan% (inherited skill rise -0.54%, lr 5.0e-06) 2111s
+  child_avg@10%#r1 step 70: EN 33.92 TA 4.895 bridge nan% (inherited skill rise +0.05%, lr 5.0e-06) 2462s
+  child_avg@10%#r1 step 80: EN 34.45 TA 4.921 bridge nan% (inherited skill rise +0.58%, lr 5.0e-06) 2816s
+  child_avg@10%#r1 step 90: EN 35.46 TA 4.987 bridge nan% (inherited skill rise +1.93%, lr 5.0e-06) 3168s
+  child_avg@10%#r1 step 100: EN 35.70 TA 4.992 bridge nan% (inherited skill rise +2.03%, lr 5.0e-06) 3525s
+  child_avg@10%#r1 step 110: EN 36.09 TA 5.014 bridge nan% (inherited skill rise +2.47%, lr 5.0e-06) 3875s
+  child_avg@10%#r1 step 120: EN 36.14 TA 5.043 bridge nan% (inherited skill rise +3.08%, lr 5.0e-06) 4224s
+  child_avg@10%#r1 step 130: EN 36.50 TA 5.038 bridge nan% (inherited skill rise +2.97%, lr 5.0e-06) 4604s
+  child_avg@10%#r1 step 140: EN 36.69 TA 5.062 bridge nan% (inherited skill rise +3.46%, lr 5.0e-06) 4952s
+  child_avg@10%#r1 step 150: EN 37.11 TA 5.110 bridge nan% (inherited skill rise +4.43%, lr 5.0e-06) 5304s
+  child_avg@10%#r1 step 160: EN 40.04 TA 5.297 bridge nan% (inherited skill rise +9.86%, lr 5.0e-06) 5657s
+  child_avg@10%#r1 step 170: EN 40.48 TA 5.334 bridge nan% (inherited skill rise +11.07%, lr 5.0e-06) 6004s
+  child_avg@10%#r1: left the band; back to step 160, gentler (lr 2.5e-06)
+  child_avg@10%#r1 step 180: EN 40.26 TA 5.308 bridge nan% (inherited skill rise +10.46%, lr 2.5e-06) 6359s
+  child_avg@10%#r1: left the band; back to step 160, gentler (lr 1.3e-06)
+  child_avg@10%#r1 step 190: EN 40.06 TA 5.285 bridge nan% (inherited skill rise +9.91%, lr 1.3e-06) 6711s
+  child_avg@10%#r1 step 200: EN 40.27 TA 5.299 bridge nan% (inherited skill rise +10.49%, lr 1.3e-06) 7083s
+  child_avg@10%#r1: left the band; back to step 190, gentler (lr 6.3e-07)
+  child_avg@10%#r1 step 210: EN 40.16 TA 5.294 bridge nan% (inherited skill rise +10.19%, lr 6.3e-07) 7432s
+  child_avg@10%#r1: left the band; back to step 190, gentler (lr 3.1e-07)
+  child_avg@10%#r1 step 220: EN 40.16 TA 5.294 bridge nan% (inherited skill rise +10.19%, lr 3.1e-07) 7789s
+  child_avg@10%#r1: still leaves the band at the smallest step; keeping step 190
+  child_avg@10%#r1: kept step 190, modern Tamil 5.43 -> 6.00, 9890 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 26% -> 32%
+
+=== child_avg@10%#r2
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 284.68it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 292.58it/s]Loading weights:  37%|███▋      | 106/290 [00:00<00:00, 299.34it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:00, 295.50it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 281.61it/s]Loading weights:  70%|███████   | 203/290 [00:00<00:00, 294.83it/s]Loading weights:  82%|████████▏ | 237/290 [00:00<00:00, 286.77it/s]Loading weights:  92%|█████████▏| 267/290 [00:00<00:00, 287.64it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 299.99it/s]
+  child_avg@10%#r2 step 10: EN 34.81 TA 4.843 bridge nan% (inherited skill rise -1.02%, lr 5.0e-06) 344s
+  child_avg@10%#r2 step 20: EN 34.34 TA 4.820 bridge nan% (inherited skill rise -1.49%, lr 5.0e-06) 700s
+  child_avg@10%#r2 step 30: EN 34.13 TA 4.828 bridge nan% (inherited skill rise -1.34%, lr 5.0e-06) 1050s
+  child_avg@10%#r2 step 40: EN 33.87 TA 4.829 bridge nan% (inherited skill rise -1.30%, lr 5.0e-06) 1399s
+  child_avg@10%#r2 step 50: EN 33.73 TA 4.854 bridge nan% (inherited skill rise -0.80%, lr 5.0e-06) 1741s
+  child_avg@10%#r2 step 60: EN 33.77 TA 4.884 bridge nan% (inherited skill rise -0.18%, lr 5.0e-06) 2090s
+  child_avg@10%#r2 step 70: EN 33.64 TA 4.870 bridge nan% (inherited skill rise -0.46%, lr 5.0e-06) 2440s
+  child_avg@10%#r2 step 80: EN 34.68 TA 4.963 bridge nan% (inherited skill rise +1.44%, lr 5.0e-06) 2790s
+  child_avg@10%#r2 step 90: EN 35.43 TA 4.996 bridge nan% (inherited skill rise +2.12%, lr 5.0e-06) 3132s
+  child_avg@10%#r2 step 100: EN 36.02 TA 5.025 bridge nan% (inherited skill rise +2.70%, lr 5.0e-06) 3480s
+  child_avg@10%#r2 step 110: EN 36.41 TA 5.023 bridge nan% (inherited skill rise +2.67%, lr 5.0e-06) 3825s
+  child_avg@10%#r2 step 120: EN 36.40 TA 5.039 bridge nan% (inherited skill rise +2.98%, lr 5.0e-06) 4176s
+  child_avg@10%#r2 step 130: EN 36.67 TA 5.058 bridge nan% (inherited skill rise +3.38%, lr 5.0e-06) 4521s
+  child_avg@10%#r2 step 140: EN 36.75 TA 5.069 bridge nan% (inherited skill rise +3.59%, lr 5.0e-06) 4873s
+  child_avg@10%#r2 step 150: EN 36.83 TA 5.085 bridge nan% (inherited skill rise +3.92%, lr 5.0e-06) 5224s
+  child_avg@10%#r2 step 160: EN 39.60 TA 5.266 bridge nan% (inherited skill rise +8.66%, lr 5.0e-06) 5619s
+  child_avg@10%#r2 step 170: EN 39.77 TA 5.277 bridge nan% (inherited skill rise +9.11%, lr 5.0e-06) 5983s
+  child_avg@10%#r2 step 180: EN 40.43 TA 5.281 bridge nan% (inherited skill rise +10.94%, lr 5.0e-06) 6373s
+  child_avg@10%#r2: left the band; back to step 170, gentler (lr 2.5e-06)
+  child_avg@10%#r2 step 190: EN 40.09 TA 5.274 bridge nan% (inherited skill rise +10.00%, lr 2.5e-06) 6714s
+  child_avg@10%#r2: left the band; back to step 170, gentler (lr 1.3e-06)
+  child_avg@10%#r2 step 200: EN 39.93 TA 5.280 bridge nan% (inherited skill rise +9.55%, lr 1.3e-06) 7069s
+  child_avg@10%#r2 step 210: EN 40.17 TA 5.293 bridge nan% (inherited skill rise +10.21%, lr 1.3e-06) 7419s
+  child_avg@10%#r2: left the band; back to step 200, gentler (lr 6.3e-07)
+  child_avg@10%#r2 step 220: EN 40.06 TA 5.285 bridge nan% (inherited skill rise +9.92%, lr 6.3e-07) 7771s
+  child_avg@10%#r2 step 230: EN 40.42 TA 5.305 bridge nan% (inherited skill rise +10.91%, lr 6.3e-07) 8117s
+  child_avg@10%#r2: left the band; back to step 220, gentler (lr 3.1e-07)
+  child_avg@10%#r2 step 240: EN 40.25 TA 5.299 bridge nan% (inherited skill rise +10.43%, lr 3.1e-07) 8499s
+  child_avg@10%#r2: still leaves the band at the smallest step; keeping step 220
+  child_avg@10%#r2: kept step 220, modern Tamil 5.43 -> 5.93, 9544 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 26% -> 32%
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       190  43.77->47.18   3.495->3.740   10.98->11.46     5.43->6.00   26%->32%      9890
+   child_avg@10%#r2       220  43.77->47.08   3.495->3.746   10.98->11.56     5.43->5.93   26%->32%      9544
+
+Noise seeds (fresh per run): child_avg@10%#r1 1044209186, child_avg@10%#r2 2814606313
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மடங்கி ஆண்டு போக்கி / ச�
+   [மழை] க்கு அரசன் / அடியார்களுக்கு உதவி தொழுதுப் பற்றிப் / பழைந்தில
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அனைவில் அஞ்சி உணர்வி / சிறப்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்தொழுங்கி / அடியார்கள் அடியார
+   [அம்மா] நிலையுடையது. /  / உறவு அறியார் பழகி ஆட்சி வாழ்க / பழகி என ஏற்ற
+   [அம்மா] ன குடையில் பழகு தவறு / பழகுதல் செய்யும் வருந்தினரை அஞ்சிக
+   [கடல்] நிலையும் / பாவி அழியாத பற்று மாண / அடியाङ्कள் ஆட்டித் திருவ
+   [கடல்] , முயற்சி போக அதனால் கிடà�தாகும். /  / அரசருள ஆயின் நட்பு ஏவு / அ
+   [Who has seen the wind?] Or heard it roar? / No, the world and myself are mute; but when it rains, / The skies themselves are mighty as thunder. / What is it that you see, who says not "It's 
+   [Who has seen the wind?] The sea, and all that it doth conceal, / Has never beheld; nor will she ever see. /  / KING HERMIONE: / The world is vast, but I am alone. What remains? / To love me! /  / LE
+   [The rain began to fall] , and, as I looked on it, the / storm began to grow; there was an evil in it. The next / morning when he came out of prison, his look was one of / sorrow. Then we par
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; as if it were one day already. /  / BUTLER: / O God! this is no time for such a thing, yet we must go to
+-- child_avg@10%#r2
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மண்டன இயல்புகளும் / இடைய�
+   [மழை] க்கு அரசன் / அடிப்பவா ஆளும் உதவி நிறமும் / பொறுப்பவா மலையும்
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அருளிய அன்பு உலகில் / நினைத்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்து / குற்றம் வல்லம் அருளி / ஏழு ச
+   [அம்மா] நீங்கித் துவாத இன்பத்தை / பொற்றுடைய வாழ்க்கைகள் அவரோ
+   [அம்மா] ன இறைவில் / கடல்புரவோ விடுதி கண்டாய், / ஆழு அறுப் பொழுதாய் ச
+   [கடல்] குறைந்த / மனத்தில் மனத்தில் இருந்த அரசனே, / பழைபழை நின் பண
+   [கடல்] முறைப்பாத கடல் / வீர மிகுதியோடு அடியார்கள் / தன் சேயில் ந
+   [Who has seen the wind?] Or heard it sing? / No, the world and myself are mute; but when we see, / it is a sea of sound: my heart sings for joy / When I look on him that loves me; but when I 
+   [Who has seen the wind?] The sea, and the sun. I have seen them; but not the night. What am I thinking of when I see a lamp? /  / O'er the roof of my head I droop my heavy burden, / And think
+   [The rain began to fall] , and, as I looked on it, I felt sorry for the poor wretch. She had not done me any harm; she has only been too kind. /  / Lord: / I think he meant you ill, my lady: 
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; I could see the earth itself raining. /  / BUTTERFLY: / I wonder how they get their colours? /  / GREEN: / Col
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                31.7%      28    14          0.044
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [8] family A repeat 2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+
+=== child_avg@10%#r2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 41/290 [00:00<00:00, 407.75it/s]Loading weights:  28%|██▊       | 82/290 [00:00<00:00, 368.18it/s]Loading weights:  45%|████▍     | 130/290 [00:00<00:00, 378.18it/s]Loading weights:  61%|██████    | 176/290 [00:00<00:00, 372.66it/s]Loading weights:  76%|███████▌  | 219/290 [00:00<00:00, 389.30it/s]Loading weights:  89%|████████▉ | 259/290 [00:00<00:00, 389.15it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 392.42it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 348, in <module>
+    hist, info = bring_up(m, shuffled if kind == "child_avg_shuffled" else pool, run)
+                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\shakespeare_child.py", line 217, in bring_up
+    loss = model(input_ids=ids, attention_mask=att, labels=lab).loss * len(ids) / len(idx)
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\utils\generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\models\qwen2\modeling_qwen2.py", line 460, in forward
+    loss = self.loss_function(logits=logits, labels=labels, vocab_size=self.config.vocab_size, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\loss\loss_utils.py", line 72, in ForCausalLMLoss
+    loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\transformers\loss\loss_utils.py", line 42, in fixed_cross_entropy
+    loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\functional.py", line 3561, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        label_smoothing,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 131272704 bytes.
+=== [9] final verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8% (1 repeat(s)); gained 16, lost 11, p = 0.4421; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210; noise seeds 4115805604
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+--- FAMILY B (shk_s4321 + ta_s4321)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 65.10 | Tamil parent 86.03 | child 43.77
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.172 | Tamil parent 3.139 | child 3.495
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 4/120, after upbringing 1/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 1, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 25.8%->31.7%, 25.8%->31.7% (2 repeat(s)); gained 28, lost 14, p = 0.0436; Wikipedia child after 33.3% -> PASS
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.035, Wikipedia child 0.045
+     kept step 190, 220; noise seeds 1044209186, 2814606313
+FAMILY B: NOT SHOWN (P1 pass, P2 fail, P3 pass)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+[exit code 0] 
+=== [1] Shakespeare parent seed 1234 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_layers.safetensors
+=== [2] family A repeat 1 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                30.8%      16    11          0.442
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [3] control: Wikipedia child repeat 1 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  12.98->13.48   3.469->3.683   10.02->10.26     5.12->5.49   25%->33%     11762
+
+Noise seeds (fresh per run): child_avg@10%#r1 1452782211
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் தன்னுடைய போது அற்ற வளர்ச்சி, ஆகாப்பவேண்டும். /  / செ
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலை அவர் சுற்றப் பொருளும்
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி விட்டுக் காமத்திற்குச் சொல
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாத கடல், வாழும் அகன்றவரையும் பெற்றானதாப் படி சொல்�
+   [அம்மா] ன நிலையும் பழகி தோறுவதற்கு செலப்படும். /  / சீரங்கள் விரும்பி
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும் எனத்
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றுப் பழகி வேண
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more damage this time
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                33.3%      17     7          0.064
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [4] first verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8% (1 repeat(s)); gained 16, lost 11, p = 0.4421; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210; noise seeds 4115805604
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+--- FAMILY B (shk_s4321 + ta_s4321)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 65.10 | Tamil parent 86.03 | child 43.77
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.172 | Tamil parent 3.139 | child 3.495
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 4/120, after upbringing 1/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 1, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 25.8%->31.7%, 25.8%->31.7% (2 repeat(s)); gained 28, lost 14, p = 0.0436; Wikipedia child after 33.3% -> PASS
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.035, Wikipedia child 0.045
+     kept step 190, 220; noise seeds 1044209186, 2814606313
+FAMILY B: NOT SHOWN (P1 pass, P2 fail, P3 pass)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+=== [5] Tamil parent seed 4321 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_ta_s4321_layers.safetensors
+=== [6] Shakespeare parent seed 4321 
+already built: C:\Users\mukun\Documents\LLMConfig\laptop_gpu\from_drive/parent_shk_s4321_layers.safetensors
+=== [7] family B repeats 1-2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1', 'child_avg@10%#r2']
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       190  43.77->47.18   3.495->3.740   10.98->11.46     5.43->6.00   26%->32%      9890
+   child_avg@10%#r2       220  43.77->47.08   3.495->3.746   10.98->11.56     5.43->5.93   26%->32%      9544
+
+Noise seeds (fresh per run): child_avg@10%#r1 1044209186, child_avg@10%#r2 2814606313
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மடங்கி ஆண்டு போக்கி / ச�
+   [மழை] க்கு அரசன் / அடியார்களுக்கு உதவி தொழுதுப் பற்றிப் / பழைந்தில
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அனைவில் அஞ்சி உணர்வி / சிறப்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்தொழுங்கி / அடியார்கள் அடியார
+   [அம்மா] நிலையுடையது. /  / உறவு அறியார் பழகி ஆட்சி வாழ்க / பழகி என ஏற்ற
+   [அம்மா] ன குடையில் பழகு தவறு / பழகுதல் செய்யும் வருந்தினரை அஞ்சிக
+   [கடல்] நிலையும் / பாவி அழியாத பற்று மாண / அடியाङ्कள் ஆட்டித் திருவ
+   [கடல்] , முயற்சி போக அதனால் கிடà�தாகும். /  / அரசருள ஆயின் நட்பு ஏவு / அ
+   [Who has seen the wind?] Or heard it roar? / No, the world and myself are mute; but when it rains, / The skies themselves are mighty as thunder. / What is it that you see, who says not "It's 
+   [Who has seen the wind?] The sea, and all that it doth conceal, / Has never beheld; nor will she ever see. /  / KING HERMIONE: / The world is vast, but I am alone. What remains? / To love me! /  / LE
+   [The rain began to fall] , and, as I looked on it, the / storm began to grow; there was an evil in it. The next / morning when he came out of prison, his look was one of / sorrow. Then we par
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; as if it were one day already. /  / BUTLER: / O God! this is no time for such a thing, yet we must go to
+-- child_avg@10%#r2
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மண்டன இயல்புகளும் / இடைய�
+   [மழை] க்கு அரசன் / அடிப்பவா ஆளும் உதவி நிறமும் / பொறுப்பவா மலையும்
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அருளிய அன்பு உலகில் / நினைத்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்து / குற்றம் வல்லம் அருளி / ஏழு ச
+   [அம்மா] நீங்கித் துவாத இன்பத்தை / பொற்றுடைய வாழ்க்கைகள் அவரோ
+   [அம்மா] ன இறைவில் / கடல்புரவோ விடுதி கண்டாய், / ஆழு அறுப் பொழுதாய் ச
+   [கடல்] குறைந்த / மனத்தில் மனத்தில் இருந்த அரசனே, / பழைபழை நின் பண
+   [கடல்] முறைப்பாத கடல் / வீர மிகுதியோடு அடியார்கள் / தன் சேயில் ந
+   [Who has seen the wind?] Or heard it sing? / No, the world and myself are mute; but when we see, / it is a sea of sound: my heart sings for joy / When I look on him that loves me; but when I 
+   [Who has seen the wind?] The sea, and the sun. I have seen them; but not the night. What am I thinking of when I see a lamp? /  / O'er the roof of my head I droop my heavy burden, / And think
+   [The rain began to fall] , and, as I looked on it, I felt sorry for the poor wretch. She had not done me any harm; she has only been too kind. /  / Lord: / I think he meant you ill, my lady: 
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; I could see the earth itself raining. /  / BUTTERFLY: / I wonder how they get their colours? /  / GREEN: / Col
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                31.7%      28    14          0.044
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [8] family A repeat 2 
+Device: CPU (14 threads)
+English skill = held-out Shakespeare (16 gate chunks, 48 test chunks)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+resuming; already done: ['child_avg@10%#r1']
+
+=== child_avg@10%#r2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 39/290 [00:00<00:00, 377.89it/s]Loading weights:  28%|██▊       | 81/290 [00:00<00:00, 371.07it/s]Loading weights:  43%|████▎     | 124/290 [00:00<00:00, 388.12it/s]Loading weights:  57%|█████▋    | 165/290 [00:00<00:00, 391.28it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 407.45it/s]Loading weights:  88%|████████▊ | 256/290 [00:00<00:00, 394.54it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 406.15it/s]
+  child_avg@10%#r2 step 10: EN 34.15 TA 4.942 bridge nan% (inherited skill rise -0.84%, lr 5.0e-06) 351s
+  child_avg@10%#r2 step 20: EN 33.80 TA 4.929 bridge nan% (inherited skill rise -1.11%, lr 5.0e-06) 722s
+  child_avg@10%#r2 step 30: EN 33.68 TA 4.933 bridge nan% (inherited skill rise -1.02%, lr 5.0e-06) 1087s
+  child_avg@10%#r2 step 40: EN 33.46 TA 4.963 bridge nan% (inherited skill rise -0.43%, lr 5.0e-06) 1457s
+  child_avg@10%#r2 step 50: EN 33.25 TA 4.966 bridge nan% (inherited skill rise -0.36%, lr 5.0e-06) 1814s
+  child_avg@10%#r2 step 60: EN 33.23 TA 4.965 bridge nan% (inherited skill rise -0.38%, lr 5.0e-06) 2181s
+  child_avg@10%#r2 step 70: EN 33.10 TA 4.962 bridge nan% (inherited skill rise -0.45%, lr 5.0e-06) 2551s
+  child_avg@10%#r2 step 80: EN 34.18 TA 5.071 bridge nan% (inherited skill rise +1.74%, lr 5.0e-06) 2922s
+  child_avg@10%#r2 step 90: EN 34.98 TA 5.109 bridge nan% (inherited skill rise +2.51%, lr 5.0e-06) 3287s
+  child_avg@10%#r2 step 100: EN 35.66 TA 5.152 bridge nan% (inherited skill rise +3.37%, lr 5.0e-06) 3654s
+  child_avg@10%#r2 step 110: EN 35.94 TA 5.185 bridge nan% (inherited skill rise +4.03%, lr 5.0e-06) 4028s
+  child_avg@10%#r2 step 120: EN 35.87 TA 5.197 bridge nan% (inherited skill rise +4.28%, lr 5.0e-06) 4404s
+  child_avg@10%#r2 step 130: EN 36.16 TA 5.183 bridge nan% (inherited skill rise +3.99%, lr 5.0e-06) 4774s
+  child_avg@10%#r2 step 140: EN 36.13 TA 5.180 bridge nan% (inherited skill rise +3.93%, lr 5.0e-06) 5149s
+  child_avg@10%#r2 step 150: EN 36.33 TA 5.207 bridge nan% (inherited skill rise +4.48%, lr 5.0e-06) 5514s
+  child_avg@10%#r2 step 160: EN 38.97 TA 5.431 bridge nan% (inherited skill rise +9.42%, lr 5.0e-06) 5889s
+  child_avg@10%#r2 step 170: EN 39.29 TA 5.479 bridge nan% (inherited skill rise +10.31%, lr 5.0e-06) 6267s
+  child_avg@10%#r2: left the band; back to step 160, gentler (lr 2.5e-06)
+  child_avg@10%#r2 step 180: EN 39.16 TA 5.453 bridge nan% (inherited skill rise +9.93%, lr 2.5e-06) 6639s
+  child_avg@10%#r2 step 190: EN 39.37 TA 5.449 bridge nan% (inherited skill rise +10.53%, lr 2.5e-06) 7013s
+  child_avg@10%#r2: left the band; back to step 180, gentler (lr 1.3e-06)
+  child_avg@10%#r2 step 200: EN 39.36 TA 5.467 bridge nan% (inherited skill rise +10.50%, lr 1.3e-06) 7388s
+  child_avg@10%#r2: left the band; back to step 180, gentler (lr 6.3e-07)
+  child_avg@10%#r2 step 210: EN 39.22 TA 5.452 bridge nan% (inherited skill rise +10.11%, lr 6.3e-07) 7760s
+  child_avg@10%#r2: left the band; back to step 180, gentler (lr 3.1e-07)
+  child_avg@10%#r2 step 220: EN 39.21 TA 5.451 bridge nan% (inherited skill rise +10.07%, lr 3.1e-07) 8142s
+  child_avg@10%#r2: still leaves the band at the smallest step; keeping step 180
+  child_avg@10%#r2: kept step 180, modern Tamil 5.44 -> 5.90, 10282 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 27% -> 30%
+Saved upbringing_results.json
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+   child_avg@10%#r2       180  43.69->47.32   3.485->3.740   10.71->11.23     5.44->5.90   27%->30%     10282
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604, child_avg@10%#r2 3435681042
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+-- child_avg@10%#r2
+   [மழை] நிலாது சிவனோடு / அருள்கள் உறவேண்டும் அல்லர் மலை / காலை தன
+   [மழை] க்கு அரசன் / அடியார்தம் இல்லாதவர்க்கு / ஆர்வந்திருப்ப நாயெழ
+   [பயணம்] நிலாது சேர்த்த / அற்றவன் ஆக அல்லா மடங்கி / பழகவேண்டும் போ
+   [பயணம்] கொள்ளாமல், பிரவு முன் வழி செய்ய நிலத்தின் அறிவை இருக்கு
+   [அம்மா] நீங்கிய / புகழ் என்ன வருந்து / அடியேன் ஆண்டோ அடியே / வல्लது
+   [அம்மா] னே! / Prajakantha! Pāñchakam! It is very beautiful. What a pity it would be if he had lost this. /  / ANANDAVARUNA: He has left me a poem, O Lord! / O Lord! I have neve
+   [கடல்] நிலாமை, வாழ்க்கை மனதில்லை. /  / அறவு அறவு இயப்பங்கள் எல்லோ
+   [கடல்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [Who has seen the wind?] No, he who sees not his foe's face / Can, by that mean, know when to draw and when to wave. /  / CAMILLO: / But how do you say a battle is won? /  / BUCKINGHAM: / Not by taki
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees me, I see all. How can the world deceive / me! My soul is like this man, who has seen the wind and / the clouds, and is
+   [The rain began to fall] , and the dew was dried up; and, while I lay in my tent there came a loud neigh, / and the sound did not depart. Turning my head, I saw the black horse with the t
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH / One day I saw two fair maidens in a garden, playing toge
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                30.4%      32    23          0.281
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)
+=== [9] final verdict 
+================================================================================================
+SHAKESPEARE TEST - Shakespeare parent + Thirukkural parent -> child reads out kural meanings (29 Nov 2026)
+================================================================================================
+Setup unchanged: Qwen2.5-0.5B, parents built by the same recipe, 50/50 merge, upbringing on kural->English pairs,
+10% band gate on both inherited skills, fresh noise in every run. Family A: seed 1234; family B: seed 4321.
+Control W: the Wikipedia child (22 Nov family) with the same upbringing.
+
+Shakespearean words in the upbringing meanings themselves: 2% of lessons; in the 120 true meanings: 1%
+
+--- FAMILY A (shk + ta)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 64.16 | Tamil parent 86.92 | child 43.69
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.373 | Tamil parent 3.145 | child 3.485
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 0/120, after upbringing 0/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 0, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 26.7%->30.8%, 26.7%->30.0% (2 repeat(s)); gained 32, lost 23, p = 0.2806; Wikipedia child after 33.3% -> FAIL
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.049, Wikipedia child 0.045
+     kept step 210, 180; noise seeds 4115805604, 3435681042
+FAMILY A: NOT SHOWN (P1 pass, P2 fail, P3 fail)
+
+--- FAMILY B (shk_s4321 + ta_s4321)
+P1 inheritance at birth (perplexity, lower = better):
+     held-out Shakespeare : base 48.00 | Shakespeare parent 65.10 | Tamil parent 86.03 | child 43.77
+     held-out Tamil script: base 5.693 | Shakespeare parent 8.172 | Tamil parent 3.139 | child 3.495
+     -> PASS
+P2 voice: meanings with a Shakespearean word - child at birth 4/120, after upbringing 1/120; Wikipedia child after 0/120
+     paired: only Shakespeare child 1, only Wikipedia child 0, p = 1.0000 -> FAIL
+P3 meaning: bridge 25.8%->31.7%, 25.8%->31.7% (2 repeat(s)); gained 28, lost 14, p = 0.0436; Wikipedia child after 33.3% -> PASS
+     (reported) content-word overlap with the true meaning: Shakespeare child 0.035, Wikipedia child 0.045
+     kept step 190, 220; noise seeds 1044209186, 2814606313
+FAMILY B: NOT SHOWN (P1 pass, P2 fail, P3 pass)
+
+OVERALL: NOT SHOWN
+
+First 12 held-out kurals - true meaning / Shakespeare child (A) / Wikipedia child, after upbringing:
+ [1] எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     true : Think before you start; to think that you can think after starting spells doom
+     shk  : The world will not accept a person who is unrighteous and has no compassion
+     wiki : The way of the wise is to be mindful and not forgetful; it does no harm if they are absent
+ [2] வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     true : Giving to the poor is charity; all else have the quality of anticipating a return
+     shk  : The world will not accept a fool, who is unprepared for the unseen
+     wiki : The best way to know if someone is sincere, and whether they are trustworthy or not; it’s by listening carefully
+ [3] உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     true : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     shk  : The world is a place where those who are virtuous, do the righteous deeds and refrain from doing evil
+     wiki : The world will not despise the righteous, for they are like a garden that never shrivels
+ [4] பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     true : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     shk  : The deeds that are done, and the words spoken – these two give birth to all other good deeds
+     wiki : The most effective way to do a task, is by doing it in the right place at the appropriate time
+ [5] உலகத்தோடு ஒட்ட ஒழுகல் பலகற்றும் கல்லார் அறிவிலா தார்
+     true : Those who don’t learn to abide by the decorous norms of the society, even if well-read, are unwise
+     shk  : Those who are not compassionate, will never be able to attain the highest level of compassion
+     wiki : Those who have learnt the ways of heaven, will not do anything evil even in their dreams
+ [6] அளவின்கண் நின்றொழுகல் ஆற்றார் களவின்கண் கன்றிய காத லவர்
+     true : The excessive love for swindling renders a person unable to abide by the limits of reason
+     shk  : The wise will not be swayed by the whims of others; they are anchored in their own beliefs
+     wiki : Those who are known to be virtuous, will not do anything evil in the world
+ [7] நயனிலன் என்பது சொல்லும் பயனில பாரித் துரைக்கும் உரை
+     true : One’s gracelessness is exposed by his elaborate hollow speeches
+     shk  : What is said, will be remembered; what not spoken, forgotten
+     wiki : Is it not better to speak, when you have nothing else to say than what is on your mind?
+ [8] நனவினால் நல்காரை நோவர் கனவினால் காதலர்க் காணா தவர்
+     true : They who have no dear ones to behold in their dreams blame him who visits me not in my waking hours
+     shk  : The rich will not be bothered by the poor; those who are in debt, they shall repay
+     wiki : The one who is fond of being pleased, will not be displeased even when he sees someone in distress
+ [9] ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் தாழாது உஞற்று பவர்
+     true : They will triumph over fate – they who persevere resolutely without respite
+     shk  : The world will not accept them who have no family and a good reputation
+     wiki : The world will not accept those who can’t govern their families and society
+ [10] சூழ்வார்கண் ணாக ஒழுகலான் மன்னவன் சூழ்வாரைக் சூழ்ந்து கொளல்
+     true : A ruler rules best with wise counsellors as eyes; select them after watchful scrutiny
+     shk  : The king who, by his own words and deeds, is known to be just in all ways will never resort to cruel reprisals
+     wiki : The king who can’t make the people happy, is like a god with no arms or legs
+ [11] உடம்பொடு உயிரிடை என்னமற் றன்ன மடந்தையொடு எம்மிடை நட்பு
+     true : What is the soul to the body? Such is the bond Between me And my lady
+     shk  : What is there to gain by being envious of those who have more than us
+     wiki : What is the use of being wise, if you can’t discern a friend from an enemy
+ [12] எனைமாட்சித் தாகியக் கண்ணும் வினைமாட்சி இல்லார்கண் இல்லது அரண்
+     true : However formidable it maybe, a fortress is futile for those not formidable in their deeds
+     shk  : Those who can’t do a task, that they have learnt to despise and shun will never be able to accomplish anything
+     wiki : Those who are devoid of compassion, will not be able to accomplish even a simple task in the forest
+
+Wrote shakespeare_report.txt, shakespeare_blind_sheet.md, shakespeare_blind_key.json
+[exit code 0] 

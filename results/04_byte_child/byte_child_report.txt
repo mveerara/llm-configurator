@@ -1,0 +1,36 @@
+==============================================================================
+BYTE-LEVEL CHILD, OPEN PROMPTS, INSIDE LENS - 26 Nov 2026
+==============================================================================
+hardware: Tesla T4
+
+Bits per byte (lower is better; comparable between token and byte reading):
+   model                   English Tamil scr.  modern Tamil
+   base (tokens)             1.032      1.063         0.835
+   parent_en (tokens)        0.973      1.162         0.984
+   parent_ta (tokens)        1.141      1.038         1.058
+   child_avg (tokens)        0.960      0.910         0.925
+   child_avg (bytes, birth)   16.133      2.696         3.084
+   child_avg (bytes, raised)    1.596      0.898         1.036
+   parent_ta (bytes, birth)   16.658      6.468         6.833
+   parent_ta (bytes, raised)    1.605      0.906         1.029
+   base (bytes, birth)      14.043      1.903         2.162
+   base (bytes, raised)      1.596      0.908         1.037
+
+Inside lens: kural -> own English meaning, best layer (chance 0.8%):
+   base (tokens)          best 4.2% at layer 14   (input layer 1.7%)
+   parent_en (tokens)     best 3.3% at layer 7   (input layer 1.7%)
+   parent_ta (tokens)     best 2.5% at layer 13   (input layer 1.7%)
+   child_avg (tokens)     best 2.5% at layer 7   (input layer 1.7%)
+   child_avg (bytes)      best 2.5% at layer 4   (input layer 0.8%)
+   parent_ta (bytes)      best 2.5% at layer 11   (input layer 0.8%)
+   base (bytes)           best 2.5% at layer 3   (input layer 0.8%)
+
+Byte child vs byte controls (same upbringing):
+   english          child 1.596 vs best control 1.596 -> child not better
+   tamil_scripture  child 0.898 vs best control 0.906 -> child better
+   modern_tamil     child 1.036 vs best control 1.029 -> child not better
+
+Kural matches in open-prompt continuations: 0
+
+Times (s): {"data": 19.7, "base tokens": 88.6, "parent_en tokens": 88.0, "parent_ta tokens": 88.1, "child_avg tokens": 86.4, "child_avg byte upbringing": 529.7, "child_avg bytes total": 878.2, "parent_ta byte upbringing": 524.2, "parent_ta bytes total": 798.8, "base byte upbringing": 528.2, "base bytes total": 804.6}
+Total: 2865 s

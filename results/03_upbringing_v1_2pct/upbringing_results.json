@@ -1,0 +1,495 @@
+{
+ "args": {
+  "models": "/content/models",
+  "base": "Qwen/Qwen2.5-0.5B",
+  "lr": 1e-05,
+  "steps": 150,
+  "batch": 16,
+  "check_every": 25,
+  "band": 0.02,
+  "seed": 21,
+  "run_name": "upbringing_v1",
+  "models_list": "base,parent_en,parent_ta,child_avg,child_walk,child_avg_shuffled"
+ },
+ "n_pool": 1210,
+ "n_test": 120,
+ "results": {
+  "base": {
+   "before": {
+    "ppl_en": 19.149976799235194,
+    "ppl_ta": 5.693843397809929,
+    "ppl_gen": 10.035227580190654,
+    "bridge_gen": 0.225,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The number of the triangle is equal to its area."
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The first time I saw the movie, it was a very good one. It's not that bad."
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The United Nations has been able to achieve the Millennium Development Goals (MDGs) by 2015."
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The number of the students in a class is 10 more than twice as many as there are girls. If this student count was increased by one, then it would be equal to three times that"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 19.149976799235194,
+    "ppl_ta": 5.693843397809929,
+    "ppl_gen": 10.035227580190654,
+    "bridge_gen": 0.225,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The number of the triangle is equal to its area."
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The first time I saw the movie, it was a very good one. It's not that bad."
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The United Nations has been able to achieve the Millennium Development Goals (MDGs) by 2015."
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The number of the students in a class is 10 more than twice as many as there are girls. If this student count was increased by one, then it would be equal to three times that"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 22.057566494322813,
+     "ta": 6.1626036118185565,
+     "bridge": 0.16666666666666666
+    },
+    {
+     "step": 25,
+     "loss": 3.887023687362671,
+     "en": 22.532368946227322,
+     "ta": 8.1072885113312,
+     "bridge": 0.25
+    }
+   ],
+   "stopped_at": 0
+  },
+  "parent_en": {
+   "before": {
+    "ppl_en": 12.451028051680735,
+    "ppl_ta": 7.1508033755637666,
+    "ppl_gen": 17.469936190861617,
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The Indian Army 's 1st Infantry Division is a division of the Indian Armed Forces . It was formed in July , 2007 and has been deployed to Afghanistan since October 2"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The Way to the Moon : A Novel of Apollo 17 and Its Impact on Human Space Exploration , Part One ( Volume I ) "
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "\" The Way to the Moon ( 1970 ) "
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The Great Wall of China ( 2013 ) "
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 12.451028051680735,
+    "ppl_ta": 7.1508033755637666,
+    "ppl_gen": 17.469936190861617,
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The Indian Army 's 1st Infantry Division is a division of the Indian Armed Forces . It was formed in July , 2007 and has been deployed to Afghanistan since October 2"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The Way to the Moon : A Novel of Apollo 17 and Its Impact on Human Space Exploration , Part One ( Volume I ) "
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "\" The Way to the Moon ( 1970 ) "
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The Great Wall of China ( 2013 ) "
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 18.272670313349714,
+     "ta": 7.319696642909761,
+     "bridge": 0.25
+    },
+    {
+     "step": 25,
+     "loss": 3.960481882095337,
+     "en": 18.808061882368513,
+     "ta": 9.42451396942057,
+     "bridge": 0.21666666666666667
+    }
+   ],
+   "stopped_at": 0
+  },
+  "parent_ta": {
+   "before": {
+    "ppl_en": 29.061122402512186,
+    "ppl_ta": 3.149128323424679,
+    "ppl_gen": 11.620068622293585,
+    "bridge_gen": 0.225,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "(அறங்கையில்) அளவிற்குச் செல்வத்தோடு,"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "(பயன்) அழகி, மணிவளம், சோர்வு, உள்ளதூய‌"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "(பகைவரோடு) இழிவஞ்சி, பசலை மீண்டும் �"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "(கற்ற) பழத்தோடு, அச் சூழ்மலர்களைக் க�"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 28.085849526335732,
+    "ppl_ta": 3.256958019806008,
+    "ppl_gen": 10.649893614135156,
+    "bridge_gen": 0.225,
+    "bridge_rep_L18": 0.0416666679084301,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The world will be destroyed if the king is not virtuous; but, it can never perish when he becomes a tyrant"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The world will be filled with the wealth of those who are not stingy"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world is a place of wealth; the people who are not rich, will be deprived"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The world will be destroyed if the king is not wise enough to govern"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 31.10011692945047,
+     "ta": 5.9742350548294345,
+     "bridge": 0.16666666666666666
+    },
+    {
+     "step": 25,
+     "loss": 3.989790201187134,
+     "en": 29.88586603594932,
+     "ta": 5.936549074181312,
+     "bridge": 0.23333333333333334
+    },
+    {
+     "step": 50,
+     "loss": 3.8696789741516113,
+     "en": 30.85181644271365,
+     "ta": 5.8759316524263,
+     "bridge": 0.23333333333333334
+    },
+    {
+     "step": 75,
+     "loss": 3.710786819458008,
+     "en": 30.860675412424868,
+     "ta": 5.7871338313096095,
+     "bridge": 0.2833333333333333
+    },
+    {
+     "step": 100,
+     "loss": 2.8778512477874756,
+     "en": 31.985941791244496,
+     "ta": 6.400656720696553,
+     "bridge": 0.2833333333333333
+    }
+   ],
+   "stopped_at": 75
+  },
+  "child_avg": {
+   "before": {
+    "ppl_en": 12.956559497638045,
+    "ppl_ta": 3.4310678392072838,
+    "ppl_gen": 10.021678230053523,
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "\"The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; these were built in such an"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments or private organizations . This is because"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarvad\" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 12.956559497638045,
+    "ppl_ta": 3.4310678392072838,
+    "ppl_gen": 10.021678230053523,
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "\"The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; these were built in such an"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments or private organizations . This is because"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarvad\" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.586218829239428,
+     "ta": 4.767391569884441,
+     "bridge": 0.21666666666666667
+    },
+    {
+     "step": 25,
+     "loss": 3.912343978881836,
+     "en": 18.433031386349782,
+     "ta": 4.888387112925183,
+     "bridge": 0.25
+    }
+   ],
+   "stopped_at": 0
+  },
+  "child_walk": {
+   "before": {
+    "ppl_en": 13.044937206840022,
+    "ppl_ta": 3.76545265889198,
+    "ppl_gen": 10.205409504363463,
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.0,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The edifice of the temple is a stone structure, and it was built in 1054 BC. It has been described as \" an impressive monument with three stories , two entrances on each"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The Indian Ocean is the largest ocean in terms of area and volume, covering 368 million km2 ( 140 million sq mi ) . It has a surface temperature that averages about"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments . In 2013"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarunramulu\" is a Tamil-language action comedy directed by S. Ramaiah and starring Anupam Kher, Rajinai"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 13.044937206840022,
+    "ppl_ta": 3.76545265889198,
+    "ppl_gen": 10.205409504363463,
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.0,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The edifice of the temple is a stone structure, and it was built in 1054 BC. It has been described as \" an impressive monument with three stories , two entrances on each"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The Indian Ocean is the largest ocean in terms of area and volume, covering 368 million km2 ( 140 million sq mi ) . It has a surface temperature that averages about"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments . In 2013"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarunramulu\" is a Tamil-language action comedy directed by S. Ramaiah and starring Anupam Kher, Rajinai"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.73740939619654,
+     "ta": 4.83420142983786,
+     "bridge": 0.18333333333333332
+    },
+    {
+     "step": 25,
+     "loss": 3.9178414344787598,
+     "en": 18.372912298905334,
+     "ta": 5.033515266782294,
+     "bridge": 0.25
+    }
+   ],
+   "stopped_at": 0
+  },
+  "child_avg_shuffled": {
+   "before": {
+    "ppl_en": 12.956559497638045,
+    "ppl_ta": 3.4310678392072838,
+    "ppl_gen": 10.021678230053523,
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "\"The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; these were built in such an"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments or private organizations . This is because"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarvad\" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 12.956559497638045,
+    "ppl_ta": 3.4310678392072838,
+    "ppl_gen": 10.021678230053523,
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "\"The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; these were built in such an"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjected to surveillance by foreign governments or private organizations . This is because"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The ( 1984 ) film \" Aarvad\" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.586218829239428,
+     "ta": 4.767391569884441,
+     "bridge": 0.21666666666666667
+    },
+    {
+     "step": 25,
+     "loss": 3.6937899589538574,
+     "en": 18.551997484923355,
+     "ta": 4.877858804306067,
+     "bridge": 0.25
+    }
+   ],
+   "stopped_at": 0
+  }
+ }
+}

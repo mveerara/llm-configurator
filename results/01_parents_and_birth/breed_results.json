@@ -1,0 +1,896 @@
+{
+ "alpha": 0.5,
+ "band": 0.004329191127030637,
+ "band_parts": {
+  "en": {
+   "0.002": 0.000410220730781156,
+   "0.008": 0.00766417372977483
+  },
+  "ta": {
+   "0.002": -0.00019355587692419332,
+   "0.008": 0.000994208524286444
+  }
+ },
+ "ref_search": {
+  "en": 18.26241921768995,
+  "ta": 6.031874963179737
+ },
+ "recipes": {
+  "avg": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "guided": [
+   0.75,
+   0.75,
+   0.75,
+   0.75,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.75,
+   0.75,
+   0.75,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.75,
+   0.75,
+   0.75,
+   0.75,
+   0.75,
+   0.0,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "greedy": [
+   0.75,
+   0.75,
+   0.5,
+   0.25,
+   0.5,
+   0.25,
+   0.75,
+   0.0,
+   0.25,
+   0.0,
+   0.0,
+   0.5,
+   0.5,
+   0.25,
+   0.25,
+   0.25,
+   0.75,
+   0.5,
+   0.25,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "random": [
+   0.75,
+   0.5,
+   0.75,
+   1.0,
+   0.75,
+   0.25,
+   0.75,
+   0.5,
+   0.0,
+   0.0,
+   0.75,
+   0.25,
+   0.5,
+   0.25,
+   0.25,
+   0.0,
+   0.25,
+   1.0,
+   0.5,
+   0.25,
+   0.5,
+   1.0,
+   0.25,
+   0.5
+  ]
+ },
+ "search_F": {
+  "avg": 0.8761067768130442,
+  "guided": 0.8840566482939802,
+  "greedy": 0.8685625179213641,
+  "random": 0.874630988897177
+ },
+ "evals": {
+  "guided": 43,
+  "greedy": 90,
+  "random": 43
+ },
+ "walk": [
+  {
+   "layer": 1,
+   "action": "search",
+   "w": 0.75,
+   "F": 0.8747886643333849
+  },
+  {
+   "layer": 2,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8745415521560601
+  },
+  {
+   "layer": 3,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.875452489619944
+  },
+  {
+   "layer": 4,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8776853947456945
+  },
+  {
+   "layer": 5,
+   "action": "search",
+   "w": 0.0,
+   "F": 0.8763604187922791
+  },
+  {
+   "layer": 6,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.8762525907198284
+  },
+  {
+   "layer": 7,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.8781207046588089
+  },
+  {
+   "layer": 8,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.8795643621739022
+  },
+  {
+   "layer": 9,
+   "action": "search",
+   "w": 0.75,
+   "F": 0.8794792228875379
+  },
+  {
+   "layer": 10,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.880816055137176
+  },
+  {
+   "layer": 11,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8829850304741493
+  },
+  {
+   "layer": 12,
+   "action": "search",
+   "w": 0.0,
+   "F": 0.8792864057542298
+  },
+  {
+   "layer": 13,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.8785022885083058
+  },
+  {
+   "layer": 14,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.8807129218063043
+  },
+  {
+   "layer": 15,
+   "action": "carry",
+   "w": 0.0,
+   "F": 0.882334883857316
+  },
+  {
+   "layer": 16,
+   "action": "search",
+   "w": 0.75,
+   "F": 0.8821555140101257
+  },
+  {
+   "layer": 17,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8821004763708045
+  },
+  {
+   "layer": 18,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8828933138752406
+  },
+  {
+   "layer": 19,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8842112966714448
+  },
+  {
+   "layer": 20,
+   "action": "carry",
+   "w": 0.75,
+   "F": 0.8863527517487866
+  },
+  {
+   "layer": 21,
+   "action": "search",
+   "w": 0.0,
+   "F": 0.8840566482939802
+  },
+  {
+   "layer": 22,
+   "action": "search",
+   "w": 0.5,
+   "F": 0.8840566482939802
+  },
+  {
+   "layer": 23,
+   "action": "carry",
+   "w": 0.5,
+   "F": 0.8840566482939802
+  },
+  {
+   "layer": 24,
+   "action": "carry",
+   "w": 0.5,
+   "F": 0.8840566482939802
+  }
+ ],
+ "random_search_F": [
+  0.9161111510839988,
+  0.9584826594075135,
+  0.9128211916609109,
+  0.9206230032173546,
+  0.874630988897177,
+  0.8913167479793339,
+  0.9482102012308578,
+  0.8916623391605252,
+  0.900815445510277,
+  0.9145731704706831,
+  0.896102104650833,
+  0.9700758410886008,
+  0.956104764070709,
+  0.9067516101238952,
+  0.9388873696358837,
+  0.9219674681776122,
+  0.9422792688994978,
+  0.8979566584285974,
+  0.8785645924553427,
+  0.8905029077029641,
+  0.8873255017383196,
+  0.9112703646624345,
+  0.9055040776609474,
+  0.8905113967945969,
+  0.9146015440952957,
+  0.8896651123105641,
+  0.8934405177059488,
+  0.9009102757525707,
+  0.9042823423891133,
+  0.8906570387535999,
+  1.013639445011282,
+  0.9235694194148876,
+  1.021604270398827,
+  0.9122437551433176,
+  0.9210099614165657,
+  0.9401724223691204,
+  0.893586930668226,
+  0.9115264483768928,
+  0.9002871531257934,
+  0.9690363439353609,
+  0.9098830498049091,
+  0.8837390488857171,
+  0.892122824702501
+ ],
+ "guided_beats_random_share": 0.9302325581395349,
+ "results": {
+  "child_avg": {
+   "ppl_en": 12.97327513552999,
+   "ppl_ta": 3.4270515382338416,
+   "ppl_gen": 10.015752734774678,
+   "kural_completion_ppl": 4.397730791297757,
+   "kural_meaning_ppl": 2.803219634821151,
+   "bridge": {
+    "rep_top1_L12": 0.019999999552965164,
+    "rep_top1_L18": 0.009999999776482582,
+    "rep_top1_L24": 0.009999999776482582,
+    "gen_match_acc": 0.13,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "a Tamil kingdom that ruled the southern part of India from 985 to 1270. The name \"Cholas\" is derived from their patronage for Sanskrit literature and art, which were considered important in ancient Indian culture .  /  /  In addition , they had an extensive network of",
+    "EN general": "need to measure out 10 grams (g) or more. The amount is measured in milliliters (mL), which are the units used for measuring liquids and solids . A common method involves pouring water into an empty vessel , then adding solid ingredients such as sugar until it reaches its desired",
+    "TA kural, unseen": ". /  / அறமனத்தி அகழச்சொல்லும் வளர்மணத்தின் உயிர்யார் இல்லாத என்�",
+    "TA devotional": "தாம் / குடி மற்றது கணவர் அல்லாதபயன் பழகுள் / அடியங்கள் ஆட்சி",
+    "Cross: EN about Tamil": "the first step in learning a language is to learn its grammar. The same goes for mathematics, science and other subjects as well . In fact , it has been said by many teachers of English Language Arts ( ELA ) classes at schools around the world : \" If you don 't know how to",
+    "Cross: TA about science": "வற்றால், அதுபோல் வகையநம் இடையெழும் பணி உள்ள கொள்மைய�"
+   },
+   "kural_samples": [
+    "பட்டவளத்தில் அறி, மணியே பழகும் வஞ்சம் கொச்சிர் உடைய ஒரு",
+    "றுடியம் / பகலத்தி இயல்விட்டுச் செழுள் கொண்டு உடிய ஒருவன், ஏ",
+    "கடிவழி மணவளத்து கப்பங்கள் உருகும் 1580s – 947 A.D. / அடியஞ்சூழ",
+    "கடியமரணி மறப்பல அச்சமரணி ஆச்சம் இல்லந்து உண்டாக்கும், என்�",
+    "துணிவகரவற்றே துள்ளப் பயன் அழிந்து உண்டாக்கி, ஆசிரிய ஒருவன",
+    "பிரச்சரணம் அடலேயோ பழகும் மங்கள் வஞ்சம் ஆகிய ஒருவன், என்�",
+    "களால், அவர் மறதி கண்டபடம் (செய்சிற) இல்லாத உயிர்கள் என்று �",
+    "நடத்தலர் மறவி வண்டிய இச்சம் 158 (207) உள்ளது, என்று ஒருவன் �",
+    "ு, அறம் மெய்படி வரப்பச் சொல்லும் நண்ணும் கழல் என்று தோன்ற",
+    "கடியவற்பது அல்லாதபழகச் செய்து முள்ளும் இல்லங்கள், என்ன ஒ"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 18,
+      "replacement_chars": 1
+     },
+     "TA devotional": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 1
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 0.9896551724137931,
+     "broken_signs": 1,
+     "signs": 163,
+     "replacement_chars": 4
+    }
+   },
+   "F_test": 1.0640040495666367
+  },
+  "child_guided": {
+   "ppl_en": 13.060935533233263,
+   "ppl_ta": 3.7697100140200805,
+   "ppl_gen": 10.205043105785798,
+   "kural_completion_ppl": 4.537333129402489,
+   "kural_meaning_ppl": 2.98903259214625,
+   "bridge": {
+    "rep_top1_L12": 0.0,
+    "rep_top1_L18": 0.0,
+    "rep_top1_L24": 0.0,
+    "gen_match_acc": 0.15,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "a Tamil kingdom that ruled the southern part of India from 561 to 782 AD. The name \"Cholas\" is derived from their capital city, Kanchipuram ( now in Kerala ) , which means ' City of Kings '.  /  /  In its early years it had been",
+    "EN general": "need 10 grams ( g ) of black coffee and add some milk to it. The amount that is added depends on the size of your mug . If you use an extra large glass , for example , then about half a teaspoon will be enough ; if you go with medium or small glasses ,",
+    "TA kural, unseen": ". /  /  அறமனத்தகள் ( உயிரச் சொல்லி ) மணியே வழியை என்ன ? ஏற்ற ஒருவன",
+    "TA devotional": "புகழ், அவர்களாலத்தில் உடம்பி செய்யப்படும். /  /  நண்ணற்ற முகத்த",
+    "Cross: EN about Tamil": "the first man to walk on earth was a human being named Manasamurthy, who lived in Kerala. He is also known as \" The Father of Keralan Civilization \".  /  /  In 1975 , an archaeological team from India discovered and excavated a prehistoric settlement at Th",
+    "Cross: TA about science": "வற்றாகப் படி வளம், அது நல்ல கண்ணோய் உழங்கினால் இருக்க மு"
+   },
+   "kural_samples": [
+    "படி மற்கணவளத்தில் அழிவு உடூச்சியும், படி இல்லங்கள் என்று �",
+    "றுடமிலி / பகலத்தின் உள்ளச் செய்யும் கழலத்திட் வேண்டும், ஒரு",
+    "கினவள், மதிகண்டபடி வழியில் நிறைங்கிச் சொல்லும். /  /  உள்ள என்ற",
+    ", அறியமரணக் கடல் இசெப்பி உடூக்கும். /  /  நீங்கின் முகத்தில் ச",
+    "குறியத்தில் அவர் உண்டப் பயன் நிறீஇச் செய்வது இழிண்சோம்பி",
+    ", அரசில் படப்படும் இல்வழி ( மணியோ) என்ன? /  /  செய்ய ஒளி ஏற்று ஓர",
+    "களாமல், அவரத்திற்குப் படி இறுச்சுண்ணம் ( உள்ள) முடிழ்டு என்ற",
+    ", மாசலி இரண்டதற்கு உள்ளவர் ( நட்பு) விரும்பும். /  /  தீய என்ன? ஆ",
+    "ு, அமையப் படி வரல்ல மற்ற கண்ணோட்டம் ( நீங்கித் தொழில் ) எ",
+    "கடியத்தைப் பறவேல் அழில்செய்மூன்றுள் எச்சம் ஏற்று ஒன்னங"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 14,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 18,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 1.0,
+     "broken_signs": 1,
+     "signs": 181,
+     "replacement_chars": 1
+    }
+   },
+   "F_test": 1.1217904331330355
+  },
+  "child_greedy": {
+   "ppl_en": 12.854722283246831,
+   "ppl_ta": 3.6732228938471443,
+   "ppl_gen": 10.249903529583,
+   "kural_completion_ppl": 4.530842688855362,
+   "kural_meaning_ppl": 2.950380804070008,
+   "bridge": {
+    "rep_top1_L12": 0.009999999776482582,
+    "rep_top1_L18": 0.009999999776482582,
+    "rep_top1_L24": 0.0,
+    "gen_match_acc": 0.13,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "a Tamil kingdom that ruled the southern part of India from 985 to 1274. The name \"Cholas\" is derived from their capital city, Kanchipuram ( now in Kerala ) , which means ' City of Kings '.  /  /  In its early years , the ch",
+    "EN general": "need to measure out 10 ml ( or about one teaspoon ) . The amount is measured in milliliters , which are the units used for volume measurement on most scales and measuring instruments. A common unit that can be converted into milliliters includes ounces , grams , kilograms , pounds , tons",
+    "TA kural, unseen": ", அதனம் இகழ்வி உண்டாய். /  / இறைச்சொல்லும் முள்ள என்ன ஏன் யஞ்ச",
+    "TA devotional": "தாம் புகழ்ந்தி / படவரத்து அறியல் மணிகள் உயிர்ச்சில் ஆகின்ற எ",
+    "Cross: EN about Tamil": "the first man to cross a river was not necessarily the one who reached it, but rather whoever had crossed with his boat in front of him. This is known as \" The First Man Theory\" and has been used by many schools since its inception .  /  /  = = History = =  /  /  In 1",
+    "Cross: TA about science": "வற்றாகப் படி / மணத்தில் வல்கள் மழையே அவர் உண்டங்கள், நின்ற"
+   },
+   "kural_samples": [
+    "தவற்களி அடியபழகச் சேர்வங்கண் 1985 முதல் போல் உள்ளது, என்�",
+    "றுடமிலி / பகலத்தின் வளர்க்குச் செய்யும் இழிண்டு, உடமிர் ஒரு �",
+    "கினவளது, மடந்தி வழப்பண்டில் கொடுக்கும். /  / அறனை உண்ணங்கு என்�",
+    "கடியமரணி மறப்பல் அச்சமரணி ஆசிரிந்த இனின் உள்ளம் என்று ஒரு ஏ",
+    ", அவரினுள் வகசதற்றுபோய் நண்ணும். /  / இழித்த இழியஞ்சி உடைய ஒருவ",
+    ", அரசின் படப்பண்டல் வழியில் மயங்கும். /  / இளென்சொல்லும் ( இல்ல�",
+    "களாமல், அவரத்திற்கு உடையபற்றி ( மண) இசெய்ச் சொல்லும் என்஀",
+    ", மாசலி உடூரவதற்று வளர்ந்த இணையும் ( என்ன ) , ஆகிய ஒருவன் ஏற",
+    "ு, அமைச் சரணபடி வல்ல பயனறிந்து மழீஅது என்று கொண்டு ஆகும்.",
+    "கடியவற்பதல் அழித்தப் பசுள் முகம் இல்லாத செய்யும் என்ன? / அழி�"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 19,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 1.0,
+     "broken_signs": 1,
+     "signs": 170,
+     "replacement_chars": 5
+    }
+   },
+   "F_test": 1.0982245303824647
+  },
+  "child_random": {
+   "ppl_en": 13.088197152492766,
+   "ppl_ta": 3.5366733220408126,
+   "ppl_gen": 10.115528466842386,
+   "kural_completion_ppl": 4.496791270924897,
+   "kural_meaning_ppl": 2.8667228663310134,
+   "bridge": {
+    "rep_top1_L12": 0.019999999552965164,
+    "rep_top1_L18": 0.009999999776482582,
+    "rep_top1_L24": 0.0,
+    "gen_match_acc": 0.13,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "the last of four great dynasties to rule in Tamil Nadu. The first two were Pallava and Pandyan , followed by a third ( unknown ) who ruled from 480 – 563 . This fourth ruler is known as Rajendrachalam, or \" King Raja",
+    "EN general": "need 10 grams (g) each for the water and sugar. If there is no available ingredient in your kitchen that matches this amount , then it would be better to buy some . The price per gram increases as more ingredients are added ; if all other factors remain constant , adding one additional teaspoon",
+    "TA kural, unseen": ", அதனம் வகையறச் சொல்லி உண்டாக்கும். /  / அழியஞ்சு மாளா என்ன",
+    "TA devotional": "தாம் புகழ்ந்தவர், அதற்கண் மலர்ச்சி உடையப் போல் என்ன? /  / அளவு",
+    "Cross: EN about Tamil": "the first man to walk on earth was a fisherman named Rama, who had been born in an oceanic country and returned home after his father died. The story of this event is found in the epic poem Mahabharata , which also contains many other stories about heroes from ancient India .",
+    "Cross: TA about science": "வற்றால், அதுபோலக் கடமையே பணி செழுக்க வளர்ந்த முகத்தில் �"
+   },
+   "kural_samples": [
+    "பட்டதற்கு / பணவி மழோச வளர்ச்சி அறியாத உள்ளது, இவ்வஞ்சூழ்ஏ",
+    "றிலமுதல் / பகையச் சடையாள் இழங்கி விட்டு உண்ணாமல், ஆகிய ஒ",
+    "கடியவளத்தி மணிக்குழப்பங்கள் வந்து சொல்லும் உள்ளது, என்று",
+    ", அறியமரணக் கடல் மறப்பச் செய்ந்த இடையோ. உடைய என்று ஒருவன",
+    "துணிவகரவற்றப் பயன் துள்ளச் செழுந்து அன்னும் இனிய உண்டஞ்ச",
+    ", அரசனிடப்பட்ட மணியளிருயல்வது செய்யும். /  / இழில்ளேன் என்ன ஏன் �",
+    "களால், அவர் மறதி கடமே உண்டங்கள். /  / பசு செய்யும் என்று ஒருவன",
+    ", மாசற்றது எல்லார் நடவுளி. /  / அண்ணும் தீமேல் வெள்ளம் உடைய �",
+    "ு, அறம் மெய்படி வரப்படும். /  / அழல் கண்ணும் தசில் நிறையும் சொல",
+    "அறியவளத்தக்கப் பட்சி அல்லாமல், மழையஞ்சின் இசெய்யும் என்�"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 18,
+      "replacement_chars": 1
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 1.0,
+     "broken_signs": 1,
+     "signs": 173,
+     "replacement_chars": 3
+    }
+   },
+   "F_test": 1.0859817337825102
+  },
+  "parent_en": {
+   "ppl_en": 12.443437567323048,
+   "ppl_ta": 7.153191034177486,
+   "ppl_gen": 17.422729372592933,
+   "kural_completion_ppl": 6.796979759525419,
+   "kural_meaning_ppl": 5.5168523240762655,
+   "bridge": {
+    "rep_top1_L12": 0.009999999776482582,
+    "rep_top1_L18": 0.019999999552965164,
+    "rep_top1_L24": 0.0,
+    "gen_match_acc": 0.21,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "a period of prosperity and cultural flourishing in the Indian subcontinent . The kingdom 's capital , Puri ( now part of Delhi ) is located on top of Mount Kailash at an elevation above sea level that reaches 14 @,@ 037 feet ( 5298",
+    "EN general": "need to measure out 1 teaspoon ( or about one @-@ sixth tablespoon ) . The amount is measured in teaspoons , and the measurement unit for cups can be either ounces or milliliters depending on whether it has been converted from grams into pounds using an ounce scale ; this depends largely upon how",
+    "TA kural, unseen": "( 1870 – 92 ) , a naval officer who served as the commander of HMS Queen Elizabeth II .  /  /  = = Early life and education : 1853 to 64 = =  /  /  John William Brown was born in London on May 12 ,",
+    "TA devotional": "குட்டம் ( 1930 ) , a novel by the British novelist and poet T. S. Eliot .  /  /  = = Reception = =  /  /  The poem was first published in Poetry magazine on May 28 , 1947 ; it is",
+    "Cross: EN about Tamil": "the four elements of nature are fire , water and earth . The three primary colors were blue ( sky ) , yellow ( sun rays from a tree or other source ) and red ( blood in human body ).  /  /  = = History : 10th century AD to present day = =  /  /  In his",
+    "Cross: TA about science": "வாக்கம் ( 1937 ) , a novel by the British novelist and playwright D. H. Lawrence . The book was published in India as part of an anthology called A Novel for Children ; it is considered one of his most important works to date ."
+   },
+   "kural_samples": [
+    "( 1876 ) , a novel by the British novelist and poet T. S. Eliot . The book was published in London as part of his collection of poetry titled A Summer 's End ; it is considered one of the most important poems written during World War I because its themes",
+    "( 1895 ) , a novel by the British novelist and poet T. S. Eliot . The book was published in London as part of his collection of poetry titled A Summer 's End ; it is considered one of the most important works from this period among modern poets because its",
+    "கதி ( 1876 ) , a novel by the British novelist and poet William Hazlitt . The book was published in London as part of his collection of novels entitled A Collection of Poems ; it is considered one of the most important works on English literature from that period .",
+    "( 1876 ) , a novel by the British novelist and poet William Hazlitt . The book was published in London as part of his collection of novels entitled A Collection of Poems ; it is considered one of the most important works on English literature from that period .  /  /  = =",
+    "( \" The Great Indian Ocean Battle of Mangalore ) , also known as the Second Anglo @-@ Marathi War or the First Mysore Sea War was a naval engagement between British and French forces in 1790 . It took place off the coast of India during which both sides",
+    "( 1890 – 2 ) , a Tamil @-@ speaking Hindu priest and the first missionary to arrive in Madras . He was appointed as an assistant superintendent of police at Madurai by British East India Company 's Governor General Sir William Jervois . In his capacity he",
+    "( 1930 ) , a novel by the British novelist and playwright Arthur Conan Doyle . The story is set in London during World War I when an Englishman named John Watson travels to France with his friend Jack Worthing on their honeymoon ; they are both sent as spies for Germany 's",
+    "( 1930 ) , a novel by the British novelist and poet T. S. Eliot . The book was published in India as part of an anthology called A Collection of Poems ; it is considered one of his most important works for its influence on Indian literature during World War II",
+    "் ( 1875 – 90 ) , a native of the same village as his father . He was educated at home by his mother and grandfather ; he also attended schools in Sambalpur and Gwalior but did not pursue them to any great extent because they were too",
+    ", \" The Way of the Warrior King 's Son ( 2013 ) .  /  /  = = Filmography and awards = =  /  /  In film :  /  /  = = Awards at Sundance Award ceremony in Los Angeles = =  /  /  = = = Best Actor nominations for films directed by Steven Spielberg ="
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 0.0392156862745098,
+      "broken_signs": 0,
+      "signs": 3,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 0.023952095808383235,
+      "broken_signs": 0,
+      "signs": 3,
+      "replacement_chars": 0
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 0.000980392156862745,
+     "broken_signs": 1,
+     "signs": 2,
+     "replacement_chars": 0
+    }
+   },
+   "F_test": 1.6327925421792637
+  },
+  "parent_ta": {
+   "ppl_en": 29.72431684143435,
+   "ppl_ta": 3.1573261510074007,
+   "ppl_gen": 11.641066953758681,
+   "kural_completion_ppl": 4.277821238059477,
+   "kural_meaning_ppl": 2.6952327590744214,
+   "bridge": {
+    "rep_top1_L12": 0.009999999776482582,
+    "rep_top1_L18": 0.009999999776482582,
+    "rep_top1_L24": 0.029999999329447746,
+    "gen_match_acc": 0.16,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "the last of a series that began with the / ancient Greeks, who had settled in southern India and introduced new crops such as rice. The Tamil language (which is also spoken by most Indians) became more important than Sanskrit; this led to an increase in literacy among both men and women.",
+    "EN general": "need to boil 1 liter (L) water at $40^{\\circ} \\mathrm{C}$ and then add $\\frac{n}{256}\\left(378\\right)^{-n+9/10}$ grams of sugar. The amount of time it takes",
+    "TA kural, unseen": ". /  / அறனமக் களத்தி வழியண்டு மயஞ்சொல்லுச் சோர்னார் அஃதே உலகு",
+    "TA devotional": "பாடுதுங்காண் அம்மானாய் / பறவகர் செல்லி நஞ்சழுக்கும் எள",
+    "Cross: EN about Tamil": "the first step in a good life is to be honest, and this means being truthful about your own thoughts. (This may seem like an odd thing for someone who teaches) But if you are going through some difficult times or have been hurt by others because of their dishonesty then it’s important not",
+    "Cross: TA about science": "வற்றால், (அதனால்) அழகம் பயப்பி வளர்ந்து கட்டு மணிச்செய்யா"
+   },
+   "kural_samples": [
+    "தவப்படி யாள்கணற் சேழச் சோதி / அவப்படி அஆட்டி மங்கையஸ் வ�",
+    "றுளிர்கடல் / தமக்குப் பழி, சயசய வேண்டும்; ஆகையால் (இருமை உ",
+    "அடியவள் கண்டபதி உகழ்ந்து மங்கை வஞ்சனேன் / எடினார் எல்லா",
+    "மறப்பினர் மலரடி யந்தகைச் சண்ணமெல்லாஞ் / சொற்பட அரற்றி ர",
+    "பிறருக்கணத்தில் (அவற்றச் செயல்வளமாக) அழிந்து, உலகத்தின் இய",
+    "அரசனிடத்தில் (பல அழகு) பயன், மணியே செய்வதற்கு ஒளிஞ்சடங்கி�",
+    "களால், (பறவி) அதனால் சரணமாட்டார். /  / இசீரஞ் செய்க இன்மை உ",
+    "நலத்தரவளி யெண்ணீறச் சடைஇடை 158 174 மின்பதிபт. / அரவரவளி வ",
+    "ு, (அறம்) அழலையுடைப் பணி வருந்துவது என்று கூறச் செய்யாத",
+    "வினைதலப் படங்கள் மகற்சில் அச்சம் 350 361 மின்பதிபт. / அழிதலப"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 17,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 19,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 1.0,
+      "broken_signs": 0,
+      "signs": 18,
+      "replacement_chars": 0
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 0.9932183908045976,
+     "broken_signs": 1,
+     "signs": 158,
+     "replacement_chars": 2
+    }
+   },
+   "F_test": 1.694377224163987
+  },
+  "base": {
+   "ppl_en": 19.149976799235194,
+   "ppl_ta": 5.693843397809929,
+   "ppl_gen": 10.035227580190654,
+   "kural_completion_ppl": 6.423028681089517,
+   "kural_meaning_ppl": 4.292885831176686,
+   "bridge": {
+    "rep_top1_L12": 0.009999999776482582,
+    "rep_top1_L18": 0.009999999776482582,
+    "rep_top1_L24": 0.009999999776482582,
+    "gen_match_acc": 0.15,
+    "n": 100
+   },
+   "samples": {
+    "EN wiki": "a major power in the Indian subcontinent during its 1,056-year rule. The empire reached as far north and south of Bengal (modern-day India) as present day Sri Lanka. / Cholas were one of two great powers that emerged from ancient Tamil Nadu around AD843-",
+    "EN general": "need to measure out 1/4 teaspoon (tsp) or approximately one drop. This is the amount that will be used in most recipes for making teas and other beverages. / The measurement unit “teaspoon” was first introduced by Benjamin Franklin as part of his efforts on improving precision measurements during",
+    "TA kural, unseen": ", 2018-03-27 /  / # The Power of the P-value in Statistical Significance Testing: A Case Study on a New Drug Trial for Alzheimer's Disease (PDF) /  / ## Abstract: /  / The power to detect an effect is one measure used by researchers when they are trying",
+    "TA devotional": "பார்கள் (Sri Lanka) எதுவடி, 2018-09-30 / பகலம்: മുതൽപ്രധിയവനമലകള",
+    "Cross: EN about Tamil": "the best way to learn is by doing. He was a teacher of all kinds, from teaching children in his village and then moving on to teach at universities across India. / He also wrote about how he learned through reading books like The Book Of Life (1906) which had been translated into",
+    "Cross: TA about science": "வாக்கம் /  / தற்படி, 2018-09-30 / பல்வமணி: அளயங்கள் (Arya) / இழந்து:"
+   },
+   "kural_samples": [
+    "பட்டத்தி /  / The 2018 Nobel Prize in Physiology or Medicine was awarded to two scientists, Michael Houghton and David Julius for their discovery of the mechanism that allows cells to sense temperature changes. The prize is considered one among many awards given by science",
+    "குடியம், 2018-2019 /  / # A. Theorem of the Day: Inverse Functions and Their Graphs (Part I) /  / ## Introduction to this lesson: /  / In today’s video we will learn about inverse functions in relation with their",
+    "டியது. 2018-2019 மகளவி, சண்டைப் பழக்கு (Sarangam) என்ற நடவடிக்க�",
+    "(Vaiyuttu Lakkutha Vaaanguka Vaazhappa) எரியபடி 1985. இலகம் மற்றும் அச்சு நண்ணில",
+    "துவியரபயணகள் (Twin Peaks) 2017-2018 இறöm அழோசनில், நஞ்஧ிரம் வெளித",
+    ", 2018-19 /  / # Mathematics - Class X (Standard) | NCERT Solutions for class-X Maths Chapter – Exponents and Powers Exercise: 5.3 /  / ## NCERT solutions of chapter : Exponent & powers exercise 5.3 in the book “",
+    "களாலத்தடவி /  / # 2013-2014学年高二数学人教A版选修2－1同步练习：第5章 第6节 求函数的极值与最值（含答案）",
+    "# 2019-2020 Mathematics A Level Course Outline (AQA) /  / ## Overview of the course outline for Year 13 at St. John's College, Cambridge. /  / ### What is this? /  / This document outlines a full year’s study programme in mathematics from GCSE",
+    "் மீடுமி 1980-2005, அல்லது பரப்கங்ஈயிற்சி (அறிவசண) என்பது ந",
+    ", 1980-2005. இதில் பகவலபட்சி (Pavla Povilas) எழுத்துச் செளியை மற்�"
+   ],
+   "script": {
+    "per_prompt": {
+     "EN wiki": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "EN general": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA kural, unseen": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "TA devotional": {
+      "tamil_share": 0.36363636363636365,
+      "broken_signs": 0,
+      "signs": 6,
+      "replacement_chars": 0
+     },
+     "Cross: EN about Tamil": {
+      "tamil_share": 0.0,
+      "broken_signs": 0,
+      "signs": 0,
+      "replacement_chars": 0
+     },
+     "Cross: TA about science": {
+      "tamil_share": 0.8518518518518519,
+      "broken_signs": 0,
+      "signs": 11,
+      "replacement_chars": 0
+     }
+    },
+    "kural_continuations": {
+     "tamil_share": 0.3622929876013367,
+     "broken_signs": 2,
+     "signs": 67,
+     "replacement_chars": 2
+    }
+   },
+   "F_test": 1.6711685246749537
+  }
+ }
+}

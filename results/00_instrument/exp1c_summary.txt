@@ -1,0 +1,44 @@
+================================================================
+SUMMARY - Experiment 1c, confirmation on fresh text and codes
+================================================================
+Model Qwen/Qwen2.5-0.5B, 24 layers, probe sigma 0.001, 4 codes in 2 sets
+
+TC-2.1 frame detected:
+  WikiText: emergence layer 3, dims [62], positions [0]
+  verdict: PASS
+TC-2.2 frame stable on GSM8K:
+  GSM8K: emergence layer 3, dims [62], positions [0, 1, 2]
+  same dims: True; same emergence layer: True; verdict: PASS
+
+TC-3.1 core-only sensitivity S(k), x1e-6:
+  L 1  S=    0.453   setA=    0.458   setB=    0.449
+  L 2  S=    0.474   setA=    0.478   setB=    0.471
+  L 3  S=    0.457   setA=    0.458   setB=    0.455
+  L 4  S=    0.434   setA=    0.432   setB=    0.436
+  L 5  S=    0.439   setA=    0.440   setB=    0.438
+  L 6  S=    0.402   setA=    0.397   setB=    0.406
+  L 7  S=    0.431   setA=    0.428   setB=    0.433
+  L 8  S=    0.432   setA=    0.429   setB=    0.434
+  L 9  S=    0.451   setA=    0.454   setB=    0.447
+  L10  S=    0.435   setA=    0.434   setB=    0.436
+  L11  S=    0.461   setA=    0.467   setB=    0.456
+  L12  S=    0.456   setA=    0.460   setB=    0.451
+  L13  S=    0.474   setA=    0.479   setB=    0.470
+  L14  S=    0.506   setA=    0.507   setB=    0.504
+  L15  S=    0.530   setA=    0.531   setB=    0.528
+  L16  S=    0.606   setA=    0.602   setB=    0.610
+  L17  S=    0.597   setA=    0.596   setB=    0.597
+  L18  S=    0.589   setA=    0.595   setB=    0.584
+  L19  S=    0.614   setA=    0.616   setB=    0.611
+  L20  S=    0.742   setA=    0.744   setB=    0.740
+  L21  S=    0.816   setA=    0.820   setB=    0.812
+  L22  S=    0.840   setA=    0.845   setB=    0.836
+  L23  S=    0.793   setA=    0.795   setB=    0.791
+  L24  S=   24.781   setA=   24.711   setB=   24.852
+
+TC-3.2 optimized layer: all codes None; code set A None; code set B None; verdict: FAIL (needs A and B within 1 layer)
+TC-3.3 largest jumps after filtering: [15, 19, 23] (Exp 1 unfiltered: [2, 3, 5, 21])
+TC-3.2b end of calm stretch (change point): all 12; set A 12; set B 12; Exp 1b provisional: 12; verdict: PASS
+Output frame check: S(24) / mean S(1-23) = 45.9
+Text: wiki103val; code seed: 2718
+Runtime: 304s

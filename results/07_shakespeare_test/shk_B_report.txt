@@ -1,0 +1,43 @@
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       190  43.77->47.18   3.495->3.740   10.98->11.46     5.43->6.00   26%->32%      9890
+   child_avg@10%#r2       220  43.77->47.08   3.495->3.746   10.98->11.56     5.43->5.93   26%->32%      9544
+
+Noise seeds (fresh per run): child_avg@10%#r1 1044209186, child_avg@10%#r2 2814606313
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மடங்கி ஆண்டு போக்கி / ச�
+   [மழை] க்கு அரசன் / அடியார்களுக்கு உதவி தொழுதுப் பற்றிப் / பழைந்தில
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அனைவில் அஞ்சி உணர்வி / சிறப்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்தொழுங்கி / அடியார்கள் அடியார
+   [அம்மா] நிலையுடையது. /  / உறவு அறியார் பழகி ஆட்சி வாழ்க / பழகி என ஏற்ற
+   [அம்மா] ன குடையில் பழகு தவறு / பழகுதல் செய்யும் வருந்தினரை அஞ்சிக
+   [கடல்] நிலையும் / பாவி அழியாத பற்று மாண / அடியाङ्कள் ஆட்டித் திருவ
+   [கடல்] , முயற்சி போக அதனால் கிடà�தாகும். /  / அரசருள ஆயின் நட்பு ஏவு / அ
+   [Who has seen the wind?] Or heard it roar? / No, the world and myself are mute; but when it rains, / The skies themselves are mighty as thunder. / What is it that you see, who says not "It's 
+   [Who has seen the wind?] The sea, and all that it doth conceal, / Has never beheld; nor will she ever see. /  / KING HERMIONE: / The world is vast, but I am alone. What remains? / To love me! /  / LE
+   [The rain began to fall] , and, as I looked on it, the / storm began to grow; there was an evil in it. The next / morning when he came out of prison, his look was one of / sorrow. Then we par
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; as if it were one day already. /  / BUTLER: / O God! this is no time for such a thing, yet we must go to
+-- child_avg@10%#r2
+   [மழை] நிலாம் வளமும் தருவதற்கு / அடைந்து மண்டன இயல்புகளும் / இடைய�
+   [மழை] க்கு அரசன் / அடிப்பவா ஆளும் உதவி நிறமும் / பொறுப்பவா மலையும்
+   [பயணம்] கொள்ளும் / நினைக்க மறதி ஆட்சி / அருளிய அன்பு உலகில் / நினைத்�
+   [பயணம்] கடந்து / களிப் புராணம் உழைத்து / குற்றம் வல்லம் அருளி / ஏழு ச
+   [அம்மா] நீங்கித் துவாத இன்பத்தை / பொற்றுடைய வாழ்க்கைகள் அவரோ
+   [அம்மா] ன இறைவில் / கடல்புரவோ விடுதி கண்டாய், / ஆழு அறுப் பொழுதாய் ச
+   [கடல்] குறைந்த / மனத்தில் மனத்தில் இருந்த அரசனே, / பழைபழை நின் பண
+   [கடல்] முறைப்பாத கடல் / வீர மிகுதியோடு அடியார்கள் / தன் சேயில் ந
+   [Who has seen the wind?] Or heard it sing? / No, the world and myself are mute; but when we see, / it is a sea of sound: my heart sings for joy / When I look on him that loves me; but when I 
+   [Who has seen the wind?] The sea, and the sun. I have seen them; but not the night. What am I thinking of when I see a lamp? /  / O'er the roof of my head I droop my heavy burden, / And think
+   [The rain began to fall] , and, as I looked on it, I felt sorry for the poor wretch. She had not done me any harm; she has only been too kind. /  / Lord: / I think he meant you ill, my lady: 
+   [The rain began to fall] again. The sky was black with clouds, and the ground / was wet; I could see the earth itself raining. /  / BUTTERFLY: / I wonder how they get their colours? /  / GREEN: / Col
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                31.7%      28    14          0.044
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)

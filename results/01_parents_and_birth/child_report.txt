@@ -1,0 +1,106 @@
+========================================================================
+SUMMARY - Parent EN (English Wikipedia) x Parent TA (Tamil scripture)
+========================================================================
+
+Intent alpha 0.5 (both languages equal). Noise band in fitness units: 0.0043 (perplexity rise at sigma 0.008: EN parent 0.77%, TA parent 0.10%)
+
+1. CAPABILITY on held-out text never seen in training or search (perplexity: lower is better)
+   model                               EN wiki TA scripture EN general kural 2nd half kural meaning  F_test
+   Base (Qwen2.5-0.5B, untouched)        19.15         5.69      10.04           6.42          4.29   1.671
+   Parent EN (English Wikipedia)         12.44         7.15      17.42           6.80          5.52   1.633
+   Parent TA (Tamil scripture)           29.72         3.16      11.64           4.28          2.70   1.694
+   Child: plain 50/50 average            12.97         3.43      10.02           4.40          2.80   1.064
+   Child: band-gated walk                13.06         3.77      10.21           4.54          2.99   1.122
+   Child: every layer searched           12.85         3.67      10.25           4.53          2.95   1.098
+   Child: best random recipe             13.09         3.54      10.12           4.50          2.87   1.086
+   F_test = 0.5 x TA perplexity relative to parent TA + 0.5 x EN perplexity relative to parent EN; 1.0 would match both specialists at once.
+
+2. VIABILITY (envelope of the two parents, +/-5% for run-to-run spread; output frame; frame dims)
+   Child: plain 50/50 average: layers outside envelope none; output frame 39.2 (parents 33.3, 34.4); frame [62]; STILLBORN
+   Child: band-gated walk: layers outside envelope [1, 2, 3]; output frame 39.7 (parents 33.3, 34.4); frame [62]; STILLBORN
+   Child: best random recipe: layers outside envelope none; output frame 39.5 (parents 33.3, 34.4); frame [62]; STILLBORN
+
+3. METHOD CHECKS
+   Search fitness: avg 0.876, guided 0.884 (43 evaluations), greedy 0.869 (90), best random 0.875 (43)
+   H2, guided vs random at equal budget: guided better than 93% of random recipes on the search set; on held-out test F 1.122 vs 1.086
+   Gate efficiency: guided reached 0.884 with 43 evaluations; searching every layer reached 0.869 with 90
+   H1 (child beats both parents somewhere): best child Child: plain 50/50 average beats both parents on: ['general English']
+   Recipe (Tamil share per layer 1-24), guided: [0.75, 0.75, 0.75, 0.75, 0.0, 0.0, 0.0, 0.0, 0.75, 0.75, 0.75, 0.0, 0.0, 0.0, 0.0, 0.75, 0.75, 0.75, 0.75, 0.75, 0.0, 0.5, 0.5, 0.5]
+   Walk: L1 search 0.75; L2 carry 0.75; L3 carry 0.75; L4 carry 0.75; L5 search 0.0; L6 carry 0.0; L7 carry 0.0; L8 carry 0.0; L9 search 0.75; L10 carry 0.75; L11 carry 0.75; L12 search 0.0; L13 carry 0.0; L14 carry 0.0; L15 carry 0.0; L16 search 0.75; L17 carry 0.75; L18 carry 0.75; L19 carry 0.75; L20 carry 0.75; L21 search 0.0; L22 search 0.5; L23 carry 0.5; L24 carry 0.5
+
+4. A NEW PATTERN? English-Tamil bridge on kurals the Tamil parent never saw
+   100 unseen kurals, each paired with its English meaning. rep = kural's internal representation closest to its own meaning among 100 (chance 1%); gen = right meaning preferred over 4 wrong ones (chance 20%).
+   model                                rep_top1_L12   rep_top1_L18   rep_top1_L24  gen_match_acc
+   Base (Qwen2.5-0.5B, untouched)                 1%             1%             1%            15%
+   Parent EN (English Wikipedia)                  1%             2%             0%            21%
+   Parent TA (Tamil scripture)                    1%             1%             3%            16%
+   Child: plain 50/50 average                     2%             1%             1%            13%
+   Child: band-gated walk                         0%             0%             0%            15%
+   Child: every layer searched                    1%             1%             0%            13%
+   Child: best random recipe                      2%             1%             0%            13%
+   Child: plain 50/50 average: above both parents and the base by more than 2 standard errors on: nothing
+   Child: band-gated walk: above both parents and the base by more than 2 standard errors on: nothing
+   Child: every layer searched: above both parents and the base by more than 2 standard errors on: nothing
+   Child: best random recipe: above both parents and the base by more than 2 standard errors on: nothing
+   A bridge counts as new only if the child shows it, neither parent nor the base does, and the random child does not match it.
+
+5. SCRIPT CHECK (share of Tamil letters in each output; broken = Tamil vowel signs with no consonant before them)
+   model                    EN wiki        EN general  TA kural, unseen     TA devotional  Cross: EN about   Cross: TA about   10 kurals: Tamil  broken signs
+   base                          0%                0%                0%               36%                0%               85%               36%      2/67    
+   parent_en                     0%                0%                0%                4%                0%                2%                0%      1/2     
+   parent_ta                     0%                0%              100%              100%                0%              100%               99%      1/158   
+   child_avg                     0%                0%              100%              100%                0%              100%               99%      1/163   
+   child_guided                  0%                0%              100%              100%                0%              100%              100%      1/181   
+   child_greedy                  0%                0%              100%              100%                0%              100%              100%      1/170   
+   child_random                  0%                0%              100%              100%                0%              100%              100%      1/173   
+
+6. WHAT EACH MODEL WRITES (greedy decoding, 60 tokens; ' / ' marks a line break)
+   [EN wiki]
+     base         : a major power in the Indian subcontinent during its 1,056-year rule. The empire reached as far north and south of Bengal (modern-day India) as present day Sri Lanka. / Cholas were one of two great powers that emerged from ancient Tamil Nadu around AD843-
+     parent_en    : a period of prosperity and cultural flourishing in the Indian subcontinent . The kingdom 's capital , Puri ( now part of Delhi ) is located on top of Mount Kailash at an elevation above sea level that reaches 14 @,@ 037 feet ( 5298
+     parent_ta    : the last of a series that began with the / ancient Greeks, who had settled in southern India and introduced new crops such as rice. The Tamil language (which is also spoken by most Indians) became more important than Sanskrit; this led to an increase in literacy among both men and women.
+     child_avg    : a Tamil kingdom that ruled the southern part of India from 985 to 1270. The name "Cholas" is derived from their patronage for Sanskrit literature and art, which were considered important in ancient Indian culture .  /  /  In addition , they had an extensive network of
+     child_guided : a Tamil kingdom that ruled the southern part of India from 561 to 782 AD. The name "Cholas" is derived from their capital city, Kanchipuram ( now in Kerala ) , which means ' City of Kings '.  /  /  In its early years it had been
+   [EN general]
+     base         : need to measure out 1/4 teaspoon (tsp) or approximately one drop. This is the amount that will be used in most recipes for making teas and other beverages. / The measurement unit “teaspoon” was first introduced by Benjamin Franklin as part of his efforts on improving precision measurements during
+     parent_en    : need to measure out 1 teaspoon ( or about one @-@ sixth tablespoon ) . The amount is measured in teaspoons , and the measurement unit for cups can be either ounces or milliliters depending on whether it has been converted from grams into pounds using an ounce scale ; this depends largely upon how
+     parent_ta    : need to boil 1 liter (L) water at $40^{\circ} \mathrm{C}$ and then add $\frac{n}{256}\left(378\right)^{-n+9/10}$ grams of sugar. The amount of time it takes
+     child_avg    : need to measure out 10 grams (g) or more. The amount is measured in milliliters (mL), which are the units used for measuring liquids and solids . A common method involves pouring water into an empty vessel , then adding solid ingredients such as sugar until it reaches its desired
+     child_guided : need 10 grams ( g ) of black coffee and add some milk to it. The amount that is added depends on the size of your mug . If you use an extra large glass , for example , then about half a teaspoon will be enough ; if you go with medium or small glasses ,
+   [TA kural, unseen]
+     base         : , 2018-03-27 /  / # The Power of the P-value in Statistical Significance Testing: A Case Study on a New Drug Trial for Alzheimer's Disease (PDF) /  / ## Abstract: /  / The power to detect an effect is one measure used by researchers when they are trying
+     parent_en    : ( 1870 – 92 ) , a naval officer who served as the commander of HMS Queen Elizabeth II .  /  /  = = Early life and education : 1853 to 64 = =  /  /  John William Brown was born in London on May 12 ,
+     parent_ta    : . /  / அறனமக் களத்தி வழியண்டு மயஞ்சொல்லுச் சோர்னார் அஃதே உலகு
+     child_avg    : . /  / அறமனத்தி அகழச்சொல்லும் வளர்மணத்தின் உயிர்யார் இல்லாத என்�
+     child_guided : . /  /  அறமனத்தகள் ( உயிரச் சொல்லி ) மணியே வழியை என்ன ? ஏற்ற ஒருவன
+   [TA devotional]
+     base         : பார்கள் (Sri Lanka) எதுவடி, 2018-09-30 / பகலம்: മുതൽപ്രധിയവനമലകള
+     parent_en    : குட்டம் ( 1930 ) , a novel by the British novelist and poet T. S. Eliot .  /  /  = = Reception = =  /  /  The poem was first published in Poetry magazine on May 28 , 1947 ; it is
+     parent_ta    : பாடுதுங்காண் அம்மானாய் / பறவகர் செல்லி நஞ்சழுக்கும் எள
+     child_avg    : தாம் / குடி மற்றது கணவர் அல்லாதபயன் பழகுள் / அடியங்கள் ஆட்சி
+     child_guided : புகழ், அவர்களாலத்தில் உடம்பி செய்யப்படும். /  /  நண்ணற்ற முகத்த
+   [Cross: EN about Tamil]
+     base         : the best way to learn is by doing. He was a teacher of all kinds, from teaching children in his village and then moving on to teach at universities across India. / He also wrote about how he learned through reading books like The Book Of Life (1906) which had been translated into
+     parent_en    : the four elements of nature are fire , water and earth . The three primary colors were blue ( sky ) , yellow ( sun rays from a tree or other source ) and red ( blood in human body ).  /  /  = = History : 10th century AD to present day = =  /  /  In his
+     parent_ta    : the first step in a good life is to be honest, and this means being truthful about your own thoughts. (This may seem like an odd thing for someone who teaches) But if you are going through some difficult times or have been hurt by others because of their dishonesty then it’s important not
+     child_avg    : the first step in learning a language is to learn its grammar. The same goes for mathematics, science and other subjects as well . In fact , it has been said by many teachers of English Language Arts ( ELA ) classes at schools around the world : " If you don 't know how to
+     child_guided : the first man to walk on earth was a human being named Manasamurthy, who lived in Kerala. He is also known as " The Father of Keralan Civilization ".  /  /  In 1975 , an archaeological team from India discovered and excavated a prehistoric settlement at Th
+   [Cross: TA about science]
+     base         : வாக்கம் /  / தற்படி, 2018-09-30 / பல்வமணி: அளயங்கள் (Arya) / இழந்து:
+     parent_en    : வாக்கம் ( 1937 ) , a novel by the British novelist and playwright D. H. Lawrence . The book was published in India as part of an anthology called A Novel for Children ; it is considered one of his most important works to date .
+     parent_ta    : வற்றால், (அதனால்) அழகம் பயப்பி வளர்ந்து கட்டு மணிச்செய்யா
+     child_avg    : வற்றால், அதுபோல் வகையநம் இடையெழும் பணி உள்ள கொள்மைய�
+     child_guided : வற்றாகப் படி வளம், அது நல்ல கண்ணோய் உழங்கினால் இருக்க மு
+
+   Unseen-kural continuations (first 3 of 10):
+     parent_ta     #1: தவப்படி யாள்கணற் சேழச் சோதி / அவப்படி அஆட்டி மங்கையஸ் வ�
+     parent_ta     #2: றுளிர்கடல் / தமக்குப் பழி, சயசய வேண்டும்; ஆகையால் (இருமை உ
+     parent_ta     #3: அடியவள் கண்டபதி உகழ்ந்து மங்கை வஞ்சனேன் / எடினார் எல்லா
+     child_avg     #1: பட்டவளத்தில் அறி, மணியே பழகும் வஞ்சம் கொச்சிர் உடைய ஒரு
+     child_avg     #2: றுடியம் / பகலத்தி இயல்விட்டுச் செழுள் கொண்டு உடிய ஒருவன், ஏ
+     child_avg     #3: கடிவழி மணவளத்து கப்பங்கள் உருகும் 1580s – 947 A.D. / அடியஞ்சூழ
+     child_guided  #1: படி மற்கணவளத்தில் அழிவு உடூச்சியும், படி இல்லங்கள் என்று �
+     child_guided  #2: றுடமிலி / பகலத்தின் உள்ளச் செய்யும் கழலத்திட் வேண்டும், ஒரு
+     child_guided  #3: கினவள், மதிகண்டபடி வழியில் நிறைங்கிச் சொல்லும். /  /  உள்ள என்ற
+
+Safety: both parents come from the base model, which has no safety tuning; these children are lab-only.

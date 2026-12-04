@@ -1,0 +1,29 @@
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  12.98->13.48   3.469->3.683   10.02->10.26     5.12->5.49   25%->33%     11762
+
+Noise seeds (fresh per run): child_avg@10%#r1 1452782211
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் தன்னுடைய போது அற்ற வளர்ச்சி, ஆகாப்பவேண்டும். /  / செ
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலை அவர் சுற்றப் பொருளும்
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி விட்டுக் காமத்திற்குச் சொல
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாத கடல், வாழும் அகன்றவரையும் பெற்றானதாப் படி சொல்�
+   [அம்மா] ன நிலையும் பழகி தோறுவதற்கு செலப்படும். /  / சீரங்கள் விரும்பி
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும் எனத்
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றுப் பழகி வேண
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more damage this time
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        1                33.3%      17     7          0.064
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)

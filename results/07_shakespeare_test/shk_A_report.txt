@@ -1,0 +1,43 @@
+============================================================================================
+SHAKESPEARE TEST - one family, upbringing as before (29 Nov 2026); full verdict: shakespeare_report.py
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  43.69->47.36   3.485->3.732   10.71->11.21     5.44->5.93   27%->31%     12213
+   child_avg@10%#r2       180  43.69->47.32   3.485->3.740   10.71->11.23     5.44->5.90   27%->30%     10282
+
+Noise seeds (fresh per run): child_avg@10%#r1 4115805604, child_avg@10%#r2 3435681042
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாது சிவனோடு / அருள் உண்டால் அறியாமல் இவ்வாறு / நாய பக
+   [மழை] க்கு வந்த / அரிய முடியாத அல்லான் / வந்தப் பற்றி நீங்கிய மு
+   [பயணம்] நிலாமை, வாழ்க்கை மகளுடைய உயர்ந்த பல இயற்றோர்கள், அவர்
+   [பயணம்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [அம்மா] நீங்கிய / புகழா நீங்கிய பூண் / வல்வाटல் இனத்தில் ஆட்சி / ச�
+   [அம்மா] னே! / Pittayi! Pithayi! புரிந்தவர்கள்! /  / ஏற்று வண்ணும் அடியார்கள் எல்ல
+   [கடல்] நிலாமை, வாழ்க்கை மனத்தின் உயர்ந்த போதுப் பிறப்பு / சிறப்�
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறங்கு) இருப்ப நாட்டு
+   [Who has seen the wind?] No, not I; but those who have had it know how to describe it. /  / Nurse: / She was not with us when my husband died, and she never will be: what is / that name of hers
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees and embraces me, what is it that thinks? / I am an egg. An egg! What does a little egg think of herself, / When she kno
+   [The rain began to fall] , and the dew that lay on the grass grew / Into fine threads that came dangling over the fence, / And, with a crackling sound, fell back into the earth. /  / MERCUTIO: / 
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH OF HEAVEN / By now I had learnt that the witch of heaven w
+-- child_avg@10%#r2
+   [மழை] நிலாது சிவனோடு / அருள்கள் உறவேண்டும் அல்லர் மலை / காலை தன
+   [மழை] க்கு அரசன் / அடியார்தம் இல்லாதவர்க்கு / ஆர்வந்திருப்ப நாயெழ
+   [பயணம்] நிலாது சேர்த்த / அற்றவன் ஆக அல்லா மடங்கி / பழகவேண்டும் போ
+   [பயணம்] கொள்ளாமல், பிரவு முன் வழி செய்ய நிலத்தின் அறிவை இருக்கு
+   [அம்மா] நீங்கிய / புகழ் என்ன வருந்து / அடியேன் ஆண்டோ அடியே / வல्लது
+   [அம்மா] னே! / Prajakantha! Pāñchakam! It is very beautiful. What a pity it would be if he had lost this. /  / ANANDAVARUNA: He has left me a poem, O Lord! / O Lord! I have neve
+   [கடல்] நிலாமை, வாழ்க்கை மனதில்லை. /  / அறவு அறவு இயப்பங்கள் எல்லோ
+   [கடல்] கொள்ளாமல், பிரிவையும் மனதில் ஆராய்ந்த அழகின்ற சீரைப் �
+   [Who has seen the wind?] No, he who sees not his foe's face / Can, by that mean, know when to draw and when to wave. /  / CAMILLO: / But how do you say a battle is won? /  / BUCKINGHAM: / Not by taki
+   [Who has seen the wind?] The sea, the sun, the moon; but / when it sees me, I see all. How can the world deceive / me! My soul is like this man, who has seen the wind and / the clouds, and is
+   [The rain began to fall] , and the dew was dried up; and, while I lay in my tent there came a loud neigh, / and the sound did not depart. Turning my head, I saw the black horse with the t
+   [The rain began to fall] again. The sky was getting darker and darker, but there was no end to the rain. /  / FINDING THE LOST WITCH / One day I saw two fair maidens in a garden, playing toge
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                30.4%      32    23          0.281
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)

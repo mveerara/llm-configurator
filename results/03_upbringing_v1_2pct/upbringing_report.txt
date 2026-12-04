@@ -1,0 +1,56 @@
+========================================================================
+SUMMARY - Upbringing: pointing at the elephant (kural + its English meaning)
+========================================================================
+
+Upbringing: 1210 kural-meaning pairs, same order and steps for every model, learning rate 1e-05, up to 150 steps, stopped if inherited skill rose more than 2%.
+Bridge test: 120 kurals in neither the Tamil parent's training nor the upbringing. Pick the right English meaning of 5 (chance 20%); rep = kural's representation closest to its own meaning (chance 0.8%).
+
+   model                                      bridge before   after    gain rep before   after EN before   after TA before   after steps kept gentler x
+   Base (untouched)                                     22%     22%     +0%       0.8%    0.8%     19.15   19.15     5.694   5.694          0         0
+   Parent EN                                            23%     23%     +0%       1.7%    1.7%     12.45   12.45     7.151   7.151          0         0
+   Parent TA                                            22%     22%     +0%       1.7%    4.2%     29.06   28.09     3.149   3.257         75         0
+   Child 50/50                                          25%     25%     +0%       1.7%    1.7%     12.96   12.96     3.431   3.431          0         0
+   Child walk                                           23%     23%     +0%       0.0%    0.0%     13.04   13.04     3.765   3.765          0         0
+   Child 50/50, SHUFFLED pointing (control)             25%     25%     +0%       1.7%    1.7%     12.96   12.96     3.431   3.431          0         0
+   One standard error on a bridge score near 50%: about 5%; a difference counts only beyond 2 standard errors.
+
+VERDICTS
+   Pointing works (child 50/50 vs same child with shuffled pointing): 25% vs 25% -> not shown
+   Child 50/50 a better learner than both parents and the base: 25% vs best of them 23% -> not shown
+   Child walk a better learner than both parents and the base: 23% vs best of them 23% -> not shown
+   Child 50/50 kept its inheritance (held-out EN and TA within 2%): YES (EN +0.0%, TA +0.0%)
+   Child walk kept its inheritance (held-out EN and TA within 2%): YES (EN +0.0%, TA +0.0%)
+
+WHAT THEY SAY A KURAL MEANS (held-out kurals; 'In English:' continuation, greedy)
+   Kural: எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு
+     reference : Think before you start; to think that you can think after starting spells doom
+     parent_ta  before: (அறங்கையில்) அளவிற்குச் செல்வத்தோடு,
+     parent_ta  after : The world will be destroyed if the king is not virtuous; but, it can never perish when he becomes a tyrant
+     child_avg  before: "The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; thes
+     child_avg  after : "The edifice of the temple is a square base with four sides and five corners. The outer walls are made up from two layers, one on top of another; thes
+     child_walk before: The edifice of the temple is a stone structure, and it was built in 1054 BC. It has been described as " an impressive monument with three stories , tw
+     child_walk after : The edifice of the temple is a stone structure, and it was built in 1054 BC. It has been described as " an impressive monument with three stories , tw
+   Kural: வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து
+     reference : Giving to the poor is charity; all else have the quality of anticipating a return
+     parent_ta  before: (பயன்) அழகி, மணிவளம், சோர்வு, உள்ளதூய‌
+     parent_ta  after : The world will be filled with the wealth of those who are not stingy
+     child_avg  before: " The only way to get a job is by applying for it ." ( 1985 ) ; in Tamil : “ அப்பணி மயங்�
+     child_avg  after : " The only way to get a job is by applying for it ." ( 1985 ) ; in Tamil : “ அப்பணி மயங்�
+     child_walk before: The Indian Ocean is the largest ocean in terms of area and volume, covering 368 million km2 ( 140 million sq mi ) . It has a surface temperature that 
+     child_walk after : The Indian Ocean is the largest ocean in terms of area and volume, covering 368 million km2 ( 140 million sq mi ) . It has a surface temperature that 
+   Kural: உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு
+     reference : Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out
+     parent_ta  before: (பகைவரோடு) இழிவஞ்சி, பசலை மீண்டும் �
+     parent_ta  after : The world is a place of wealth; the people who are not rich, will be deprived
+     child_avg  before: The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjecte
+     child_avg  after : The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjecte
+     child_walk before: The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjecte
+     child_walk after : The U.S. government has been accused of failing to protect the rights and privacy of its citizens, particularly in cases where they are being subjecte
+   Kural: பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்
+     reference : Resources, tools, time, place and the task – analyze these beyond doubt, and then act
+     parent_ta  before: (கற்ற) பழத்தோடு, அச் சூழ்மலர்களைக் க�
+     parent_ta  after : The world will be destroyed if the king is not wise enough to govern
+     child_avg  before: The ( 1984 ) film " Aarvad" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars
+     child_avg  after : The ( 1984 ) film " Aarvad" is a Tamil drama about the life of an Indian family in Kerala . It was directed by S. Ramaiah and stars
+     child_walk before: The ( 1984 ) film " Aarunramulu" is a Tamil-language action comedy directed by S. Ramaiah and starring Anupam Kher, Rajinai
+     child_walk after : The ( 1984 ) film " Aarunramulu" is a Tamil-language action comedy directed by S. Ramaiah and starring Anupam Kher, Rajinai

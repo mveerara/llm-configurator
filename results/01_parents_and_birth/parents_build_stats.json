@@ -1,0 +1,27 @@
+{
+ "tamil_train_tokens": 401761,
+ "tamil_heldout_tokens": 41669,
+ "thiruvasagam_lines": 4368,
+ "kural_train": 1197,
+ "kural_test": 133,
+ "english_train_tokens_used": 804864,
+ "tamil_chars_per_token": 0.9,
+ "english_chars_per_token": 4.34,
+ "steps": 393,
+ "tokens_per_step": 2048,
+ "lr": 5e-05,
+ "seed": 1234,
+ "search_chunks": {
+  "ta": 54,
+  "en": 16
+ },
+ "test_chunks": {
+  "ta": 108,
+  "en": 48,
+  "gen": 32
+ },
+ "final_train_loss": {
+  "en": 2.602019953727722,
+  "ta": 0.8477705895900727
+ }
+}

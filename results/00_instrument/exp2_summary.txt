@@ -1,0 +1,41 @@
+================================================================
+SUMMARY - Experiment 2, first-merge preparation (Instruct x Coder)
+================================================================
+TC-4.1 species gate: [{'parent': 'instruct', 'config_differences': {}, 'tokenizer_identical': True}, {'parent': 'coder', 'config_differences': {}, 'tokenizer_identical': True}]
+  verdict: PASS
+
+TC-4.2 co-channel map (sign conflict, task-vector cosine) by layer:
+  L 1  conflict=0.369  cosine=+0.159  change instruct=5.32e-03 coder=1.92e-01
+  L 2  conflict=0.380  cosine=+0.167  change instruct=4.77e-03 coder=1.25e-01
+  L 3  conflict=0.388  cosine=+0.142  change instruct=4.53e-03 coder=1.22e-01
+  L 4  conflict=0.396  cosine=+0.126  change instruct=2.42e-03 coder=7.15e-02
+  L 5  conflict=0.400  cosine=+0.115  change instruct=2.40e-03 coder=6.89e-02
+  L 6  conflict=0.405  cosine=+0.108  change instruct=2.27e-03 coder=6.95e-02
+  L 7  conflict=0.401  cosine=+0.115  change instruct=2.23e-03 coder=7.93e-02
+  L 8  conflict=0.403  cosine=+0.118  change instruct=2.14e-03 coder=4.86e-02
+  L 9  conflict=0.403  cosine=+0.120  change instruct=2.50e-03 coder=9.41e-02
+  L10  conflict=0.402  cosine=+0.118  change instruct=2.16e-03 coder=6.07e-02
+  L11  conflict=0.400  cosine=+0.123  change instruct=2.13e-03 coder=6.70e-02
+  L12  conflict=0.401  cosine=+0.125  change instruct=2.08e-03 coder=5.96e-02
+  L13  conflict=0.398  cosine=+0.125  change instruct=2.24e-03 coder=5.42e-02
+  L14  conflict=0.400  cosine=+0.125  change instruct=2.43e-03 coder=6.21e-02
+  L15  conflict=0.399  cosine=+0.125  change instruct=3.01e-03 coder=6.72e-02
+  L16  conflict=0.406  cosine=+0.119  change instruct=2.36e-03 coder=6.05e-02
+  L17  conflict=0.408  cosine=+0.117  change instruct=2.66e-03 coder=7.48e-02
+  L18  conflict=0.402  cosine=+0.122  change instruct=2.54e-03 coder=6.93e-02
+  L19  conflict=0.402  cosine=+0.122  change instruct=2.25e-03 coder=5.28e-02
+  L20  conflict=0.404  cosine=+0.120  change instruct=2.42e-03 coder=8.02e-02
+  L21  conflict=0.409  cosine=+0.117  change instruct=2.72e-03 coder=6.66e-02
+  L22  conflict=0.408  cosine=+0.118  change instruct=2.71e-03 coder=6.40e-02
+  L23  conflict=0.410  cosine=+0.115  change instruct=3.22e-03 coder=7.49e-02
+  L24  conflict=0.410  cosine=+0.116  change instruct=2.82e-03 coder=8.83e-02
+  mean conflict, layers 1-12: 0.396; layers 13-23: 0.404
+  embedding change: instruct 1.35e-03, coder 1.22e-02
+
+Frame check (dimension and first layer of massive activations) and niche perplexity:
+  base      frame dims [62] from layer 3; perplexity general 29.15, code 4.10
+  instruct  frame dims [62] from layer 3; perplexity general 32.20, code 4.08
+  coder     frame dims [62, 490] from layer 3; perplexity general 34.37, code 4.02
+  frame identical in both parents: False
+Runtime: 87s
+Files: exp2_cochannel.csv, exp2_cochannel.png, exp2_summary.txt

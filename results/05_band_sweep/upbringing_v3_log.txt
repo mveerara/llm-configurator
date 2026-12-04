@@ -1,0 +1,428 @@
+Device: CPU (14 threads)
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub\datasets--kodebot--Thirukural_tamil_with_meaning. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/1197 [00:00<?, ? examples/s]Generating train split: 100%|##########| 1197/1197 [00:00<00:00, 72777.88 examples/s]
+Generating test split:   0%|          | 0/133 [00:00<?, ? examples/s]Generating test split: 100%|##########| 133/133 [00:00<00:00, 10153.67 examples/s]
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub\datasets--udit-k--Thirukural-EnglishMeaning. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Generating train split:   0%|          | 0/1330 [00:00<?, ? examples/s]Generating train split: 100%|##########| 1330/1330 [00:00<00:00, 139123.23 examples/s]
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\mukun\.cache\huggingface\hub\datasets--wikimedia--wikipedia. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|#2        | 35/290 [00:00<00:00, 273.54it/s]Loading weights:  24%|##3       | 69/290 [00:00<00:00, 308.57it/s]Loading weights:  37%|###6      | 107/290 [00:00<00:00, 329.36it/s]Loading weights:  49%|####8     | 141/290 [00:00<00:00, 284.54it/s]Loading weights:  61%|######1   | 177/290 [00:00<00:00, 306.71it/s]Loading weights:  73%|#######3  | 213/290 [00:00<00:00, 295.05it/s]Loading weights:  86%|########5 | 248/290 [00:00<00:00, 301.77it/s]Loading weights:  96%|#########6| 279/290 [00:00<00:00, 302.67it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 312.50it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|#2        | 35/290 [00:00<00:00, 261.27it/s]Loading weights:  24%|##4       | 71/290 [00:00<00:00, 290.13it/s]Loading weights:  37%|###6      | 107/290 [00:00<00:00, 306.83it/s]Loading weights:  49%|####8     | 141/290 [00:00<00:00, 294.35it/s]Loading weights:  60%|#####9    | 173/290 [00:00<00:00, 302.25it/s]Loading weights:  70%|#######   | 204/290 [00:00<00:00, 233.58it/s]Loading weights:  79%|#######9  | 230/290 [00:00<00:00, 239.47it/s]Loading weights:  88%|########8 | 256/290 [00:01<00:00, 218.86it/s]Loading weights: 100%|##########| 290/290 [00:01<00:00, 259.31it/s]
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|#3        | 39/290 [00:00<00:00, 374.62it/s]Loading weights:  27%|##6       | 77/290 [00:00<00:00, 363.25it/s]Loading weights:  40%|####      | 116/290 [00:00<00:00, 362.60it/s]Loading weights:  53%|#####2    | 153/290 [00:00<00:00, 359.80it/s]Loading weights:  65%|######5   | 189/290 [00:00<00:00, 338.43it/s]Loading weights:  78%|#######7  | 225/290 [00:00<00:00, 336.44it/s]Loading weights:  91%|######### | 263/290 [00:00<00:00, 338.41it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 360.13it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  10%|#         | 29/290 [00:00<00:00, 282.94it/s]Loading weights:  22%|##1       | 63/290 [00:00<00:00, 309.09it/s]Loading weights:  33%|###2      | 95/290 [00:00<00:00, 310.54it/s]Loading weights:  45%|####4     | 130/290 [00:00<00:00, 320.40it/s]Loading weights:  57%|#####6    | 165/290 [00:00<00:00, 328.55it/s]Loading weights:  69%|######9   | 201/290 [00:00<00:00, 312.44it/s]Loading weights:  82%|########1 | 237/290 [00:00<00:00, 310.98it/s]Loading weights:  94%|#########4| 273/290 [00:00<00:00, 319.89it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 331.98it/s]
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+
+=== child_avg@2%
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|#2        | 35/290 [00:00<00:00, 346.77it/s]Loading weights:  24%|##4       | 71/290 [00:00<00:00, 353.84it/s]Loading weights:  37%|###6      | 107/290 [00:00<00:00, 351.76it/s]Loading weights:  51%|#####     | 147/290 [00:00<00:00, 366.41it/s]Loading weights:  63%|######3   | 184/290 [00:00<00:00, 338.92it/s]Loading weights:  76%|#######5  | 219/290 [00:00<00:00, 320.75it/s]Loading weights:  87%|########6 | 252/290 [00:00<00:00, 292.52it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 330.54it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 306, in <module>
+    if kind not in BEFORE: BEFORE[kind] = final_eval(m)
+                                          ~~~~~~~~~~^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 249, in final_eval
+    return dict(ppl_en=ppl(model, D["en_test"]), ppl_ta=ppl(model, D["ta_test"]), ppl_gen=ppl(model, D["gen_test"]),
+                       ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 94, in ppl
+    nll += Fn.cross_entropy(lg[:, :-1].reshape(-1, lg.size(-1)), xb[:, 1:].reshape(-1), reduction="sum").item()
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\nn\functional.py", line 3561, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        label_smoothing,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 1239797760 bytes.
+[exit code 1] 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+
+=== child_avg@2%
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|#2        | 35/290 [00:00<00:00, 336.60it/s]Loading weights:  27%|##6       | 78/290 [00:00<00:00, 390.21it/s]Loading weights:  41%|####1     | 119/290 [00:00<00:00, 353.81it/s]Loading weights:  55%|#####5    | 160/290 [00:00<00:00, 374.01it/s]Loading weights:  68%|######8   | 198/290 [00:00<00:00, 362.02it/s]Loading weights:  81%|########1 | 235/290 [00:00<00:00, 334.81it/s]Loading weights:  93%|#########2| 269/290 [00:00<00:00, 326.76it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 353.56it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 310, in <module>
+    before = BEFORE[kind]
+                 ~~^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 192, in bring_up
+    loss = model(input_ids=ids, attention_mask=att, labels=lab).loss * len(ids) / len(idx)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 17432576 bytes.
+[exit code 1] 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+
+=== child_avg@2%
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|#1        | 33/290 [00:00<00:00, 309.80it/s]Loading weights:  22%|##2       | 64/290 [00:00<00:00, 278.24it/s]Loading weights:  32%|###1      | 92/290 [00:00<00:00, 261.56it/s]Loading weights:  43%|####2     | 124/290 [00:00<00:00, 266.26it/s]Loading weights:  58%|#####7    | 167/290 [00:00<00:00, 302.02it/s]Loading weights:  69%|######9   | 201/290 [00:00<00:00, 296.18it/s]Loading weights:  82%|########2 | 238/290 [00:00<00:00, 299.12it/s]Loading weights:  94%|#########3| 272/290 [00:00<00:00, 300.33it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 306.47it/s]
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 317, in <module>
+    hist, info = bring_up(m, shuffled if kind == "child_avg_shuffled" else pool, run)
+                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 199, in bring_up
+    scaler.scale(loss).backward(); tot += loss.item()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mukun\Documents\LLMConfig\venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 17432576 bytes.
+[exit code 1] 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+
+=== child_avg@2%
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   3%|3         | 10/290 [00:00<00:04, 67.37it/s]Loading weights:   7%|7         | 21/290 [00:00<00:06, 39.80it/s]Loading weights:  12%|#2        | 35/290 [00:00<00:05, 47.18it/s]Loading weights:  16%|#5        | 45/290 [00:00<00:04, 51.35it/s]Loading weights:  20%|##        | 59/290 [00:01<00:03, 60.49it/s]Loading weights:  29%|##8       | 83/290 [00:01<00:02, 95.15it/s]Loading weights:  41%|####1     | 119/290 [00:01<00:01, 142.95it/s]Loading weights:  53%|#####3    | 155/290 [00:01<00:00, 186.03it/s]Loading weights:  63%|######3   | 184/290 [00:01<00:00, 210.46it/s]Loading weights:  78%|#######7  | 225/290 [00:01<00:00, 245.93it/s]Loading weights:  89%|########8 | 257/290 [00:01<00:00, 253.59it/s]Loading weights: 100%|##########| 290/290 [00:01<00:00, 159.14it/s]
+  child_avg@2% step 10: EN 17.78 TA 4.758 bridge nan% (inherited skill rise +0.65%, lr 5.0e-06) 372s
+  child_avg@2% step 20: EN 17.83 TA 4.782 bridge nan% (inherited skill rise +0.96%, lr 5.0e-06) 751s
+  child_avg@2% step 30: EN 17.89 TA 4.796 bridge nan% (inherited skill rise +1.27%, lr 5.0e-06) 1134s
+  child_avg@2% step 40: EN 17.96 TA 4.821 bridge nan% (inherited skill rise +1.69%, lr 5.0e-06) 1512s
+  child_avg@2% step 50: EN 18.02 TA 4.840 bridge nan% (inherited skill rise +2.01%, lr 5.0e-06) 1896s
+  child_avg@2%: left the band; back to step 40, gentler (lr 2.5e-06)
+  child_avg@2% step 60: EN 17.97 TA 4.823 bridge nan% (inherited skill rise +1.75%, lr 2.5e-06) 2275s
+  child_avg@2% step 70: EN 18.00 TA 4.833 bridge nan% (inherited skill rise +1.91%, lr 2.5e-06) 2651s
+  child_avg@2% step 80: EN 18.01 TA 4.849 bridge nan% (inherited skill rise +2.14%, lr 2.5e-06) 3035s
+  child_avg@2%: left the band; back to step 70, gentler (lr 1.3e-06)
+  child_avg@2% step 90: EN 18.00 TA 4.851 bridge nan% (inherited skill rise +2.19%, lr 1.3e-06) 3415s
+  child_avg@2%: left the band; back to step 70, gentler (lr 6.3e-07)
+  child_avg@2% step 100: EN 18.00 TA 4.848 bridge nan% (inherited skill rise +2.11%, lr 6.3e-07) 3796s
+  child_avg@2%: left the band; back to step 70, gentler (lr 3.1e-07)
+  child_avg@2% step 110: EN 18.00 TA 4.839 bridge nan% (inherited skill rise +1.94%, lr 3.1e-07) 4181s
+  child_avg@2% step 120: EN 18.00 TA 4.847 bridge nan% (inherited skill rise +2.10%, lr 3.1e-07) 4602s
+  child_avg@2%: still leaves the band at the smallest step; keeping step 110
+  child_avg@2%: kept step 110, modern Tamil 5.12 -> 5.15, 6387 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 25% -> 25%
+Traceback (most recent call last):
+  File "C:\Users\mukun\Documents\LLMConfig\laptop_gpu\upbringing_v3_any.py", line 326, in <module>
+    json.dump(dict(args=vars(args), n_pool=len(pool), n_test=len(test_pairs), results=R),
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              open("upbringing_results.json", "w"), ensure_ascii=False, indent=1)  # saved after every model
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 182, in dump
+    fp.write(chunk)
+    ~~~~~~~~^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 1-3: character maps to <undefined>
+[exit code 1] 
+Device: CPU (14 threads)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pointing pairs for upbringing: 1210; held-out bridge pairs: 120
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1904051 > 131072). Running this sequence through the model will result in indexing errors
+
+=== child_avg@2%
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 33/290 [00:00<00:00, 284.95it/s]Loading weights:  24%|██▍       | 69/290 [00:00<00:00, 314.13it/s]Loading weights:  37%|███▋      | 107/290 [00:00<00:00, 308.90it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 312.57it/s]Loading weights:  61%|██████▏   | 178/290 [00:00<00:00, 320.41it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 312.01it/s]Loading weights:  87%|████████▋ | 251/290 [00:00<00:00, 310.73it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 323.58it/s]
+  child_avg@2% step 10: EN 17.78 TA 4.757 bridge nan% (inherited skill rise +0.64%, lr 5.0e-06) 476s
+  child_avg@2% step 20: EN 17.83 TA 4.780 bridge nan% (inherited skill rise +0.96%, lr 5.0e-06) 966s
+  child_avg@2% step 30: EN 17.89 TA 4.799 bridge nan% (inherited skill rise +1.28%, lr 5.0e-06) 1609s
+  child_avg@2% step 40: EN 17.96 TA 4.824 bridge nan% (inherited skill rise +1.69%, lr 5.0e-06) 2272s
+  child_avg@2% step 50: EN 18.01 TA 4.848 bridge nan% (inherited skill rise +2.11%, lr 5.0e-06) 2891s
+  child_avg@2%: left the band; back to step 40, gentler (lr 2.5e-06)
+  child_avg@2% step 60: EN 17.97 TA 4.823 bridge nan% (inherited skill rise +1.74%, lr 2.5e-06) 3374s
+  child_avg@2% step 70: EN 18.00 TA 4.831 bridge nan% (inherited skill rise +1.90%, lr 2.5e-06) 3865s
+  child_avg@2% step 80: EN 18.01 TA 4.851 bridge nan% (inherited skill rise +2.19%, lr 2.5e-06) 4348s
+  child_avg@2%: left the band; back to step 70, gentler (lr 1.3e-06)
+  child_avg@2% step 90: EN 18.00 TA 4.852 bridge nan% (inherited skill rise +2.20%, lr 1.3e-06) 4832s
+  child_avg@2%: left the band; back to step 70, gentler (lr 6.3e-07)
+  child_avg@2% step 100: EN 18.00 TA 4.845 bridge nan% (inherited skill rise +2.06%, lr 6.3e-07) 5317s
+  child_avg@2%: left the band; back to step 70, gentler (lr 3.1e-07)
+  child_avg@2% step 110: EN 18.00 TA 4.840 bridge nan% (inherited skill rise +1.95%, lr 3.1e-07) 5790s
+  child_avg@2% step 120: EN 18.00 TA 4.848 bridge nan% (inherited skill rise +2.11%, lr 3.1e-07) 6270s
+  child_avg@2%: still leaves the band at the smallest step; keeping step 110
+  child_avg@2%: kept step 110, modern Tamil 5.12 -> 5.15, 8558 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 25% -> 25%
+
+=== child_avg@5%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   9%|▉         | 27/290 [00:00<00:00, 269.45it/s]Loading weights:  20%|█▉        | 57/290 [00:00<00:00, 272.32it/s]Loading weights:  29%|██▉       | 85/290 [00:00<00:00, 264.29it/s]Loading weights:  40%|████      | 117/290 [00:00<00:00, 266.07it/s]Loading weights:  53%|█████▎    | 154/290 [00:00<00:00, 299.52it/s]Loading weights:  64%|██████▍   | 185/290 [00:00<00:00, 280.58it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 263.67it/s]Loading weights:  83%|████████▎ | 242/290 [00:00<00:00, 264.52it/s]Loading weights:  94%|█████████▍| 274/290 [00:01<00:00, 270.06it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 280.40it/s]
+  child_avg@5% step 10: EN 17.78 TA 4.761 bridge nan% (inherited skill rise +0.64%, lr 5.0e-06) 491s
+  child_avg@5% step 20: EN 17.83 TA 4.781 bridge nan% (inherited skill rise +0.95%, lr 5.0e-06) 986s
+  child_avg@5% step 30: EN 17.88 TA 4.800 bridge nan% (inherited skill rise +1.23%, lr 5.0e-06) 1482s
+  child_avg@5% step 40: EN 17.95 TA 4.827 bridge nan% (inherited skill rise +1.68%, lr 5.0e-06) 1970s
+  child_avg@5% step 50: EN 18.01 TA 4.849 bridge nan% (inherited skill rise +2.15%, lr 5.0e-06) 2457s
+  child_avg@5% step 60: EN 18.03 TA 4.855 bridge nan% (inherited skill rise +2.26%, lr 5.0e-06) 2993s
+  child_avg@5% step 70: EN 18.10 TA 4.871 bridge nan% (inherited skill rise +2.60%, lr 5.0e-06) 3488s
+  child_avg@5% step 80: EN 18.11 TA 4.911 bridge nan% (inherited skill rise +3.44%, lr 5.0e-06) 3980s
+  child_avg@5% step 90: EN 18.14 TA 4.949 bridge nan% (inherited skill rise +4.25%, lr 5.0e-06) 4470s
+  child_avg@5% step 100: EN 18.20 TA 4.994 bridge nan% (inherited skill rise +5.20%, lr 5.0e-06) 4961s
+  child_avg@5%: left the band; back to step 90, gentler (lr 2.5e-06)
+  child_avg@5% step 110: EN 18.18 TA 4.981 bridge nan% (inherited skill rise +4.93%, lr 2.5e-06) 5452s
+  child_avg@5% step 120: EN 18.18 TA 4.987 bridge nan% (inherited skill rise +5.06%, lr 2.5e-06) 5943s
+  child_avg@5%: left the band; back to step 110, gentler (lr 1.3e-06)
+  child_avg@5% step 130: EN 18.17 TA 4.970 bridge nan% (inherited skill rise +4.70%, lr 1.3e-06) 6436s
+  child_avg@5% step 140: EN 18.17 TA 4.974 bridge nan% (inherited skill rise +4.78%, lr 1.3e-06) 6925s
+  child_avg@5% step 150: EN 18.18 TA 4.989 bridge nan% (inherited skill rise +5.09%, lr 1.3e-06) 7420s
+  child_avg@5%: left the band; back to step 140, gentler (lr 6.3e-07)
+  child_avg@5% step 160: EN 18.18 TA 4.999 bridge nan% (inherited skill rise +5.29%, lr 6.3e-07) 7915s
+  child_avg@5%: left the band; back to step 140, gentler (lr 3.1e-07)
+  child_avg@5% step 170: EN 18.18 TA 4.987 bridge nan% (inherited skill rise +5.04%, lr 3.1e-07) 8404s
+  child_avg@5%: still leaves the band at the smallest step; keeping step 140
+  child_avg@5%: kept step 140, modern Tamil 5.12 -> 5.31, 9636 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 25% -> 28%
+
+=== child_avg@10%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 315.46it/s]Loading weights:  25%|██▌       | 73/290 [00:00<00:00, 339.84it/s]Loading weights:  37%|███▋      | 108/290 [00:00<00:00, 340.99it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 342.72it/s]Loading weights:  61%|██████▏   | 178/290 [00:00<00:00, 340.60it/s]Loading weights:  75%|███████▍  | 217/290 [00:00<00:00, 343.59it/s]Loading weights:  88%|████████▊ | 255/290 [00:00<00:00, 350.85it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 357.04it/s]
+  child_avg@10% step 10: EN 17.78 TA 4.759 bridge nan% (inherited skill rise +0.64%, lr 5.0e-06) 484s
+  child_avg@10% step 20: EN 17.83 TA 4.782 bridge nan% (inherited skill rise +0.97%, lr 5.0e-06) 980s
+  child_avg@10% step 30: EN 17.88 TA 4.798 bridge nan% (inherited skill rise +1.24%, lr 5.0e-06) 1470s
+  child_avg@10% step 40: EN 17.95 TA 4.825 bridge nan% (inherited skill rise +1.65%, lr 5.0e-06) 1959s
+  child_avg@10% step 50: EN 18.01 TA 4.846 bridge nan% (inherited skill rise +2.08%, lr 5.0e-06) 2443s
+  child_avg@10% step 60: EN 18.03 TA 4.852 bridge nan% (inherited skill rise +2.21%, lr 5.0e-06) 2933s
+  child_avg@10% step 70: EN 18.10 TA 4.867 bridge nan% (inherited skill rise +2.51%, lr 5.0e-06) 3422s
+  child_avg@10% step 80: EN 18.12 TA 4.907 bridge nan% (inherited skill rise +3.37%, lr 5.0e-06) 3910s
+  child_avg@10% step 90: EN 18.15 TA 4.946 bridge nan% (inherited skill rise +4.17%, lr 5.0e-06) 4396s
+  child_avg@10% step 100: EN 18.21 TA 4.991 bridge nan% (inherited skill rise +5.13%, lr 5.0e-06) 4888s
+  child_avg@10% step 110: EN 18.24 TA 5.014 bridge nan% (inherited skill rise +5.62%, lr 5.0e-06) 5378s
+  child_avg@10% step 120: EN 18.28 TA 5.029 bridge nan% (inherited skill rise +5.92%, lr 5.0e-06) 5865s
+  child_avg@10% step 130: EN 18.28 TA 5.005 bridge nan% (inherited skill rise +5.42%, lr 5.0e-06) 6355s
+  child_avg@10% step 140: EN 18.32 TA 5.024 bridge nan% (inherited skill rise +5.84%, lr 5.0e-06) 6844s
+  child_avg@10% step 150: EN 18.36 TA 5.076 bridge nan% (inherited skill rise +6.93%, lr 5.0e-06) 7337s
+  child_avg@10% step 160: EN 18.47 TA 5.280 bridge nan% (inherited skill rise +11.23%, lr 5.0e-06) 7825s
+  child_avg@10%: left the band; back to step 150, gentler (lr 2.5e-06)
+  child_avg@10% step 170: EN 18.44 TA 5.186 bridge nan% (inherited skill rise +9.24%, lr 2.5e-06) 8315s
+  child_avg@10% step 180: EN 18.48 TA 5.221 bridge nan% (inherited skill rise +9.98%, lr 2.5e-06) 8809s
+  child_avg@10% step 190: EN 18.49 TA 5.211 bridge nan% (inherited skill rise +9.77%, lr 2.5e-06) 9305s
+  child_avg@10% step 200: EN 18.46 TA 5.247 bridge nan% (inherited skill rise +10.53%, lr 2.5e-06) 9797s
+  child_avg@10%: left the band; back to step 190, gentler (lr 1.3e-06)
+  child_avg@10% step 210: EN 18.51 TA 5.213 bridge nan% (inherited skill rise +9.82%, lr 1.3e-06) 10278s
+  child_avg@10% step 220: EN 18.52 TA 5.235 bridge nan% (inherited skill rise +10.28%, lr 1.3e-06) 10773s
+  child_avg@10%: left the band; back to step 210, gentler (lr 6.3e-07)
+  child_avg@10% step 230: EN 18.52 TA 5.248 bridge nan% (inherited skill rise +10.54%, lr 6.3e-07) 11265s
+  child_avg@10%: left the band; back to step 210, gentler (lr 3.1e-07)
+  child_avg@10% step 240: EN 18.52 TA 5.241 bridge nan% (inherited skill rise +10.40%, lr 3.1e-07) 11760s
+  child_avg@10%: still leaves the band at the smallest step; keeping step 210
+  child_avg@10%: kept step 210, modern Tamil 5.12 -> 5.50, 13017 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 25% -> 33%
+
+=== base@2%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 33/290 [00:00<00:00, 322.81it/s]Loading weights:  23%|██▎       | 66/290 [00:00<00:00, 298.36it/s]Loading weights:  33%|███▎      | 96/290 [00:00<00:00, 283.67it/s]Loading weights:  44%|████▍     | 129/290 [00:00<00:00, 300.73it/s]Loading weights:  55%|█████▌    | 160/290 [00:00<00:00, 293.54it/s]Loading weights:  66%|██████▌   | 191/290 [00:00<00:00, 292.62it/s]Loading weights:  76%|███████▌  | 221/290 [00:00<00:00, 287.71it/s]Loading weights:  87%|████████▋ | 253/290 [00:00<00:00, 287.75it/s]Loading weights:  97%|█████████▋| 282/290 [00:00<00:00, 265.03it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 290.39it/s]
+  base@2% step 10: EN 22.06 TA 6.288 bridge nan% (inherited skill rise +2.03%, lr 5.0e-06) 483s
+  base@2%: left the band; back to step 0, gentler (lr 2.5e-06)
+  base@2% step 20: EN 22.05 TA 6.072 bridge nan% (inherited skill rise +0.01%, lr 2.5e-06) 977s
+  base@2% step 30: EN 22.08 TA 6.148 bridge nan% (inherited skill rise +0.12%, lr 2.5e-06) 1472s
+  base@2% step 40: EN 22.10 TA 6.235 bridge nan% (inherited skill rise +1.17%, lr 2.5e-06) 1965s
+  base@2% step 50: EN 22.11 TA 6.290 bridge nan% (inherited skill rise +2.05%, lr 2.5e-06) 2459s
+  base@2%: left the band; back to step 40, gentler (lr 1.3e-06)
+  base@2% step 60: EN 22.12 TA 6.254 bridge nan% (inherited skill rise +1.48%, lr 1.3e-06) 2940s
+  base@2% step 70: EN 22.15 TA 6.284 bridge nan% (inherited skill rise +1.96%, lr 1.3e-06) 3435s
+  base@2% step 80: EN 22.15 TA 6.313 bridge nan% (inherited skill rise +2.44%, lr 1.3e-06) 3919s
+  base@2%: left the band; back to step 70, gentler (lr 6.3e-07)
+  base@2% step 90: EN 22.16 TA 6.294 bridge nan% (inherited skill rise +2.12%, lr 6.3e-07) 4408s
+  base@2%: left the band; back to step 70, gentler (lr 3.1e-07)
+  base@2% step 100: EN 22.16 TA 6.303 bridge nan% (inherited skill rise +2.27%, lr 3.1e-07) 4900s
+  base@2%: still leaves the band at the smallest step; keeping step 70
+  base@2%: kept step 70, modern Tamil 4.33 -> 4.69, 7277 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 23% -> 23%
+
+=== base@5%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 22/290 [00:00<00:01, 219.76it/s]Loading weights:  18%|█▊        | 52/290 [00:00<00:00, 264.25it/s]Loading weights:  29%|██▉       | 84/290 [00:00<00:00, 271.16it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 297.81it/s]Loading weights:  51%|█████▏    | 149/290 [00:00<00:00, 250.66it/s]Loading weights:  61%|██████    | 176/290 [00:00<00:00, 236.02it/s]Loading weights:  69%|██████▉   | 201/290 [00:00<00:00, 207.95it/s]Loading weights:  77%|███████▋  | 223/290 [00:01<00:00, 189.74it/s]Loading weights:  86%|████████▌ | 249/290 [00:01<00:00, 185.91it/s]Loading weights:  94%|█████████▍| 272/290 [00:01<00:00, 195.18it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 223.33it/s]
+  base@5% step 10: EN 22.06 TA 6.287 bridge nan% (inherited skill rise +2.01%, lr 5.0e-06) 484s
+  base@5% step 20: EN 22.05 TA 6.339 bridge nan% (inherited skill rise +2.86%, lr 5.0e-06) 983s
+  base@5% step 30: EN 22.10 TA 6.470 bridge nan% (inherited skill rise +4.97%, lr 5.0e-06) 1467s
+  base@5% step 40: EN 22.21 TA 6.648 bridge nan% (inherited skill rise +7.87%, lr 5.0e-06) 1962s
+  base@5%: left the band; back to step 30, gentler (lr 2.5e-06)
+  base@5% step 50: EN 22.12 TA 6.524 bridge nan% (inherited skill rise +5.85%, lr 2.5e-06) 2447s
+  base@5%: left the band; back to step 30, gentler (lr 1.3e-06)
+  base@5% step 60: EN 22.12 TA 6.502 bridge nan% (inherited skill rise +5.50%, lr 1.3e-06) 2940s
+  base@5%: left the band; back to step 30, gentler (lr 6.3e-07)
+  base@5% step 70: EN 22.12 TA 6.495 bridge nan% (inherited skill rise +5.39%, lr 6.3e-07) 3432s
+  base@5%: left the band; back to step 30, gentler (lr 3.1e-07)
+  base@5% step 80: EN 22.10 TA 6.490 bridge nan% (inherited skill rise +5.30%, lr 3.1e-07) 3925s
+  base@5%: still leaves the band at the smallest step; keeping step 30
+  base@5%: kept step 30, modern Tamil 4.33 -> 4.93, 5156 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 23% -> 22%
+
+=== base@10%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 264.19it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 252.95it/s]Loading weights:  33%|███▎      | 97/290 [00:00<00:00, 230.96it/s]Loading weights:  42%|████▏     | 121/290 [00:00<00:00, 213.97it/s]Loading weights:  49%|████▉     | 143/290 [00:00<00:00, 200.67it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 191.68it/s]Loading weights:  66%|██████▌   | 191/290 [00:00<00:00, 191.06it/s]Loading weights:  74%|███████▍  | 214/290 [00:01<00:00, 192.75it/s]Loading weights:  83%|████████▎ | 241/290 [00:01<00:00, 203.60it/s]Loading weights:  90%|█████████ | 262/290 [00:01<00:00, 188.89it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 211.32it/s]
+  base@10% step 10: EN 22.05 TA 6.273 bridge nan% (inherited skill rise +1.78%, lr 5.0e-06) 473s
+  base@10% step 20: EN 22.04 TA 6.316 bridge nan% (inherited skill rise +2.48%, lr 5.0e-06) 960s
+  base@10% step 30: EN 22.09 TA 6.461 bridge nan% (inherited skill rise +4.84%, lr 5.0e-06) 1448s
+  base@10% step 40: EN 22.21 TA 6.631 bridge nan% (inherited skill rise +7.60%, lr 5.0e-06) 1944s
+  base@10% step 50: EN 22.28 TA 6.640 bridge nan% (inherited skill rise +7.74%, lr 5.0e-06) 2426s
+  base@10% step 60: EN 22.29 TA 6.712 bridge nan% (inherited skill rise +8.90%, lr 5.0e-06) 2918s
+  base@10% step 70: EN 22.44 TA 6.860 bridge nan% (inherited skill rise +11.30%, lr 5.0e-06) 3402s
+  base@10%: left the band; back to step 60, gentler (lr 2.5e-06)
+  base@10% step 80: EN 22.32 TA 6.795 bridge nan% (inherited skill rise +10.26%, lr 2.5e-06) 3880s
+  base@10%: left the band; back to step 60, gentler (lr 1.3e-06)
+  base@10% step 90: EN 22.32 TA 6.742 bridge nan% (inherited skill rise +9.39%, lr 1.3e-06) 4366s
+  base@10% step 100: EN 22.34 TA 6.819 bridge nan% (inherited skill rise +10.64%, lr 1.3e-06) 4854s
+  base@10%: left the band; back to step 90, gentler (lr 6.3e-07)
+  base@10% step 110: EN 22.33 TA 6.808 bridge nan% (inherited skill rise +10.46%, lr 6.3e-07) 5338s
+  base@10%: left the band; back to step 90, gentler (lr 3.1e-07)
+  base@10% step 120: EN 22.33 TA 6.786 bridge nan% (inherited skill rise +10.10%, lr 3.1e-07) 5829s
+  base@10%: still leaves the band at the smallest step; keeping step 90
+  base@10%: kept step 90, modern Tamil 4.33 -> 5.08, 7068 s on CPU (14 threads)
+  bridge (held-out, choose the right English meaning of 5): 23% -> 23%
+Saved upbringing_results.json
+============================================================================================
+UPBRINGING v3 - wider bands, fresh noise during learning (27 Nov 2026)
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@2%           110  12.98->13.22   3.469->3.547    10.02->9.78     5.12->5.15   25%->25%      8558
+   child_avg@5%           140  12.98->13.32   3.469->3.602    10.02->9.93     5.12->5.31   25%->28%      9636
+   child_avg@10%          210  12.98->13.49   3.469->3.688   10.02->10.29     5.12->5.50   25%->33%     13017
+   base@2%                 70  19.15->19.31   5.693->5.813    10.04->9.84     4.33->4.69   23%->23%      7277
+   base@5%                 30  19.15->19.33   5.693->6.022    10.04->9.72     4.33->4.93   23%->22%      5156
+   base@10%                90  19.15->19.46   5.693->6.237    10.04->9.82     4.33->5.08   23%->23%      7068
+
+Noise seeds (fresh per run): child_avg@2% 1551980934, child_avg@5% 4275384307, child_avg@10% 1233709722, base@2% 3057436601, base@5% 3818043884, base@10% 1687209344
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@2%
+   [மழை] நிலாது சிவனோடு மற்றவர் ஆகும். /  / அற்படேன் தொழிலின் அண்டி த�
+   [மழை] க்கு வாடிப் போற்றி மனத்தே செய்ய நிலத்தை அரசன் உள்ளது, அ
+   [பயணம்] நிலாத கடும்புகளை வரவர் ஆக்கங்கு மற்ற தான் என இருக்கி அத
+   [பயணம்] கொள்ளாமல், பிறவி முனக்கு உடையது நன்று. /  / பருவில்லை இறுதி ச
+   [அம்மா] நிலையுடையது. /  / பசகூர் கலஞ்சி பசற்ற அன்பு இழப்பின் தண்டிய க
+   [அம்மா] ன நிலையும் பழகு தோறி கடைத்துணை, வரவார்கள் அப் பழகுகளும்
+   [கடல்] நிலாமையினும் தன்மை உள்ளவரே பற்றி ஆண்டாகத் தான், அவரோ
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் உரைக்கும். நடக்கங்கண்
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: the heart of an angel; the mind of a monste
+   [Who has seen the wind?] The same as we. If it be in our minds, how can we see? We see what we have not done; or that which has been done by others (for they would not do so) and are un
+   [The rain began to fall] and the wind whipped up. The sky was getting dark but, as a result of the stormy weather , not much of the crops were damaged or destroyed .  /  /  After 18 hours ,
+   [The rain began to fall] again. The sky was getting darker and darker, but there were no clouds in sight and the trees looked as if they would start leafing out soon. It wasn’t a good t
+-- child_avg@5%
+   [மழை] நிலாது சிவன் பட்டு அறியாக் கொண்டு, என்ன ஆராய்ந்து ஒப்ப�
+   [மழை] க்கு வாடிய பரத்தெளிமன் (பல நிலையும் அவரை) சிறப்பினால், அ
+   [பயணம்] நிலாமைகள், பாதமுடியாமல் இருந்தவன் அவனை வந்து நினைத்�
+   [பயணம்] கொள்ளாமல், புறவில் வருகின்றது. /  / குழல தங்குவான் நிலைக்கு �
+   [அம்மா] நிலாத கடல், வாழும் அகன்றவரை பற்றி ஆள்வாழ்தலே சாயல் உண
+   [அம்மா] ன நிலையும் பழகு தோறி கடைத்து / இருவார் வல்லாள் ஆட்சி வேண
+   [கடல்] நிலாமையினும் தன்மை உள்ளவரே பற்றி ஆண்டாகத் தான், அவரோ
+   [கடல்] கொள்ளாமல், பிறவி முன் வழியில் ஆராய்ந்த அன்பு இறுதியில் ச
+   [Who has seen the wind?] No one, of course. But the world may have seen it in a way that only an artist can: The wind is what makes life possible for us. /  / You are not allowed to see any
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is theirs. /  / The wind that did drive me out of my room at nine o’clock yesterday evening was a mere bre
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The sky was getting darker and darker, but there were no clouds in sight and the trees looked as if they would start leafing out soon. It wasn’t a good t
+-- child_avg@10%
+   [மழை] நிலாம் தன்னுள், மற்றவர் ஆகிய கடலே அதன் வரப்பால் சூழ்ந்த
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலை அவர் இயல்பாக உற்ற / பிண
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி அறிவித்த இன்னதூய முடியாதத�
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாது சேரக் கடலும் / கங்களையும் பண்டு தீழ்வியும் என்னோ
+   [அம்மா] ன இல்லாதவர், பிறப்பு அகத்தை வீழ்ந்து உண்டும். கடமை ஏற்பட
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும். /  / செவ
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றின் சேர்வு, �
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more severe flooding 
+-- base@2%
+   [மழை] நாள்குரடியத் பகுதிடப்பெற்றேன்ல் மணக்கி சூலை வீட்டாதத
+   [மழை] கள் (Prajāyjata) பாலுவந்த கிருதபாடி (Svabhavam asaagatara) இறுவூர முயன்ற
+   [பயணம்] குறிப்பைக் காத்து அவர்களில் நடிய மூன்றாவதேச வெள்ளி ச�
+   [பயணம்] குறித்து, ஒரை வாக்கவோளத்தில் ஆட்டனர். அதன் பட்டினராலும்
+   [அம்மா] குறள்தைக் கிடி, நின்வதர்ப்பைய ரவனம், / சென்றதேதாக நாடுகள
+   [அம்மா] ரி குறியீட் சதுப்பெயர். வழங்கிய படவிருக்கும். நூன்று அலு
+   [கடல்] குறிப்பைத்தன்! | The One India Campaign / கடல் குறிப்பைத்தன்! / உபதி சண்டம் அவர்க
+   [கடல்] , முதன்மீளம் பிரவ்யரமாக கடற்றையும் தொழில்நினப் பேசிய ஆண
+   [Who has seen the wind?] No one, of course. But the world may have seen us. / A. a / B. an / C. the / D. / / 答案: /  / B /  / 【单选题】对流层的气温随着高度升高而下降的主要原因是____。 A . 气温随高度
+   [Who has seen the wind?] The sun. ( ) 43．____ / A. He. / B. She. / C. They. / 答案: /  /  C /  / — _______ do you like to get up in the morning, Tom? —I often go out for a walk before I start. / A. How lon
+   [The rain began to fall] _______ a heavy shower. / A. on / B. in / C. at / D. with / 答案: / D /  / 下列有关细胞的叙述，不正确的是____ / A. 胰岛素基因表达时由mRNA和蛋白质共同控制 / B. 人类胰
+   [The rain began to fall] again. The sky was getting darker and darker, so I decided to go home right now. /  / But suddenly it stopped raining. It seemed like the sky had finally cleared up
+-- base@5%
+   [மழை] நாள்குர்த், பணத்தினேன்லோகைய ரவனம், / சென்மதியில் வீலங்க
+   [மழை] கள் (Pali: Mahāyāna) or Sramanaism, is a Hindu philosophy that emerged during the 5th and 6th centuries BC in India. The term “Mahā” refers to those who practic
+   [பயணம்] குறிப்பைக் காத்து அவர்களில் நடிய மூன்றாவதேத வெள்ளி ச�
+   [பயணம்] , முத்தைகள், பிரவாரி குழல் /  / The eyes are the mirror of the soul.
+   [அம்மா] குறைந்தியத் பகுதிடப்பட்டிலேய வெளியோ அரசுக் குறைந்தத்
+   [அம்மா] குறளையில் பகத்தை வந்தேன் (14) : 203 / In this line, the narrator refers to those who have done their duty and are being praised by others as
+   [கடல்] குறிப்பைத்தினார் (Kalathaihala Nishti Thaanam)  is a Malayalam novel written by D. S. Iyer, first published in 1937 as "I
+   [கடல்] മാതനം, പുഷ്ഠകമായി ഉച്ചപ്രദേശ് /  / (अब) काल ने सफल घटना क
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could have imagined. / In a recent TED talk, 16-year-old astro
+   [Who has seen the wind?] The sun. ( ) 43．____ / A. He. / B. She. / C. They. / D. It. / 答案: /  C /  / What are they talking about? / A. A school trip to England. / B. An English-speaking vacation in Paris. / 
+   [The rain began to fall] _______ a heavy shower. / A. on / B. in / C. at / D. with / 答案: / D /  / 下列有关细胞的叙述，错误的是____ / A. 细胞是所有生物体结构和功能的基本单位 / B. 只有植物细胞具有细胞
+   [The rain began to fall] again. The sky was getting darker and darker, until there were no more clouds at all. /  / Does it follow that "No more clouds after the rain had fallen."? / Choose f
+-- base@10%
+   [மழை] நாள் (He is the king of all), a Tamil folk tale, tells the story of the ruler of Nair country who was once known as Kottamani. He was the leader of 300,000 sold
+   [மழை] க்கு வாட்சியத்து, மற்ற உள்ளதனோ ஆவன், / இது அருப் நौ பலங்கில
+   [பயணம்] குறியார்தன, பேரவு அதன் ஆக. நிலங்கள் சீரம், மாதால் ஜூ
+   [பயணம்] , முதலா பெரிய கவட்டம், வழகத்தை நான்அளர்ச்சி. இறுதியில், �
+   [அம்மா] குறைந்தியத் பகழப்பட்டுள்ள் பிரச்சோவன், இரண்டில் வெல்லத்
+   [அம்மா] குழத்தில் / A woman who speaks in private / is known as a prostitute
+   [கடல்] குறியார்த்துவது முன்னையே வந்து பட்டு அமெரிக்கும், எசு �
+   [கடல்] മാത്രമുടക്കി, സ്വയോട്ടങ്ങള്‍ (Tamil: ஆத்தம் நீசியா, ஏற
+   [Who has seen the wind?] No one, of course. But the world may have seen him. / A. a / B. an / C. the / D. / / 答案: /  / B /  / 【单选题】对流层的气温随着高度升高而下降的主要原因是____。 A . 气温随高度
+   [Who has seen the wind?] The one who knows. If you do, I will be with you. / When I meet her, I have no words to say. / She’s gone; my tears leave a mark on my heart. / The moon appears from 
+   [The rain began to fall] _______ a heavy shower. / A. on / B. in / C. at / D. with / 答案: / D /  / 下列有关细胞的叙述，不正确的是____ / A. 胰岛素基因表达时由RNA聚合酶催化DNA转录过程中的碱基配
+   [The rain began to fall] again. The sky was getting darker and darker, until there were no more clouds at all. /  / Does it follow that "No more clouds meant the sky had gotten brighter."? / 
+[exit code 0] 

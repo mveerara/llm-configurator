@@ -1,0 +1,2020 @@
+{
+ "args": {
+  "models": "/content/models",
+  "base": "Qwen/Qwen2.5-0.5B",
+  "lr": 5e-06,
+  "steps": 300,
+  "batch": 16,
+  "micro": 2,
+  "check_every": 10,
+  "bands": "0.02,0.05,0.10",
+  "noise_sigma": 0.005,
+  "copy_to": "",
+  "layers_dir": "C:\\Users\\mukun\\Documents\\LLMConfig\\laptop_gpu\\from_drive",
+  "optim": "adafactor",
+  "snapshot_bridge": 0,
+  "halvings": 4,
+  "seed": 21,
+  "run_name": "upbringing_v3",
+  "models_list": "child_avg,base"
+ },
+ "n_pool": 1210,
+ "n_test": 120,
+ "results": {
+  "child_avg@2%": {
+   "model": "child_avg",
+   "band": 0.02,
+   "noise_seed": 1551980934,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 8557.7,
+   "before": {
+    "ppl_en": 12.984211370918132,
+    "ppl_ta": 3.469200265875214,
+    "ppl_gen": 10.01636874898917,
+    "ppl_ta_wiki": 5.119618603052102,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாது சிவனோடு மற்றவர் ஆகிய காலத்தில் இயப்பங்களால் உண்�",
+       "kural": null
+      },
+      {
+       "text": "க்கு அஞ்சி பிறப்படேயன்\n\nஅலத்தீர் படியார்புண் நீசெவிலும்",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாது சொல்வி என்ன பகையிடையே ஆட்கொண்டான்\n\nஒருவன் மற�",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நடுவுகின்றது.\n\nசென்று போற்றி அருள் முடியாது து",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "னத் தேய்விடுகின்ற போற்றி உணரா நடத்தல், அவன் எப்பெற்ற செ",
+       "kural": null
+      },
+      {
+       "text": "னி எய்தல் போகத் துணைப் படுத்திய நஞ்சம்\nவருந்து அழிவு நில",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலையும் வாழ்க\nசித்தத்தே சீரான உணவு அறியாத போது என்ன",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நின்று வரவன் மதித்துக்கு அது உறுப்பதே செய்யும",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] e have no such thing as a right to see the wind; there is an invisible wall between us and the world, not composed of manmade objects , but simply of our feelings . The unseen wall has been built by God , who knows all that is going on within you . We",
+       "kural": null
+      },
+      {
+       "text": "It was a little girl who had seen the wind and wanted to know if she could see it in her imagination, so she tried to hold her breath for as long as she could while looking at something near by . As soon as she saw that nothing happened , she shouted out , \"I see",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind picked up. The sky was getting dark but there were no clouds overhead. The forest floor was wet with fallen leaves, and the trees were leafless as a result of the rain. The birds had been moving quietly around their roosts when they heard this sound outside and came running",
+       "kural": null
+      },
+      {
+       "text": "again on the morning of 4 November, but by this time there was still no sign of a break in the flood. The first boat left for the port at 1200 hours, with Captain Ransom leading two men. They were followed quickly by other boats and soon over 8",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The word \"உள்ளை\" ( அறி ) is a common term for the first half of an hour, and it has been used in various contexts. In this"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has a policy of not releasing information about the number or percentage of people who have died from AIDS in order to protect their privacy and security, but it does release statistics on how"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The following are the changes made to a document in order that it may be read by an audience who is not familiar with its contents. These include corrections of typographical errors, additions and deletions ,"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 13.21917493912265,
+    "ppl_ta": 3.5466339478829845,
+    "ppl_gen": 9.777835623282286,
+    "ppl_ta_wiki": 5.145694966686814,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாது சிவனோடு மற்றவர் ஆகும்.\n\nஅற்படேன் தொழிலின் அண்டி த�",
+       "kural": null
+      },
+      {
+       "text": "க்கு வாடிப் போற்றி மனத்தே செய்ய நிலத்தை அரசன் உள்ளது, அ",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாத கடும்புகளை வரவர் ஆக்கங்கு மற்ற தான் என இருக்கி அத",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், பிறவி முனக்கு உடையது நன்று.\n\nபருவில்லை இறுதி ச",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நிலையுடையது.\n\nபசகூர் கலஞ்சி பசற்ற அன்பு இழப்பின் தண்டிய க",
+       "kural": null
+      },
+      {
+       "text": "ன நிலையும் பழகு தோறி கடைத்துணை, வரவார்கள் அப் பழகுகளும்",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலாமையினும் தன்மை உள்ளவரே பற்றி ஆண்டாகத் தான், அவரோ",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், பிறவி முன் வழத்தையும் உரைக்கும். நடக்கங்கண்",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: the heart of an angel; the mind of a monster; even the shape of an ancient tomb.\n\nA thousand years ago , it was not unknown for people to",
+       "kural": null
+      },
+      {
+       "text": "The same as we. If it be in our minds, how can we see? We see what we have not done; or that which has been done by others (for they would not do so) and are unable to do themselves. For those who have seen the wind, there is nothing else",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind whipped up. The sky was getting dark but, as a result of the stormy weather , not much of the crops were damaged or destroyed . \n\n After 18 hours , the government ordered its soldiers to evacuate from their bases in order to deal with this problem which caused further casualties",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, but there were no clouds in sight and the trees looked as if they would start leafing out soon. It wasn’t a good time for the animals to be up on their hind legs playing with each other; it was too dark, so they stayed",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.05833333358168602,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The world is like a garden; the gardener, who has planted it with care and love, will not let any weeds grow"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The world is full of those who are not worthy to be called friends; they will never have a friend"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world is a place where one can be free from the shackles of ignorance and fear"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The best way to achieve success is by being unafraid of failure, and not letting it affect your life"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.662297019353495,
+     "ta": 4.747332410145882,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.121072292327881,
+     "en": 17.77519430879644,
+     "ta": 4.757176421301604,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.0063919935962597485
+    },
+    {
+     "step": 20,
+     "loss": 4.019721508026123,
+     "en": 17.831592639924096,
+     "ta": 4.779940968641927,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.009585141750537707
+    },
+    {
+     "step": 30,
+     "loss": 3.9083988666534424,
+     "en": 17.887683960803734,
+     "ta": 4.798554989054934,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.01276090766695126
+    },
+    {
+     "step": 40,
+     "loss": 3.908784866333008,
+     "en": 17.96145492234474,
+     "ta": 4.824346549864563,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.0169376555418268
+    },
+    {
+     "step": 50,
+     "loss": 3.964855670928955,
+     "en": 18.011742074658947,
+     "ta": 4.8476709426524325,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.02113577138439049,
+     "reverted": true
+    },
+    {
+     "step": 60,
+     "loss": 3.741129159927368,
+     "en": 17.969391809513077,
+     "ta": 4.8227485796471194,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.01738702445231688
+    },
+    {
+     "step": 70,
+     "loss": 3.704658031463623,
+     "en": 17.9982757686968,
+     "ta": 4.831491454249941,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.019022370022152568
+    },
+    {
+     "step": 80,
+     "loss": 3.574338674545288,
+     "en": 18.006371690932696,
+     "ta": 4.851132773090342,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.02186498731848241,
+     "reverted": true
+    },
+    {
+     "step": 90,
+     "loss": 3.4820549488067627,
+     "en": 17.999608859734877,
+     "ta": 4.851770687169184,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.02199936048297335,
+     "reverted": true
+    },
+    {
+     "step": 100,
+     "loss": 3.518537759780884,
+     "en": 17.996174688112397,
+     "ta": 4.8451712111604355,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.02060921641076896,
+     "reverted": true
+    },
+    {
+     "step": 110,
+     "loss": 3.2515382766723633,
+     "en": 17.998763381536268,
+     "ta": 4.839799552132382,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.019477705371732768
+    },
+    {
+     "step": 120,
+     "loss": 3.6363563537597656,
+     "en": 17.999165382619065,
+     "ta": 4.847616891973511,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.02112438590002763,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 110,
+   "kept_step": 110,
+   "halvings": 4
+  },
+  "child_avg@5%": {
+   "model": "child_avg",
+   "band": 0.05,
+   "noise_seed": 4275384307,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 9635.6,
+   "before": {
+    "ppl_en": 12.984211370918132,
+    "ppl_ta": 3.469200265875214,
+    "ppl_gen": 10.01636874898917,
+    "ppl_ta_wiki": 5.119618603052102,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாது சிவனோடு மற்றவர் ஆகிய காலத்தில் இயப்பங்களால் உண்�",
+       "kural": null
+      },
+      {
+       "text": "க்கு அஞ்சி பிறப்படேயன்\n\nஅலத்தீர் படியார்புண் நீசெவிலும்",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாது சொல்வி என்ன பகையிடையே ஆட்கொண்டான்\n\nஒருவன் மற�",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நடுவுகின்றது.\n\nசென்று போற்றி அருள் முடியாது து",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "னத் தேய்விடுகின்ற போற்றி உணரா நடத்தல், அவன் எப்பெற்ற செ",
+       "kural": null
+      },
+      {
+       "text": "னி எய்தல் போகத் துணைப் படுத்திய நஞ்சம்\nவருந்து அழிவு நில",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலையும் வாழ்க\nசித்தத்தே சீரான உணவு அறியாத போது என்ன",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நின்று வரவன் மதித்துக்கு அது உறுப்பதே செய்யும",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] e have no such thing as a right to see the wind; there is an invisible wall between us and the world, not composed of manmade objects , but simply of our feelings . The unseen wall has been built by God , who knows all that is going on within you . We",
+       "kural": null
+      },
+      {
+       "text": "It was a little girl who had seen the wind and wanted to know if she could see it in her imagination, so she tried to hold her breath for as long as she could while looking at something near by . As soon as she saw that nothing happened , she shouted out , \"I see",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind picked up. The sky was getting dark but there were no clouds overhead. The forest floor was wet with fallen leaves, and the trees were leafless as a result of the rain. The birds had been moving quietly around their roosts when they heard this sound outside and came running",
+       "kural": null
+      },
+      {
+       "text": "again on the morning of 4 November, but by this time there was still no sign of a break in the flood. The first boat left for the port at 1200 hours, with Captain Ransom leading two men. They were followed quickly by other boats and soon over 8",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The word \"உள்ளை\" ( அறி ) is a common term for the first half of an hour, and it has been used in various contexts. In this"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has a policy of not releasing information about the number or percentage of people who have died from AIDS in order to protect their privacy and security, but it does release statistics on how"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The following are the changes made to a document in order that it may be read by an audience who is not familiar with its contents. These include corrections of typographical errors, additions and deletions ,"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 13.316722227095493,
+    "ppl_ta": 3.6023863100082867,
+    "ppl_gen": 9.934223394574985,
+    "ppl_ta_wiki": 5.306491659101655,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாது சிவன் பட்டு அறியாக் கொண்டு, என்ன ஆராய்ந்து ஒப்ப�",
+       "kural": null
+      },
+      {
+       "text": "க்கு வாடிய பரத்தெளிமன் (பல நிலையும் அவரை) சிறப்பினால், அ",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாமைகள், பாதமுடியாமல் இருந்தவன் அவனை வந்து நினைத்�",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், புறவில் வருகின்றது.\n\nகுழல தங்குவான் நிலைக்கு �",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நிலாத கடல், வாழும் அகன்றவரை பற்றி ஆள்வாழ்தலே சாயல் உண",
+       "kural": null
+      },
+      {
+       "text": "ன நிலையும் பழகு தோறி கடைத்து\nஇருவார் வல்லாள் ஆட்சி வேண",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலாமையினும் தன்மை உள்ளவரே பற்றி ஆண்டாகத் தான், அவரோ",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், பிறவி முன் வழியில் ஆராய்ந்த அன்பு இறுதியில் ச",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen it in a way that only an artist can: The wind is what makes life possible for us.\n\nYou are not allowed to see anything you do not like. That will bring you down into hell . You cannot have any superpowers or abilities",
+       "kural": null
+      },
+      {
+       "text": "The same as we. If it be seen, it is ours; and if not, it is theirs.\n\nThe wind that did drive me out of my room at nine o’clock yesterday evening was a mere breeze from a distance ; yet I thought I had seen him ; for he appeared in my",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rainfall and all that remained standing were the few remaining houses built in a style similar to the one they had once been known for.",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, but there were no clouds in sight and the trees looked as if they would start leafing out soon. It wasn’t a good time for the animals to be outside . They could not eat and drink enough food before the rainy season ends . They slept",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.2833333333333333,
+    "bridge_rep_L18": 0.06666667014360428,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The world will not accept a person who has no compassion"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The wise will not be swayed by the words of a fool; they are like those who have no eyes"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world is a place where one can do anything, if he has the right tools"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The task of the ruler is to do what he can, without doing anything that will harm others"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.662297019353495,
+     "ta": 4.747332410145882,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.121452331542969,
+     "en": 17.775516860244345,
+     "ta": 4.761498051664262,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.006410255742318682
+    },
+    {
+     "step": 20,
+     "loss": 4.018495082855225,
+     "en": 17.83054699709123,
+     "ta": 4.780709089445339,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.009525939777446535
+    },
+    {
+     "step": 30,
+     "loss": 3.9041075706481934,
+     "en": 17.878696180386598,
+     "ta": 4.800139974901116,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.01225203951649001
+    },
+    {
+     "step": 40,
+     "loss": 3.9144439697265625,
+     "en": 17.9533520692436,
+     "ta": 4.827265538983482,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.01683748301820387
+    },
+    {
+     "step": 50,
+     "loss": 3.966106653213501,
+     "en": 18.006113368810293,
+     "ta": 4.84945238452931,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.02151102251975856
+    },
+    {
+     "step": 60,
+     "loss": 3.717952251434326,
+     "en": 18.03008548672923,
+     "ta": 4.85470210556605,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.02261684797776109
+    },
+    {
+     "step": 70,
+     "loss": 3.6809654235839844,
+     "en": 18.0965259695519,
+     "ta": 4.870615343937788,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.025968885921792584
+    },
+    {
+     "step": 80,
+     "loss": 3.4310195446014404,
+     "en": 18.109173400145263,
+     "ta": 4.910616722105497,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.034394960759572824
+    },
+    {
+     "step": 90,
+     "loss": 3.200667142868042,
+     "en": 18.137808830722825,
+     "ta": 4.94891658438129,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.042462620440183896
+    },
+    {
+     "step": 100,
+     "loss": 3.252390146255493,
+     "en": 18.195795929158486,
+     "ta": 4.994400557427366,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.05204357435629681,
+     "reverted": true
+    },
+    {
+     "step": 110,
+     "loss": 2.979360580444336,
+     "en": 18.175016758978696,
+     "ta": 4.981288441297568,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.049281577723877534
+    },
+    {
+     "step": 120,
+     "loss": 3.282285690307617,
+     "en": 18.178234057168748,
+     "ta": 4.987470716608443,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.050583840716386996,
+     "reverted": true
+    },
+    {
+     "step": 130,
+     "loss": 3.3211419582366943,
+     "en": 18.166523512001927,
+     "ta": 4.970240562532858,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.046954401573098714
+    },
+    {
+     "step": 140,
+     "loss": 3.3054468631744385,
+     "en": 18.17296382653033,
+     "ta": 4.974405159680378,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.04783165152901492
+    },
+    {
+     "step": 150,
+     "loss": 2.945378065109253,
+     "en": 18.182275520759656,
+     "ta": 4.9888177018428985,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.050867575900293005,
+     "reverted": true
+    },
+    {
+     "step": 160,
+     "loss": 2.835524320602417,
+     "en": 18.177640151968422,
+     "ta": 4.998560550393163,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.05291985446613401,
+     "reverted": true
+    },
+    {
+     "step": 170,
+     "loss": 3.1687886714935303,
+     "en": 18.17713627234119,
+     "ta": 4.986663904671128,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.05041389012780173,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 140,
+   "kept_step": 140,
+   "halvings": 4
+  },
+  "child_avg@10%": {
+   "model": "child_avg",
+   "band": 0.1,
+   "noise_seed": 1233709722,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 13016.8,
+   "before": {
+    "ppl_en": 12.984211370918132,
+    "ppl_ta": 3.469200265875214,
+    "ppl_gen": 10.01636874898917,
+    "ppl_ta_wiki": 5.119618603052102,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாது சிவனோடு மற்றவர் ஆகிய காலத்தில் இயப்பங்களால் உண்�",
+       "kural": null
+      },
+      {
+       "text": "க்கு அஞ்சி பிறப்படேயன்\n\nஅலத்தீர் படியார்புண் நீசெவிலும்",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாது சொல்வி என்ன பகையிடையே ஆட்கொண்டான்\n\nஒருவன் மற�",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நடுவுகின்றது.\n\nசென்று போற்றி அருள் முடியாது து",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "னத் தேய்விடுகின்ற போற்றி உணரா நடத்தல், அவன் எப்பெற்ற செ",
+       "kural": null
+      },
+      {
+       "text": "னி எய்தல் போகத் துணைப் படுத்திய நஞ்சம்\nவருந்து அழிவு நில",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலையும் வாழ்க\nசித்தத்தே சீரான உணவு அறியாத போது என்ன",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல் நின்று வரவன் மதித்துக்கு அது உறுப்பதே செய்யும",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] e have no such thing as a right to see the wind; there is an invisible wall between us and the world, not composed of manmade objects , but simply of our feelings . The unseen wall has been built by God , who knows all that is going on within you . We",
+       "kural": null
+      },
+      {
+       "text": "It was a little girl who had seen the wind and wanted to know if she could see it in her imagination, so she tried to hold her breath for as long as she could while looking at something near by . As soon as she saw that nothing happened , she shouted out , \"I see",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind picked up. The sky was getting dark but there were no clouds overhead. The forest floor was wet with fallen leaves, and the trees were leafless as a result of the rain. The birds had been moving quietly around their roosts when they heard this sound outside and came running",
+       "kural": null
+      },
+      {
+       "text": "again on the morning of 4 November, but by this time there was still no sign of a break in the flood. The first boat left for the port at 1200 hours, with Captain Ransom leading two men. They were followed quickly by other boats and soon over 8",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.25,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The word \"உள்ளை\" ( அறி ) is a common term for the first half of an hour, and it has been used in various contexts. In this"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "\" The only way to get a job is by applying for it .\" ( 1985 ) ; in Tamil : “ அப்பணி மயங்�"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The U.S. government has a policy of not releasing information about the number or percentage of people who have died from AIDS in order to protect their privacy and security, but it does release statistics on how"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The following are the changes made to a document in order that it may be read by an audience who is not familiar with its contents. These include corrections of typographical errors, additions and deletions ,"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 13.494387405849048,
+    "ppl_ta": 3.6876233110837084,
+    "ppl_gen": 10.289220281544024,
+    "ppl_ta_wiki": 5.495027537446462,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நிலாம் தன்னுள், மற்றவர் ஆகிய கடலே அதன் வரப்பால் சூழ்ந்த",
+       "kural": null
+      },
+      {
+       "text": "க்கு வார்\nஅடிய மென்னும் புதிய நிலை அவர் இயல்பாக உற்ற\nபிண",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "நிலாமைகள், புதுவர்க்கு ஆட்சி அறிவித்த இன்னதூய முடியாதத�",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நிலாது சேரக் கடலும்\nகங்களையும் பண்டு தீழ்வியும் என்னோ",
+       "kural": null
+      },
+      {
+       "text": "ன இல்லாதவர், பிறப்பு அகத்தை வீழ்ந்து உண்டும். கடமை ஏற்பட",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்படும்.\n\nசெவ",
+       "kural": null
+      },
+      {
+       "text": "கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றின் சேர்வு, �",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It is through these senses that we learn about ourselves , our surroundings , and what exists beyond our bodies . We",
+       "kural": null
+      },
+      {
+       "text": "The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real?\n\nWhen I read a good book, when I think of my own life and those around me, all these thoughts are gone: there",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rainfall and all that remained standing were the few remaining houses built on sand dunes and the ruins of an old church which could barely",
+       "kural": null
+      },
+      {
+       "text": "again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more severe flooding at some point in the future.\n\nIn this scenario, the main hazard is likely to be high winds from the heavy rain, which could cause",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.3333333333333333,
+    "bridge_rep_L18": 0.0833333358168602,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The way of the wise is to be mindful and not distracted by any external distractions"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The best way to know if someone is sincere, and whether they are trustworthy or not, is by listening carefully"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world will not despise the righteous, who do their duty without flinching"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The most effective way to do a task, is by doing it in the right place at the appropriate time"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 17.662297019353495,
+     "ta": 4.747332410145882,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.11461067199707,
+     "en": 17.77554930185159,
+     "ta": 4.758846941123435,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.0064120925140143115
+    },
+    {
+     "step": 20,
+     "loss": 4.015434741973877,
+     "en": 17.83402266258854,
+     "ta": 4.781696577665778,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.009722724232690494
+    },
+    {
+     "step": 30,
+     "loss": 3.904078722000122,
+     "en": 17.881097045406694,
+     "ta": 4.797867141274203,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.012387971157627353
+    },
+    {
+     "step": 40,
+     "loss": 3.9160988330841064,
+     "en": 17.953968190667865,
+     "ta": 4.824906217411981,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.016513773434722046
+    },
+    {
+     "step": 50,
+     "loss": 3.9644503593444824,
+     "en": 18.007801553396252,
+     "ta": 4.846112868201793,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.02080757139415801
+    },
+    {
+     "step": 60,
+     "loss": 3.7124481201171875,
+     "en": 18.031124758686303,
+     "ta": 4.852474177956782,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.02214754702792532
+    },
+    {
+     "step": 70,
+     "loss": 3.6870453357696533,
+     "en": 18.099268808663506,
+     "ta": 4.866621260064656,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.025127553668631508
+    },
+    {
+     "step": 80,
+     "loss": 3.4177329540252686,
+     "en": 18.11657985722902,
+     "ta": 4.907115597004684,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.03365746761640653
+    },
+    {
+     "step": 90,
+     "loss": 3.2056446075439453,
+     "en": 18.145392853217054,
+     "ta": 4.945522361467833,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.041747645666940114
+    },
+    {
+     "step": 100,
+     "loss": 3.2534260749816895,
+     "en": 18.209548674556824,
+     "ta": 4.990921172038763,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.05131066056640332
+    },
+    {
+     "step": 110,
+     "loss": 2.9671573638916016,
+     "en": 18.241553868488808,
+     "ta": 5.014266115661941,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.05622814718968794
+    },
+    {
+     "step": 120,
+     "loss": 3.272289514541626,
+     "en": 18.27758966746405,
+     "ta": 5.0285394137992485,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.0592347405571132
+    },
+    {
+     "step": 130,
+     "loss": 3.322739601135254,
+     "en": 18.278825591956,
+     "ta": 5.004586719750952,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.0541892345805135
+    },
+    {
+     "step": 140,
+     "loss": 3.31329345703125,
+     "en": 18.32033247940588,
+     "ta": 5.0244232090810685,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.05836768420576477
+    },
+    {
+     "step": 150,
+     "loss": 2.946909189224243,
+     "en": 18.357935708613205,
+     "ta": 5.076343683216097,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.06930445240511496
+    },
+    {
+     "step": 160,
+     "loss": 2.3423731327056885,
+     "en": 18.465723843882454,
+     "ta": 5.2802242544172,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.11225079649624581,
+     "reverted": true
+    },
+    {
+     "step": 170,
+     "loss": 2.6626861095428467,
+     "en": 18.439573629966326,
+     "ta": 5.185969928588501,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.09239663047507984
+    },
+    {
+     "step": 180,
+     "loss": 2.488943338394165,
+     "en": 18.477524985913874,
+     "ta": 5.221006971046946,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.09977699473682078
+    },
+    {
+     "step": 190,
+     "loss": 2.3118438720703125,
+     "en": 18.49490785855196,
+     "ta": 5.211113235537932,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.09769293264589396
+    },
+    {
+     "step": 200,
+     "loss": 2.5231282711029053,
+     "en": 18.455285207671473,
+     "ta": 5.247230384910882,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.105300815611022,
+     "reverted": true
+    },
+    {
+     "step": 210,
+     "loss": 2.51043438911438,
+     "en": 18.505861675093666,
+     "ta": 5.213493797843578,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.0981943852723326
+    },
+    {
+     "step": 220,
+     "loss": 2.3897740840911865,
+     "en": 18.51734967967003,
+     "ta": 5.235360885726352,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.10280056954458616,
+     "reverted": true
+    },
+    {
+     "step": 230,
+     "loss": 2.071012496948242,
+     "en": 18.5194994182711,
+     "ta": 5.247695046337005,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.10539869403746827,
+     "reverted": true
+    },
+    {
+     "step": 240,
+     "loss": 2.1585376262664795,
+     "en": 18.51885059200321,
+     "ta": 5.241231338454691,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.10403714878976245,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 210,
+   "kept_step": 210,
+   "halvings": 4
+  },
+  "base@2%": {
+   "model": "base",
+   "band": 0.02,
+   "noise_seed": 3057436601,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 7277.3,
+   "before": {
+    "ppl_en": 19.14838811733244,
+    "ppl_ta": 5.693322324005888,
+    "ppl_gen": 10.035133153292062,
+    "ppl_ta_wiki": 4.332523715683219,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "குறிப்பெட்டியது. இரண்டாம் மந்து மூன்றாவதுகளுக்கு அசிலப",
+       "kural": null
+      },
+      {
+       "text": "க்கு விடும் பாலத்தீரி உள்ளது. அவனது மங்காய் நடைபெற்றது",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறிப்பென், வாழ்த்தது. இரண்டாவது அகஸ்ட் 2016இல் இச்சங்க",
+       "kural": null
+      },
+      {
+       "text": "கடற்பதி எனக் குறைவில், வலிநாட்டு மன்னுரீன் படையே அழுத்�",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நகர் தீரியது.\n\nஉறுப்பதையில் அழைக்கப்பட்டது. 12 வரலாற்றுக",
+       "kural": null
+      },
+      {
+       "text": "ரி என்பது சேர்ந்து வங்கின்றார். 2019 அரசு 8 பட்டில், ஒப்ப",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறியங்கள், பொருள் வெல்லேயில் 1893 அமைப்புத்துடன் எச்ச",
+       "kural": null
+      },
+      {
+       "text": "മാത്ര പരസേക്ഷനമായി ഉപയോഗം എന്ന വിവരങ്ങൾക്ക് ആദ",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] The young man's father. [B] The woman's brother. [C] A woman. [D] A man.\nAnswer:\n\nA\n\n____ is a type of data processing device that accepts and processes logical instructions from a computer, using these instructions to control various functions in the",
+       "kural": null
+      },
+      {
+       "text": "The sun. \n\nDoes it follow that \"The sun is always visible in the sky.\"?\nPick from:\n(I). yes\n(II). it is not possible to tell\n(III). no\n\n(II).",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞膜的叙述，错误的是____\nA. 膜上的受体是蛋白质分子\nB. 受体的数量可以决定细胞的功能",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, so I decided to go home right now.\n\nBut suddenly it stopped raining. It seemed like the sky had finally cleared up a little bit. Maybe there would be some nice clouds tomorrow.\n\nI went out into the dark night, feeling pretty low about my",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The number of the triangle is equal to its area."
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The first time I saw the movie, it was a very good one. It's not that bad."
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The United Nations has been able to achieve the Millennium Development Goals (MDGs) by 2015."
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The number of the students in a class is 10 more than twice as many as there are girls. If this student count was increased by one, then it would be equal to three times that"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 19.310744243154428,
+    "ppl_ta": 5.812687098059191,
+    "ppl_gen": 9.844899165344856,
+    "ppl_ta_wiki": 4.690903914544785,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நாள்குரடியத் பகுதிடப்பெற்றேன்ல் மணக்கி சூலை வீட்டாதத",
+       "kural": null
+      },
+      {
+       "text": "கள் (Prajāyjata) பாலுவந்த கிருதபாடி (Svabhavam asaagatara) இறுவூர முயன்ற",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறிப்பைக் காத்து அவர்களில் நடிய மூன்றாவதேச வெள்ளி ச�",
+       "kural": null
+      },
+      {
+       "text": "குறித்து, ஒரை வாக்கவோளத்தில் ஆட்டனர். அதன் பட்டினராலும்",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "குறள்தைக் கிடி, நின்வதர்ப்பைய ரவனம்,\nசென்றதேதாக நாடுகள",
+       "kural": null
+      },
+      {
+       "text": "ரி குறியீட் சதுப்பெயர். வழங்கிய படவிருக்கும். நூன்று அலு",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறிப்பைத்தன்! | The One India Campaign\nகடல் குறிப்பைத்தன்!\nஉபதி சண்டம் அவர்க",
+       "kural": null
+      },
+      {
+       "text": ", முதன்மீளம் பிரவ்யரமாக கடற்றையும் தொழில்நினப் பேசிய ஆண",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen us.\nA. a\nB. an\nC. the\nD. /\n答案:\n\nB\n\n【单选题】对流层的气温随着高度升高而下降的主要原因是____。 A . 气温随高度",
+       "kural": null
+      },
+      {
+       "text": "The sun. ( ) 43．____\nA. He.\nB. She.\nC. They.\n答案:\n\n C\n\n— _______ do you like to get up in the morning, Tom? —I often go out for a walk before I start.\nA. How long\nB",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞的叙述，不正确的是____\nA. 胰岛素基因表达时由mRNA和蛋白质共同控制\nB. 人类胰",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, so I decided to go home right now.\n\nBut suddenly it stopped raining. It seemed like the sky had finally cleared up a little bit. Maybe there would be some nice clouds tomorrow.\n\nI went out into the dark night, feeling a little scared and",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.01666666753590107,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The world is a place where the wise are not afraid of being alone"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The world is a place where the wise and foolish alike can find their way"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world is full of people who are not able to see the beauty in their own eyes"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The world is a place where the wise and foolish alike can find their way"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 22.051537074609307,
+     "ta": 6.1631779348955495,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.103822231292725,
+     "en": 22.061724537270553,
+     "ta": 6.288449149154393,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.020325750056568115,
+     "reverted": true
+    },
+    {
+     "step": 20,
+     "loss": 4.1690144538879395,
+     "en": 22.05270719749938,
+     "ta": 6.072100466154836,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 5.3063098781391815e-05
+    },
+    {
+     "step": 30,
+     "loss": 3.938603162765503,
+     "en": 22.07754942433217,
+     "ta": 6.148361868449644,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.0011796161707391395
+    },
+    {
+     "step": 40,
+     "loss": 3.987679958343506,
+     "en": 22.1028372421913,
+     "ta": 6.235031140198689,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.011658466794591593
+    },
+    {
+     "step": 50,
+     "loss": 4.068119049072266,
+     "en": 22.11248670955828,
+     "ta": 6.289510587445709,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.020497972618131133,
+     "reverted": true
+    },
+    {
+     "step": 60,
+     "loss": 3.794374704360962,
+     "en": 22.12022069978147,
+     "ta": 6.254089810746135,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.01475081148247348
+    },
+    {
+     "step": 70,
+     "loss": 3.73126220703125,
+     "en": 22.15406453120992,
+     "ta": 6.284159784217633,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.019629783627873376
+    },
+    {
+     "step": 80,
+     "loss": 3.8746771812438965,
+     "en": 22.152347863465497,
+     "ta": 6.313299886413065,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.024357880480382343,
+     "reverted": true
+    },
+    {
+     "step": 90,
+     "loss": 3.6985812187194824,
+     "en": 22.158516888066043,
+     "ta": 6.294053749129136,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.021235118572932254,
+     "reverted": true
+    },
+    {
+     "step": 100,
+     "loss": 3.8024656772613525,
+     "en": 22.155747856412773,
+     "ta": 6.303102131284348,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.02270325437085896,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 70,
+   "kept_step": 70,
+   "halvings": 4
+  },
+  "base@5%": {
+   "model": "base",
+   "band": 0.05,
+   "noise_seed": 3818043884,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 5155.9,
+   "before": {
+    "ppl_en": 19.14838811733244,
+    "ppl_ta": 5.693322324005888,
+    "ppl_gen": 10.035133153292062,
+    "ppl_ta_wiki": 4.332523715683219,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "குறிப்பெட்டியது. இரண்டாம் மந்து மூன்றாவதுகளுக்கு அசிலப",
+       "kural": null
+      },
+      {
+       "text": "க்கு விடும் பாலத்தீரி உள்ளது. அவனது மங்காய் நடைபெற்றது",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறிப்பென், வாழ்த்தது. இரண்டாவது அகஸ்ட் 2016இல் இச்சங்க",
+       "kural": null
+      },
+      {
+       "text": "கடற்பதி எனக் குறைவில், வலிநாட்டு மன்னுரீன் படையே அழுத்�",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நகர் தீரியது.\n\nஉறுப்பதையில் அழைக்கப்பட்டது. 12 வரலாற்றுக",
+       "kural": null
+      },
+      {
+       "text": "ரி என்பது சேர்ந்து வங்கின்றார். 2019 அரசு 8 பட்டில், ஒப்ப",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறியங்கள், பொருள் வெல்லேயில் 1893 அமைப்புத்துடன் எச்ச",
+       "kural": null
+      },
+      {
+       "text": "മാത്ര പരസേക്ഷനമായി ഉപയോഗം എന്ന വിവരങ്ങൾക്ക് ആദ",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] The young man's father. [B] The woman's brother. [C] A woman. [D] A man.\nAnswer:\n\nA\n\n____ is a type of data processing device that accepts and processes logical instructions from a computer, using these instructions to control various functions in the",
+       "kural": null
+      },
+      {
+       "text": "The sun. \n\nDoes it follow that \"The sun is always visible in the sky.\"?\nPick from:\n(I). yes\n(II). it is not possible to tell\n(III). no\n\n(II).",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞膜的叙述，错误的是____\nA. 膜上的受体是蛋白质分子\nB. 受体的数量可以决定细胞的功能",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, so I decided to go home right now.\n\nBut suddenly it stopped raining. It seemed like the sky had finally cleared up a little bit. Maybe there would be some nice clouds tomorrow.\n\nI went out into the dark night, feeling pretty low about my",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The number of the triangle is equal to its area."
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The first time I saw the movie, it was a very good one. It's not that bad."
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The United Nations has been able to achieve the Millennium Development Goals (MDGs) by 2015."
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The number of the students in a class is 10 more than twice as many as there are girls. If this student count was increased by one, then it would be equal to three times that"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 19.327431242569343,
+    "ppl_ta": 6.021720204098189,
+    "ppl_gen": 9.715646860678605,
+    "ppl_ta_wiki": 4.93460841897546,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நாள்குர்த், பணத்தினேன்லோகைய ரவனம்,\nசென்மதியில் வீலங்க",
+       "kural": null
+      },
+      {
+       "text": "கள் (Pali: Mahāyāna) or Sramanaism, is a Hindu philosophy that emerged during the 5th and 6th centuries BC in India. The term “Mahā” refers to those who practice high virtue and virtuous living, while “Ay",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறிப்பைக் காத்து அவர்களில் நடிய மூன்றாவதேத வெள்ளி ச�",
+       "kural": null
+      },
+      {
+       "text": ", முத்தைகள், பிரவாரி குழல்\n\nThe eyes are the mirror of the soul.",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "குறைந்தியத் பகுதிடப்பட்டிலேய வெளியோ அரசுக் குறைந்தத்",
+       "kural": null
+      },
+      {
+       "text": "குறளையில் பகத்தை வந்தேன் (14) : 203\nIn this line, the narrator refers to those who have done their duty and are being praised by others as",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறிப்பைத்தினார் (Kalathaihala Nishti Thaanam)  is a Malayalam novel written by D. S. Iyer, first published in 1937 as \"I",
+       "kural": null
+      },
+      {
+       "text": "മാതനം, പുഷ്ഠകമായി ഉച്ചപ്രദേശ്\n\n(अब) काल ने सफल घटना क",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen, and will see, many other things that no human being could have imagined.\nIn a recent TED talk, 16-year-old astronaut Neil deGrasse Tyson said he would never have had the courage to do it.\nBut now we",
+       "kural": null
+      },
+      {
+       "text": "The sun. ( ) 43．____\nA. He.\nB. She.\nC. They.\nD. It.\n答案:\n C\n\nWhat are they talking about?\nA. A school trip to England.\nB. An English-speaking vacation in Paris.\nC. Their plans for a",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞的叙述，错误的是____\nA. 细胞是所有生物体结构和功能的基本单位\nB. 只有植物细胞具有细胞",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, until there were no more clouds at all.\n\nDoes it follow that \"No more clouds after the rain had fallen.\"?\nChoose from: a). yes b). it is not possible to tell c). no\n\na).",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.21666666666666667,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The world is a place where the wise live and are loved"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The world is a place where the wise and foolish live, but not in this one"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The world is a place where the wise live and those who are not, die"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The world is a place where the wise and foolish live, but not in this life"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 22.051537074609307,
+     "ta": 6.1631779348955495,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.091445446014404,
+     "en": 22.05876366634399,
+     "ta": 6.287361470543197,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.020149269899304434
+    },
+    {
+     "step": 20,
+     "loss": 3.9867844581604004,
+     "en": 22.047153047326596,
+     "ta": 6.339146302940056,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.028551563804151137
+    },
+    {
+     "step": 30,
+     "loss": 3.8712515830993652,
+     "en": 22.095896675681498,
+     "ta": 6.469678311591846,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.049730898561423764
+    },
+    {
+     "step": 40,
+     "loss": 3.8779397010803223,
+     "en": 22.206611094070723,
+     "ta": 6.647984973829211,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.07866185984810081,
+     "reverted": true
+    },
+    {
+     "step": 50,
+     "loss": 3.992119073867798,
+     "en": 22.11669778594125,
+     "ta": 6.523902204010263,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.05852893960310879,
+     "reverted": true
+    },
+    {
+     "step": 60,
+     "loss": 3.735567808151245,
+     "en": 22.11870386223048,
+     "ta": 6.502066052183146,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.05498593759054593,
+     "reverted": true
+    },
+    {
+     "step": 70,
+     "loss": 3.7085721492767334,
+     "en": 22.122205915489037,
+     "ta": 6.495422393204569,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.053907977640540006,
+     "reverted": true
+    },
+    {
+     "step": 80,
+     "loss": 3.717629909515381,
+     "en": 22.1004166894573,
+     "ta": 6.489631449531989,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.05296837412207078,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 30,
+   "kept_step": 30,
+   "halvings": 4
+  },
+  "base@10%": {
+   "model": "base",
+   "band": 0.1,
+   "noise_seed": 1687209344,
+   "noise_sigma": 0.005,
+   "hardware": "CPU (14 threads)",
+   "seconds": 7067.7,
+   "before": {
+    "ppl_en": 19.14838811733244,
+    "ppl_ta": 5.693322324005888,
+    "ppl_gen": 10.035133153292062,
+    "ppl_ta_wiki": 4.332523715683219,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "குறிப்பெட்டியது. இரண்டாம் மந்து மூன்றாவதுகளுக்கு அசிலப",
+       "kural": null
+      },
+      {
+       "text": "க்கு விடும் பாலத்தீரி உள்ளது. அவனது மங்காய் நடைபெற்றது",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறிப்பென், வாழ்த்தது. இரண்டாவது அகஸ்ட் 2016இல் இச்சங்க",
+       "kural": null
+      },
+      {
+       "text": "கடற்பதி எனக் குறைவில், வலிநாட்டு மன்னுரீன் படையே அழுத்�",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "நகர் தீரியது.\n\nஉறுப்பதையில் அழைக்கப்பட்டது. 12 வரலாற்றுக",
+       "kural": null
+      },
+      {
+       "text": "ரி என்பது சேர்ந்து வங்கின்றார். 2019 அரசு 8 பட்டில், ஒப்ப",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறியங்கள், பொருள் வெல்லேயில் 1893 அமைப்புத்துடன் எச்ச",
+       "kural": null
+      },
+      {
+       "text": "മാത്ര പരസേക്ഷനമായി ഉപയോഗം എന്ന വിവരങ്ങൾക്ക് ആദ",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "[W] The young man's father. [B] The woman's brother. [C] A woman. [D] A man.\nAnswer:\n\nA\n\n____ is a type of data processing device that accepts and processes logical instructions from a computer, using these instructions to control various functions in the",
+       "kural": null
+      },
+      {
+       "text": "The sun. \n\nDoes it follow that \"The sun is always visible in the sky.\"?\nPick from:\n(I). yes\n(II). it is not possible to tell\n(III). no\n\n(II).",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞膜的叙述，错误的是____\nA. 膜上的受体是蛋白质分子\nB. 受体的数量可以决定细胞的功能",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, so I decided to go home right now.\n\nBut suddenly it stopped raining. It seemed like the sky had finally cleared up a little bit. Maybe there would be some nice clouds tomorrow.\n\nI went out into the dark night, feeling pretty low about my",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.008333333767950535,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The number of the triangle is equal to its area."
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The first time I saw the movie, it was a very good one. It's not that bad."
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The United Nations has been able to achieve the Millennium Development Goals (MDGs) by 2015."
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The number of the students in a class is 10 more than twice as many as there are girls. If this student count was increased by one, then it would be equal to three times that"
+     ]
+    ]
+   },
+   "after": {
+    "ppl_en": 19.4634482790932,
+    "ppl_ta": 6.237438311169591,
+    "ppl_gen": 9.815296604864852,
+    "ppl_ta_wiki": 5.083120982471901,
+    "open_prompts": {
+     "மழை": [
+      {
+       "text": "நாள் (He is the king of all), a Tamil folk tale, tells the story of the ruler of Nair country who was once known as Kottamani. He was the leader of 300,000 soldiers and had no enemy among them.",
+       "kural": null
+      },
+      {
+       "text": "க்கு வாட்சியத்து, மற்ற உள்ளதனோ ஆவன்,\nஇது அருப் நौ பலங்கில",
+       "kural": null
+      }
+     ],
+     "பயணம்": [
+      {
+       "text": "குறியார்தன, பேரவு அதன் ஆக. நிலங்கள் சீரம், மாதால் ஜூ",
+       "kural": null
+      },
+      {
+       "text": ", முதலா பெரிய கவட்டம், வழகத்தை நான்அளர்ச்சி. இறுதியில், �",
+       "kural": null
+      }
+     ],
+     "அம்மா": [
+      {
+       "text": "குறைந்தியத் பகழப்பட்டுள்ள் பிரச்சோவன், இரண்டில் வெல்லத்",
+       "kural": null
+      },
+      {
+       "text": "குழத்தில்\nA woman who speaks in private\nis known as a prostitute",
+       "kural": null
+      }
+     ],
+     "கடல்": [
+      {
+       "text": "குறியார்த்துவது முன்னையே வந்து பட்டு அமெரிக்கும், எசு �",
+       "kural": null
+      },
+      {
+       "text": "മാത്രമുടക്കി, സ്വയോട്ടങ്ങള്‍ (Tamil: ஆத்தம் நீசியா, ஏற",
+       "kural": null
+      }
+     ],
+     "Who has seen the wind?": [
+      {
+       "text": "No one, of course. But the world may have seen him.\nA. a\nB. an\nC. the\nD. /\n答案:\n\nB\n\n【单选题】对流层的气温随着高度升高而下降的主要原因是____。 A . 气温随高度",
+       "kural": null
+      },
+      {
+       "text": "The one who knows. If you do, I will be with you.\nWhen I meet her, I have no words to say.\nShe’s gone; my tears leave a mark on my heart.\nThe moon appears from a distance,\nAnd shines as if she knew me already.\nI gaze at it",
+       "kural": null
+      }
+     ],
+     "The rain began to fall": [
+      {
+       "text": "_______ a heavy shower.\nA. on\nB. in\nC. at\nD. with\n答案:\nD\n\n下列有关细胞的叙述，不正确的是____\nA. 胰岛素基因表达时由RNA聚合酶催化DNA转录过程中的碱基配",
+       "kural": null
+      },
+      {
+       "text": "again. The sky was getting darker and darker, until there were no more clouds at all.\n\nDoes it follow that \"No more clouds meant the sky had gotten brighter.\"?\nPick your answer from: [I] yes; [II] it is not possible to tell; [III] no;",
+       "kural": null
+      }
+     ]
+    },
+    "bridge_gen": 0.23333333333333334,
+    "bridge_rep_L18": 0.03333333507180214,
+    "explain": [
+     [
+      "எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு",
+      "Think before you start; to think that you can think after starting spells doom",
+      "The eyes that see the beauty of a person, are those who have seen him"
+     ],
+     [
+      "வறியார்க்கொன்று ஈவதே ஈகைமற் றெல்லாம் குறியெதிர்ப்பை நீர துடைத்து",
+      "Giving to the poor is charity; all else have the quality of anticipating a return",
+      "The world is a place where the wise live, and those who are not so will be cast out"
+     ],
+     [
+      "உண்ணாமை உள்ளது உயிர்நிலை ஊனுண்ண அண்ணாத்தல் செய்யாது அளறு",
+      "Survival of species, depends on not being eaten; those who eat them, hell will not split its mouth to spit them out",
+      "The eyes of the wise are like a mirror; they reflect all that is seen"
+     ],
+     [
+      "பொருள்கருவி காலம் வினையிடனொடு ஐந்தும் இருள்தீர எண்ணிச் செயல்",
+      "Resources, tools, time, place and the task – analyze these beyond doubt, and then act",
+      "The world is a place where one can do anything, but not to harm others"
+     ]
+    ]
+   },
+   "history": [
+    {
+     "step": 0,
+     "en": 22.051537074609307,
+     "ta": 6.1631779348955495,
+     "bridge": NaN
+    },
+    {
+     "step": 10,
+     "loss": 4.115670204162598,
+     "en": 22.05208072702885,
+     "ta": 6.272997183018436,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.017818607426713484
+    },
+    {
+     "step": 20,
+     "loss": 3.9870457649230957,
+     "en": 22.037278243882255,
+     "ta": 6.31578357755775,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.024760869193497737
+    },
+    {
+     "step": 30,
+     "loss": 3.8682234287261963,
+     "en": 22.093182401017593,
+     "ta": 6.461213294768382,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.04835741609622746
+    },
+    {
+     "step": 40,
+     "loss": 3.8749773502349854,
+     "en": 22.21384497301754,
+     "ta": 6.631288189422402,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.07595274052959589
+    },
+    {
+     "step": 50,
+     "loss": 3.934764862060547,
+     "en": 22.28190545810584,
+     "ta": 6.6399162804287135,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.07735268242604176
+    },
+    {
+     "step": 60,
+     "loss": 3.6808016300201416,
+     "en": 22.290964829961776,
+     "ta": 6.711967090613011,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.08904321139427918
+    },
+    {
+     "step": 70,
+     "loss": 3.6400861740112305,
+     "en": 22.441477075931058,
+     "ta": 6.859588843234477,
+     "bridge": NaN,
+     "lr": 5e-06,
+     "rise": 0.11299542471358648,
+     "reverted": true
+    },
+    {
+     "step": 80,
+     "loss": 3.437025785446167,
+     "en": 22.318117308196854,
+     "ta": 6.795227361830386,
+     "bridge": NaN,
+     "lr": 2.5e-06,
+     "rise": 0.10255251975708979,
+     "reverted": true
+    },
+    {
+     "step": 90,
+     "loss": 3.4143638610839844,
+     "en": 22.315757973316096,
+     "ta": 6.742164454241197,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.09394285309652672
+    },
+    {
+     "step": 100,
+     "loss": 3.465179204940796,
+     "en": 22.34248374860748,
+     "ta": 6.818997456840325,
+     "bridge": NaN,
+     "lr": 1.25e-06,
+     "rise": 0.10640931170128387,
+     "reverted": true
+    },
+    {
+     "step": 110,
+     "loss": 3.0584959983825684,
+     "en": 22.331177449898746,
+     "ta": 6.807633607492248,
+     "bridge": NaN,
+     "lr": 6.25e-07,
+     "rise": 0.10456548219187844,
+     "reverted": true
+    },
+    {
+     "step": 120,
+     "loss": 3.4453046321868896,
+     "en": 22.326997012535738,
+     "ta": 6.785750905222191,
+     "bridge": NaN,
+     "lr": 3.125e-07,
+     "rise": 0.10101492718580607,
+     "reverted": true
+    }
+   ],
+   "stopped_at": 90,
+   "kept_step": 90,
+   "halvings": 4
+  }
+ }
+}

@@ -1,0 +1,72 @@
+============================================================================================
+UPBRINGING - REPLICATION with fresh noise seeds and per-item paired test (28 Nov 2026)
+============================================================================================
+hardware: CPU (14 threads); noise sigma 0.005 x token RMS on every layer during training; lr 5e-06, up to 300 steps
+
+   run              kept step            EN        TA scr.        gen. EN      modern TA       bridge  time s
+   child_avg@10%#r1       210  12.98->13.50   3.469->3.686   10.02->10.29     5.12->5.50   25%->33%     11586
+   child_avg@10%#r2       220  12.98->13.48   3.469->3.668   10.02->10.32     5.12->5.50   25%->32%     10852
+   base@10%#r1             90  19.15->19.46   5.693->6.254    10.04->9.81     4.33->5.10   23%->22%      6333
+   base@10%#r2            140  19.15->19.47   5.693->6.214    10.04->9.99     4.33->4.95   23%->24%      6681
+
+Noise seeds (fresh per run): child_avg@10%#r1 1420407965, child_avg@10%#r2 1483307698, base@10%#r1 2939697583, base@10%#r2 3728577647
+
+Open prompts after upbringing (2 samples each; kural match flagged):
+-- child_avg@10%#r1
+   [மழை] நிலாம் தன்னுள், மற்றவர் ஆகிய கடலே அதன் வரப்போ முடியாதத�
+   [மழை] க்கு வார் / அடிய மென்னும் புதிய நிலத்து அரசனும் அரசன் ஏற்றல்
+   [பயணம்] நிலாமைகள், புதுவர்க்கு ஆட்சி அறிவித்த இன்னதூய முடியாதத�
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்க்கு வேறு மனதில் அன்று செய்யும், �
+   [அம்மா] நிலாம் தன்னைத் துணைக்கிய / எழிப்பு அடியவர் ஆகி வந்து எழிக
+   [அம்மா] ன இல்லாதவர், பிறப்பு அகத்தை வீழ்ந்து உண்டும். கடமையை ஆர
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உள்ள ஒருவன் எதி�
+   [கடல்] கொள்ளாமல், புறவில்லாத மனதில் ஆராய்ந்த அன்றின் சேர்வு, �
+   [Who has seen the wind?] No one, of course. But the world may have seen, and will see, many other things that no human being could ever know: sound, light, smell , taste and touch . It 
+   [Who has seen the wind?] The same as we. If it be seen, it is ours; and if not, it is not our; for what do we see but that which is real? /  / When I read a good book, when I think of my ow
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The crops that had not been damaged by the storm were now more vulnerable than ever before, and it seemed as if there would be even more damage this time
+-- child_avg@10%#r2
+   [மழை] நிலாவது, வாய்த்து அறியாமல் மடங்கிய செய்யக் கருதி அவனே
+   [மழை] க்கு வார் / அடிய மென்னி உள்ளதாய் நல்லவர் / படிய மென்னி அறுக்�
+   [பயணம்] நிலாமைகள், பாதமுடைக்குவர் மனமுடைக்குவர் இல்லாமை என ஆ
+   [பயணம்] கொள்ளாமல், புகழ்ந்தவர்களும் விரும்பி அரசனுடைய உடையத்தில
+   [அம்மா] நிலாது சேரக் கடலும் / கங்களை பற்றி ஆண்டு எழுவின் தோல் வ�
+   [அம்மா] ன இல்லாதவர், பிரான வைகளும் செய்யும் அரசருடைய உழீஇ, நின
+   [கடல்] நிலாமை, வாழ்க்கை முயற்சி பிரித்து அன்று உணரப்பவர் ஒருத்
+   [கடல்] கொள்ளாமல், பிறவி முன் வழத்தையும் (அறமும்) சிலப்பட்டாலும்
+   [Who has seen the wind?] No one, of course. But the world may have seen him and been impressed by his size; it will not see him unless he is presented as a spectacle in front of the spe
+   [Who has seen the wind?] The same as we. If it be seen, it is no more than a dream; but if one sees the truth that there is not even an eye in this world, what would it matter whether h
+   [The rain began to fall] and the wind increased. In this way, it was only a matter of time before the storm did its damage. The entire village had been washed away by the torrential rai
+   [The rain began to fall] again. The sky was getting darker and darker, but there were no clouds in sight and the trees looked as if they would start leafing out soon. It wasn’t long bef
+-- base@10%#r1
+   [மழை] நாள் (He is the king of all), a Tamil folk tale, narrates how Vaihika Nair and his wife Jodha Kothi had their daughter Muralitha. They gave her to Lord Shiva wh
+   [மழை] கள் (Pali: Mahāyāna), also translated as the way of the awakened, is an ancient philosophical school founded by Buddhist monks in India around 200 BCE. It becam
+   [பயணம்] குறியார்தன, பேரவு அதன் ஆக. நிலங்கள் சீரம், மாதால் ஜூ
+   [பயணம்] , முதலா பெரிய கவட்டம், வழகத்தைக்கு அதனை நாள்க் கட்டுப்ப
+   [அம்மா] குறைந்தியத் பகுதிடப்பட்டவரை வண்ணம் அளவாக இலில் சூலி தன
+   [அம்மா] குழுக்கும் போலுவரை வில்லियினே (The love that is not self-indulgent, will be the fruit of those who have it). /  / This is a proverb used to
+   [கடல்] குறியார்த்நினா. பெணத்தில் பிரப்படுகள் இயம் அவர்கள். எனது
+   [கடல்] മാത്രമുട്ട് പക്ഷമി കയന്ത്യത്തായ വിഭാഗമിലെ നए �
+   [Who has seen the wind?] No one, of course. But the world may have seen him. / A. a / B. an / C. the / D. / / 答案: /  / B /  / 【单选题】对流层的气温随着高度升高而下降的主要原因是____。 A . 气温随高度
+   [Who has seen the wind?] The one who knows. If you do, I will be with you. / When I meet her, I have no words to say. / She’s gone; my tears leave a mark on my heart. / The moon appears from 
+   [The rain began to fall] _______ a heavy shower. / A. on / B. in / C. at / D. with / 答案: / D /  / 下列有关细胞的叙述，不正确的是____ / A. 胰岛素基因表达时由RNA聚合酶催化DNA转录过程中的碱基配
+   [The rain began to fall] again. The sky was getting darker and darker, until there were no more clouds at all. /  / Does it follow that "No more clouds meant the sky had gotten brighter."? / 
+-- base@10%#r2
+   [மழை] நாள் (He is the king of all kings), was a line that took its name from the ruler of Nandhra, the present-day Andhra Pradesh, named Mahabharata. /  / What's the best
+   [மழை] கள் (Pittayi) பிராயுவத்து கடற்கப்பட்ட 2019 மரीकுடியா சீதியுள்�
+   [பயணம்] குறியங்கள், பேரவு அதனையில் நடிய முகம்? "அவன்" (ஒ) தீவ வ�
+   [பயணம்] , पारील निपरों के स्थान में, प्रतिबद्ध आदि तथा सामन्य अभ्यास के लिए �
+   [அம்மா] குறள்ந (Nāgina) is a Sanskrit term that means ‘sex with the genitals of an object’. / In this article, we will look at its various meanings and usage. Let’s begin
+   [அம்மா] குழளையில் பகத்தெள்வி உடல்நாட்டு சனர்களையா. இறுவியோ, அ
+   [கடல்] குறியங்கள், பேரவு அதனையில் நடிய முகம்? "அப்பனோ" (Vishnu: विश
+   [கடல்] , முதன்மீளம் பிரவ்ணி வக்தலங்களை 20:17 /  / கடல், முதன்மீளம் ப
+   [Who has seen the wind?] No one, of course. But the world may have seen us. / A. The wind that we see is not the one from the sky / B. The winds from the sky are different to what we see / C.
+   [Who has seen the wind?] The sun. ( ) 42．____ / A. He. / B. She. / C. They. / D. It. / 答案: /  C /  / What are they talking about? / A. A book. / B. An animal. / C. A bird. / 答案: /  B /  / I didn't see
+   [The rain began to fall] _______ a heavy shower. / A. on / B. in / C. at / D. with / 答案: / D /  / 下列属于可再生资源的是____ ①风能 ②水能 ③天然气 ④石油． / A. ①②
+   [The rain began to fall] again. The sky was getting darker and darker, but there were no clouds in sight. What would I do? She sat there, lost in thought. Finally she got up and went ou
+
+PAIRED TEST on the 120 held-out kurals (same items before and after; gained = wrong before, right after):
+   model @ band     repeats  bridge after (mean)  gained  lost  p (sign test)
+   child_avg @ 10%        2                32.9%      31    12          0.005
+   base @ 10%             2                23.3%      12    12          1.000
+   (gained/lost are summed over repeats; p < 0.05 means the rise is unlikely to be chance)

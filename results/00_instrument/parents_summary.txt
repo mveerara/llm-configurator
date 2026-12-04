@@ -1,0 +1,54 @@
+================================================================
+SUMMARY - Parent 1 vs Parent 2 on one yardstick (envelope for the child)
+================================================================
+
+1. Noise band (perplexity increase % by sigma, mean over 5 seeds; same text, same GPU run):
+   sigma     parent1   parent2
+   0.0005     -0.004     0.011
+   0.001       0.085     0.050
+   0.002       0.374     0.168
+   0.003       0.658     0.395
+   0.005       1.262     1.112
+   0.008       2.856     2.825
+   Parent 1: Qwen2.5-0.5B: band sigma 0.002 to 0.008
+   Parent 2: Qwen2.5-Coder-0.5B: band sigma 0.003 to 0.008
+   same band edges: False
+
+2. Frame (massive activations):
+   Parent 1: Qwen2.5-0.5B: dims [62], from layer 3
+   Parent 2: Qwen2.5-Coder-0.5B: dims [62, 490], from layer 3
+
+3. Core-only sensitivity S(k), x1e-6, and the envelope a child must stay inside:
+   layer  parent1  parent2   envelope low-high
+   L1       0.453    0.561      0.453 - 0.561
+   L2       0.474    0.556      0.474 - 0.556
+   L3       0.457    0.508      0.457 - 0.508
+   L4       0.434    0.478      0.434 - 0.478
+   L5       0.439    0.458      0.439 - 0.458
+   L6       0.402    0.433      0.402 - 0.433
+   L7       0.431    0.461      0.431 - 0.461
+   L8       0.432    0.459      0.432 - 0.459
+   L9       0.451    0.493      0.451 - 0.493
+   L10      0.435    0.463      0.435 - 0.463
+   L11      0.461    0.490      0.461 - 0.490
+   L12      0.456    0.480      0.456 - 0.480
+   L13      0.474    0.502      0.474 - 0.502
+   L14      0.506    0.533      0.506 - 0.533
+   L15      0.530    0.554      0.530 - 0.554
+   L16      0.606    0.624      0.606 - 0.624
+   L17      0.597    0.618      0.597 - 0.618
+   L18      0.589    0.618      0.589 - 0.618
+   L19      0.614    0.644      0.614 - 0.644
+   L20      0.742    0.785      0.742 - 0.785
+   L21      0.816    0.862      0.816 - 0.862
+   L22      0.840    0.872      0.840 - 0.872
+   L23      0.793    0.836      0.793 - 0.836
+   L24     24.781   36.326     24.781 - 36.326
+
+4. Shape of each curve (TC-3.2c test: real break or smooth rise?):
+   Parent 1: Qwen2.5-0.5B: change point after layer 12; BIC break -783.8 vs smooth -789.6; smooth curve lands on same layer in 100% of trials; real break: False
+      output frame: S(24) / mean S(1-23) = 45.9
+   Parent 2: Qwen2.5-Coder-0.5B: change point after layer 13; BIC break -772.3 vs smooth -786.7; smooth curve lands on same layer in 100% of trials; real break: False
+      output frame: S(24) / mean S(1-23) = 62.9
+
+5. Same shape? correlation of the two curves, layers 1-23: 0.989; parent2/parent1 ratio range 1.03-1.24
